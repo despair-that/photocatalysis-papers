@@ -55,6 +55,32 @@
   "issn": ""
  },
  {
+  "id": "2e9dc6897af16609",
+  "title": "Rational design of MoS2-based catalysts toward lignin hydrodeoxygenation: Interplay of structure, catalysis, and stability",
+  "authors": [
+   "Xinyong Diao",
+   "Na Ji"
+  ],
+  "journal": "Journal of Energy Chemistry",
+  "publisher": "Elsevier BV",
+  "published": "2023-02-01",
+  "year": 2023,
+  "doi": "10.1016/j.jechem.2022.11.056",
+  "url": "https://doi.org/10.1016/j.jechem.2022.11.056",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "209a8de732c607f0",
   "title": "Metal-organic framework-based single-atom catalysts for efficient electrocatalytic CO2 reduction reactions",
   "authors": [

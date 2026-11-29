@@ -30,5 +30,32 @@
   "affiliations": [],
   "added": "2026-10-13",
   "issn": ""
+ },
+ {
+  "id": "16c26b6aab67dbc6",
+  "title": "On the Preferred Active Sites of Promoted MoS2 for Hydrodesulfurization with Minimal Organonitrogen Inhibition",
+  "authors": [
+   "Srinivas Rangarajan",
+   "Manos Mavrikakis"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2016-12-14",
+  "year": 2016,
+  "doi": "10.1021/acscatal.6b02735",
+  "url": "https://doi.org/10.1021/acscatal.6b02735",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
  }
 ]

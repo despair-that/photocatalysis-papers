@@ -193,6 +193,70 @@
   "added": "2026-07-24"
  },
  {
+  "id": "7da834b193554794",
+  "title": "Coupling interparticle mesoporosity with fluorine-regulated electronic structure in TiO2 for enhanced visible-light photocatalysis",
+  "authors": [
+   "Lei An",
+   "Zi-Xuan Li",
+   "Hong-Cai Wang",
+   "Yu-Qing Yang",
+   "Feng-Quan Zhang",
+   "Qian Zhao",
+   "Dong Liu"
+  ],
+  "journal": "Optical Materials",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.optmat.2026.118718",
+  "url": "https://doi.org/10.1016/j.optmat.2026.118718",
+  "source": "semanticscholar",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "TiO2",
+   "Visible Light"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
+  "id": "7638bc32163e06d9",
+  "title": "Enhancing visible-light photocatalysis of plasma electrolytic oxidation-treated titanium via hydrothermally engineered VOx/TiO2 heterojunctions",
+  "authors": [
+   "Shiva Zaheri",
+   "A. Fattah-alhosseini",
+   "M. Karbasi",
+   "B. Dikici",
+   "M. Kaseem"
+  ],
+  "journal": "Optical Materials",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.optmat.2026.118714",
+  "url": "https://doi.org/10.1016/j.optmat.2026.118714",
+  "source": "semanticscholar",
+  "categories": [
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photocatalysis",
+   "TiO2",
+   "Visible Light"
+  ],
+  "relevance_score": 90,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "46170382f2d3c9f2",
   "title": "Engineering porphyrinic MOFs via in-situ N–H chlorination for HOCl generation, detoxification, phototheranostics and antimicrobial activity",
   "authors": [
@@ -256,6 +320,37 @@
   "relevance_score": 61,
   "affiliations": [],
   "added": "2026-11-06",
+  "issn": ""
+ },
+ {
+  "id": "1a6fdddf61cd9bb4",
+  "title": "Quaternary phosphonium-functionalized spatially π-extended pyrene polymers enable interfacial accessibility-governed charge utilization for enhanced photocatalysis",
+  "authors": [
+   "Ru-Ping Niu",
+   "Li-Zheng Chen",
+   "Hua-Peng Zhang",
+   "Yan-Xu Zhang",
+   "Teng-Feng Xie",
+   "Gang Liu",
+   "Da-Yang Wang",
+   "Wen-Juan Zhang"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.apsusc.2026.169026",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169026",
+  "source": "semanticscholar",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-11-29",
   "issn": ""
  },
  {

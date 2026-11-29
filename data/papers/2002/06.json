@@ -1346,6 +1346,34 @@
   "added": "2026-07-24"
  },
  {
+  "id": "65af470f242163f0",
+  "title": "Solar hydrogen production via a two-step water-splitting thermochemical cycle based on Zn/ZnO redox reactions",
+  "authors": [
+   "A Steinfeld"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2002-06-01",
+  "year": 2002,
+  "doi": "10.1016/s0360-3199(01)00177-x",
+  "url": "https://doi.org/10.1016/s0360-3199(01)00177-x",
+  "source": "crossref",
+  "categories": [
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Solar Hydrogen",
+   "ZnO"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "48689bd42f6cc982",
   "title": "Formation Mechanisms of TiO2 Layer by Electrochemical Method",
   "authors": [

@@ -33,5 +33,33 @@
   "affiliations": [],
   "added": "2026-10-31",
   "issn": ""
+ },
+ {
+  "id": "6dd3fa1df1130271",
+  "title": "Low-temperature molten salt synthesis of Na, K-codoped g-C3N4 Fenton-like catalyst with remarkable TCH degradation performance in a wide pH range",
+  "authors": [
+   "Jianfei Zheng",
+   "Zhen Xu",
+   "Sitian Xin",
+   "Longhui Nie"
+  ],
+  "journal": "Materials Letters",
+  "publisher": "Elsevier BV",
+  "published": "2022-10-01",
+  "year": 2022,
+  "doi": "10.1016/j.matlet.2022.132912",
+  "url": "https://doi.org/10.1016/j.matlet.2022.132912",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
  }
 ]

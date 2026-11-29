@@ -73937,6 +73937,35 @@
   "added": "2026-07-24"
  },
  {
+  "id": "3b747ec2e5fff121",
+  "title": "Solar hydrogen production via ZnO/Zn based thermochemical water splitting cycle: Effect of partial reduction of ZnO",
+  "authors": [
+   "Rahul R. Bhosale"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2021-01-01",
+  "year": 2021,
+  "doi": "10.1016/j.ijhydene.2020.02.135",
+  "url": "https://doi.org/10.1016/j.ijhydene.2020.02.135",
+  "source": "crossref",
+  "categories": [
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Solar Hydrogen",
+   "Water Splitting",
+   "ZnO"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "3b5b0e97e1bdf0ca",
   "title": "Piezotronics boosted plasmonic localization and hot electron injection of coralline-like Ag/BaTiO 3 nanoarrays for photocatalytic application",
   "authors": [

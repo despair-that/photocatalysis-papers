@@ -29,5 +29,33 @@
   "affiliations": [],
   "added": "2026-11-25",
   "issn": ""
+ },
+ {
+  "id": "7e312742d584e4bf",
+  "title": "Advances and challenges of single-atom catalysts in environmental catalysis",
+  "authors": [
+   "Jiaming Wu",
+   "Hainan Shi",
+   "Keyan Li",
+   "Xinwen Guo"
+  ],
+  "journal": "Current Opinion in Chemical Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2023-06-01",
+  "year": 2023,
+  "doi": "10.1016/j.coche.2023.100923",
+  "url": "https://doi.org/10.1016/j.coche.2023.100923",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
  }
 ]

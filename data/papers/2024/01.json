@@ -40557,6 +40557,40 @@
   "added": "2026-07-24"
  },
  {
+  "id": "fff15746a480faaa",
+  "title": "Exploration of the synergistic regulatory mechanism of hydroxide and fluoride modification on the photocatalytic activity of 2D g-C 3 N 4",
+  "authors": [
+   "Qianqian Shang",
+   "Hongbing Wang",
+   "Changjie Kan",
+   "Rui Ding",
+   "Yankai Li",
+   "Shiva Pandeya",
+   "Ziliang Li",
+   "Mahesh Kumar Joshi"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2024-01-01",
+  "year": 2024,
+  "doi": "10.1039/d4cy00971a",
+  "url": "https://doi.org/10.1039/d4cy00971a",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Doping",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "ffe2f78c3328a0cd",
   "title": "Gamma-irradiated stibnite thin films set a remarkable benchmark performance for photoelectrochemical water splitting",
   "authors": [

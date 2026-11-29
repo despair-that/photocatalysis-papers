@@ -25,6 +25,67 @@
   "issn": "2375-2548"
  },
  {
+  "id": "d7d77031eeb5e193",
+  "title": "Light-Mediated Defect Engineering of MnO2 Coating on Pb-Ag Anodes toward Lead Release Inhibition and Energy-Efficient Zinc Electrowinning",
+  "authors": [
+   "Jiajun Lin",
+   "Ze Zhang",
+   "Mengwei Guo",
+   "Rongrong Deng",
+   "Mingyuan Gao",
+   "Cunying Xu",
+   "Qibo Zhang"
+  ],
+  "journal": "ACS Sustainable Chemistry & Engineering",
+  "publisher": "American Chemical Society",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1021/acssuschemeng.6c09999",
+  "url": "https://doi.org/10.1021/acssuschemeng.6c09999",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Defect Engineering",
+   "Light Irradiation",
+   "Oxygen Evolution",
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [
+   "Kunming University of Science and Technology"
+  ],
+  "added": "2026-11-29",
+  "issn": "2168-0485"
+ },
+ {
+  "id": "8bd6a5fa3bfec7f6",
+  "title": "Monolayer MoS2 With Ultrahigh Piezoelectricity: From ALD Dose Control to Device Performance",
+  "authors": [
+   "Yun Li, Ming Rui Joel Tan, Subhasis Das, Yafei Du, Wenjie Lai, Jiamin Amanda Ong, Yongli He, Yiming Zou, Anatoli Kurkin, Peiwen Huang, Jiajun Liu, Xingyu Chen, Alfred Iing Yoong Tok, Soo Jay Phee, Lioz Etgar, Shlomo Magdassi, Pooi See Lee"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1002/advs.77323",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77323?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": "2198-3844"
+ },
+ {
   "id": "0d03b687c231c3bf",
   "title": "Advanced single-and dual-atom nanomaterials for Hg(ii) sensing and removal: recognition mechanisms, analytical performance, and practical challenges",
   "authors": [
@@ -121,6 +182,31 @@
   "affiliations": [],
   "added": "2026-11-27",
   "issn": ""
+ },
+ {
+  "id": "75fc91cbc8f8f7dd",
+  "title": "Single‐Atom Based Dual‐Metal‐Active‐Site Catalysts for N2 Conversion to Ammonia and Urea Synthesis: Geometric Coupling, Electronic Polarization, Reaction Partitioning, and Intermediate Steering",
+  "authors": [
+   "Mingyi Ying, Mingzhu Zhou, Jiaheng Teng, Renjie Li, Bisheng Li, Hongjun Lin"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2026-11-26",
+  "year": 2026,
+  "doi": "10.1002/aenm.71876",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71876?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": "1614-6832"
  },
  {
   "id": "6a6d78381eb509f2",

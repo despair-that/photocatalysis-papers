@@ -5042,6 +5042,54 @@
   "added": "2026-08-28"
  },
  {
+  "id": "2ba47f13a71a7461",
+  "title": "Sequential interfacial engineering of monolithic SrTiO",
+  "authors": [
+   "Yanming Zhou",
+   "Hanrui Li",
+   "Xingxiang An",
+   "Zheming You",
+   "Jinyu Tang",
+   "Yuezhu Lang",
+   "Shengjie Huang",
+   "Sibudjing Kawi",
+   "Wanliang Yang"
+  ],
+  "journal": "Materials Today Catalysis",
+  "publisher": "Elsevier",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.mtcata.2026.100172",
+  "url": "https://doi.org/10.1016/j.mtcata.2026.100172",
+  "source": "doaj",
+  "categories": [
+   "Solar Fuels",
+   "Hydrogen Evolution",
+   "Semiconductor Materials",
+   "Pollutant Degradation",
+   "Computational & DFT",
+   "Mechanism & Charge Dynamics",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "CdS",
+   "Charge Transfer",
+   "DFT",
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Immobilization",
+   "Photocatalysis",
+   "Photoreforming",
+   "Pollutants",
+   "Recyclability",
+   "Semiconductors"
+  ],
+  "relevance_score": 94,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "29ba6c2d11466ca7",
   "title": "Enhancing photocatalytic hydrogen evolution via water splitting over nanoflower structured photocatalysts",
   "authors": [

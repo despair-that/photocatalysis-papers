@@ -23890,6 +23890,53 @@
   "added": "2026-07-24"
  },
  {
+  "id": "f09f43c28c3e0ff4",
+  "title": "Construction of ZnCdS/C 3 N 4 S‐Scheme Heterojunction for Superior Photocatalytic H 2 O 2 Production and Benzylamine Coupling",
+  "authors": [
+   "Yongqi Wang",
+   "Shihuan Gao",
+   "Jiani Yang",
+   "Kun Xiong",
+   "Mengchao Guo",
+   "Teng Lu",
+   "Hao Wu",
+   "Shuang Li",
+   "Chong Cheng",
+   "Changsheng Zhao"
+  ],
+  "journal": "Advanced Functional Materials",
+  "publisher": "Wiley",
+  "published": "2025-08-14",
+  "year": 2025,
+  "doi": "10.1002/adfm.202517495",
+  "url": "https://doi.org/10.1002/adfm.202517495",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Solar Fuels",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Artificial Photosynthesis",
+   "Carbon Nitride",
+   "Charge Separation",
+   "Heterojunctions",
+   "Heterostructures",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Quantum Dots",
+   "S-Scheme",
+   "Visible Light",
+   "g-C3N4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-11-29",
+  "issn": ""
+ },
+ {
   "id": "efc7f1276be76308",
   "title": "Facile Z-Scheme Photocatalyst Sheets Consisting of Metal Sulfides and Poly-3,4-ethylenedioxythiophene of a Conductive Polymer for Visible-Light-Driven Water Splitting",
   "authors": [
