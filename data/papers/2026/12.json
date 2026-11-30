@@ -1273,6 +1273,43 @@
   "issn": ""
  },
  {
+  "id": "cc75cb2904fe37e9",
+  "title": "Sodium and Sulfate-Substituted Hydroxyapatite and Its Composite With ZnO: Synthesis, Structural Features, and Photocatalytic Activity.",
+  "authors": [
+   "Oksana Linnik",
+   "Anastasiia Kramar",
+   "Snizhana Gaidai",
+   "Maksym Kremenskoy",
+   "Olga Chernyayeva",
+   "Daria Polupan",
+   "Olga Vassilyeva",
+   "Nataliia Strutynska"
+  ],
+  "journal": "ChemistryOpen",
+  "publisher": "",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1002/open.70354",
+  "url": "https://doi.org/10.1002/open.70354",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Heterostructures",
+   "Photocatalysis",
+   "Semiconductors",
+   "ZnO"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "cc0f45d4f9405e2f",
   "title": "Harnessing edge-protonation and π-π stacking in all-organic g-C3N4/polythiophene heterostructures for superior photocatalytic charge dynamics",
   "authors": [

@@ -1477,6 +1477,41 @@
   "issn": ""
  },
  {
+  "id": "beda484da2476a9b",
+  "title": "Construction of a proposed indirect Z-scheme heterojunction with BiVO4/CQDs/pg-C3N4 for efficient photocatalytic degradation of Rhodamine B and photodynamic bacterial inactivation",
+  "authors": [
+   "Yiming Wan",
+   "Xiaolin Feng",
+   "Wenyuan Li",
+   "Hang Yuan",
+   "Caibo Yang",
+   "Yong Ye"
+  ],
+  "journal": "Journal of Nanoparticle Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-10-30",
+  "year": 2026,
+  "doi": "10.1007/s11051-026-06803-x",
+  "url": "https://doi.org/10.1007/s11051-026-06803-x",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Pollutant Degradation",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "BiVO4",
+   "Dye Degradation",
+   "Heterojunctions",
+   "Photocatalysis",
+   "Z-Scheme"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "b69a2789666483b1",
   "title": "Electrospun Ceramic Micro/Nanofiber Composites for Environmental Applications",
   "authors": [

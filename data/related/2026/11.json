@@ -1,5 +1,154 @@
 [
  {
+  "id": "aede8bce6b5b5260",
+  "title": "High-Entropy High-Density Single-Atom Synergy Inducing Axial Oxygen Coordination for Superior Bifunctional Oxygen Electrocatalysis",
+  "authors": [
+   "Junyang Zhou",
+   "Xiong Du",
+   "Jian Chen",
+   "Lielie He",
+   "Hui Chen",
+   "Yuwei Tang",
+   "Shuo Zhao",
+   "Hao Fu",
+   "Mengran Wang",
+   "Shudong Chen",
+   "Yanqing Lai",
+   "Yangen Zhou"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acscatal.6c07739",
+  "url": "https://doi.org/10.1021/acscatal.6c07739",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Evolution",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "7d34e9078c4315c7",
+  "title": "Neutrophil‐Targeting Zinc Doped Layered Double Hydroxide for Immunotherapy of Peritoneal Ovarian Cancer Metastasis via Reprogramming Tumor‐Associated Neutrophils",
+  "authors": [
+   "Yi Gao, Jie Shen, Hong Wang, Bangguo Wei, Huichao Wang, Jiale Gao, Guoxin Jing, Shilong Wang, Ang Li"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/advs.78688",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78688?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": "2198-3844"
+ },
+ {
+  "id": "7035ccf3a90b6e7a",
+  "title": "Tuning Frontier Orbital Energy Levels of Ru Single‐Atom Catalysts for Alkali‐Free HMF Oxidation",
+  "authors": [
+   "Yisong Zhou, Jiawei Xie, Chang-An Zhou, Chao Wang, Lei Song, Kui Ma, Hairong Yue, Ji-Jun Zou"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/anie.8775190",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8775190?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "4cb2d7f99b5a7774",
+  "title": "Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction",
+  "authors": [
+   "Long Zhang",
+   "Zhaojie Tan",
+   "Renjie Mo",
+   "Long Li",
+   "Ivo A. W. Filot",
+   "Emiel J. M. Hensen",
+   "Yaqiong Su"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acscatal.6c07896",
+  "url": "https://doi.org/10.1021/acscatal.6c07896",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Charge Transfer",
+   "Data-Driven",
+   "First-Principles",
+   "Machine Learning",
+   "Oxygen Evolution",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 26,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "356619ffa51313a9",
+  "title": "Topotactic Transformation of 2D Hydrogen‐Bonded Organic Frameworks Into 3D Single‐Atom Lattices via Water‐Mediated Interlayer Secondary Coordination",
+  "authors": [
+   "Changsheng Du, Xingjie Wang, Yinyue Zhang, Jichen Dong, Hang Tian, Junli Ren, Liqin Ye, Yunke Jin, Yiling Sun, Enyu Wu, Bin Li, Peng Li"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/anie.6517042",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6517042?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": "1521-3773"
+ },
+ {
   "id": "e6bc74a771044beb",
   "title": "Selective synthesis of 1T and 2H MoS2 via atomic spacing–tuned magnetic susceptibility",
   "authors": [
@@ -83,6 +232,31 @@
   "relevance_score": 23,
   "affiliations": [],
   "added": "2026-11-29",
+  "issn": "2198-3844"
+ },
+ {
+  "id": "76f35381272d6eb4",
+  "title": "Mixed‐Valence Atomic‐Layer Iridium Patches Enhance Alkaline Hydrogen Evolution",
+  "authors": [
+   "Payam Ahmadian Koudakan, Xiaobin Hao, Rui Guo, Omid Mazaheri, Matthias Pichler, Qinjian Luo, Bufeng Zhang, Shuaijun Pan"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1002/advs.77700",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77700?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
   "issn": "2198-3844"
  },
  {
@@ -988,6 +1162,33 @@
   "affiliations": [],
   "added": "2026-11-16",
   "issn": "1521-4095"
+ },
+ {
+  "id": "509292a550fa3628",
+  "title": "Adsorption–Catalysis Synergy of Carbon‐Supported Single‐Atom Catalysts in Li─S Batteries",
+  "authors": [
+   "Wei Du",
+   "Jingxian Yu",
+   "Shengping Wang"
+  ],
+  "journal": "ChemSusChem",
+  "publisher": "Wiley",
+  "published": "2026-11-14",
+  "year": 2026,
+  "doi": "10.1002/cssc.71213",
+  "url": "https://doi.org/10.1002/cssc.71213",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
  },
  {
   "id": "e05618070645be2e",

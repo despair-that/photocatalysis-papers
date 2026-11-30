@@ -34432,6 +34432,42 @@
   "added": "2026-07-24"
  },
  {
+  "id": "63c55a94968c62e3",
+  "title": "Enhanced photocatalytic reactions via plasmonic metal-semiconductor heterostructures combing with solid-liquid-gas interfaces",
+  "authors": [
+   "Shan-Jiang Wang",
+   "Xiao-Yang Zhang",
+   "Dan Su",
+   "Xi Yan",
+   "Huan-Li Zhou",
+   "Xiao-Mei Xue",
+   "Yun-Fan Wang",
+   "Tong Zhang"
+  ],
+  "journal": "Applied Catalysis B: Environmental",
+  "publisher": "Elsevier BV",
+  "published": "2022-06-01",
+  "year": 2022,
+  "doi": "10.1016/j.apcatb.2022.121102",
+  "url": "https://doi.org/10.1016/j.apcatb.2022.121102",
+  "source": "crossref",
+  "categories": [
+   "Plasmonic Photocatalysis",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterostructures",
+   "Photocatalysis",
+   "Plasmonics",
+   "Semiconductors"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "6194f7d5bd01598e",
   "title": "Enhanced photo-Fenton degradation of fluoroquinolones in water assisted by a 3D composite sponge complexed with a S-scheme MoS2/Bi2S3/BiVO4 ternary photocatalyst",
   "authors": [

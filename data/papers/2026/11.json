@@ -1,5 +1,110 @@
 [
  {
+  "id": "fca969c6859f13e4",
+  "title": "Bismuth-doped CdO2 with engineered band gap for synergistic photocatalytic dye removal and bacterial inactivation",
+  "authors": [
+   "Nisar Khan",
+   "Tamanna Gul",
+   "Falak Naz",
+   "Muhammad Sadiq",
+   "Idrees Khan",
+   "Khalid Saeed"
+  ],
+  "journal": "Chemical Papers",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1007/s11696-026-06167-5",
+  "url": "https://doi.org/10.1007/s11696-026-06167-5",
+  "source": "crossref",
+  "categories": [
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Photocatalysis"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "ddff9b9e6c14a2bc",
+  "title": "Visible-Light-Driven Manganese-Catalyzed Vicinal Dibromination of Alkenes with Dibromomethane",
+  "authors": [
+   "Ning Yan",
+   "Yi Wang",
+   "Ming Bao",
+   "Xiaoqiang Yu"
+  ],
+  "journal": "The Journal of Organic Chemistry",
+  "publisher": "American Chemical Society",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1021/acs.joc.6c02079",
+  "url": "https://doi.org/10.1021/acs.joc.6c02079",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "LMCT",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 74,
+  "affiliations": [
+   "Dalian University of Technology"
+  ],
+  "added": "2026-11-30",
+  "issn": "0022-3263"
+ },
+ {
+  "id": "7504cef3547f9a78",
+  "title": "Effective photocatalytic degradation of dye mixtures using Ni doped SnO 2 nanoparticles under simulated sunlight",
+  "authors": [
+   "Zinab H Bakr",
+   "Dalia Hamad",
+   "A Z Mahmoud"
+  ],
+  "journal": "Physica Scripta",
+  "publisher": "IOP Publishing",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1088/1402-4896/aec3e6",
+  "url": "https://doi.org/10.1088/1402-4896/aec3e6",
+  "source": "crossref",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Co-catalysts & Surface",
+   "Photoredox & Organic Synthesis",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Band Gap",
+   "Doping",
+   "Dye Degradation",
+   "Electron-Hole Pairs",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Photoluminescence",
+   "Radical Chemistry",
+   "Recyclability",
+   "Simulated Sunlight",
+   "TiO2"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "cba11804fa9976f7",
   "title": "Synergistic modulation of charge separation by solid-solution engineering and bi/oxygen vacancy co-decoration in Bi4Ta0.75Nb0.25O8Br for enhanced piezo-photocatalysis",
   "authors": [
@@ -33,6 +138,320 @@
   "affiliations": [],
   "added": "2026-11-29",
   "issn": ""
+ },
+ {
+  "id": "a0da8d17970cdf59",
+  "title": "Covalent Organic Frameworks (COFs) for Photocatalytic Environmental Remediation and Energy Applications: Mechanisms, Applications, and Future Perspectives",
+  "authors": [
+   "Hritankhi Tripathy",
+   "Jawaharlal Nehru Garimella",
+   "Arvind Kumar"
+  ],
+  "journal": "Energy, environment, and sustainability",
+  "publisher": "Springer Nature",
+  "published": "2026-11-29",
+  "year": 2026,
+  "doi": "10.1007/978-981-92-7795-7_4",
+  "url": "https://doi.org/10.1007/978-981-92-7795-7_4",
+  "source": "openalex",
+  "categories": [
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "COFs",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "National Institute of Technology Rourkela",
+   "Karunya University"
+  ],
+  "added": "2026-11-30",
+  "issn": "2522-8366"
+ },
+ {
+  "id": "8da36f63ab5f4924",
+  "title": "Nano-Catalytic Routes for Biomass Conversion: From Thermochemical to Photocatalytic Processes",
+  "authors": [
+   "Akash Balakrishnan",
+   "Mahendra Chinthala"
+  ],
+  "journal": "Energy, environment, and sustainability",
+  "publisher": "Springer Nature",
+  "published": "2026-11-29",
+  "year": 2026,
+  "doi": "10.1007/978-981-92-7795-7_7",
+  "url": "https://doi.org/10.1007/978-981-92-7795-7_7",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "SRM University, Andhra Pradesh",
+   "National Institute of Technology Rourkela"
+  ],
+  "added": "2026-11-30",
+  "issn": "2522-8366"
+ },
+ {
+  "id": "f3c786bcd7eddc82",
+  "title": "Three-Motif Molecular Junction Covalent Organic Frameworks for Efficient Photocatalytic Overall Water Splitting.",
+  "authors": [
+   "Bai LW",
+   "Dong H",
+   "Zhao ZH",
+   "Liu Y",
+   "Ma YX",
+   "Wang X",
+   "Wang Y",
+   "Zhang FM",
+   "Lan YQ."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/anie.1606276",
+  "url": "https://doi.org/10.1002/anie.1606276",
+  "source": "europepmc",
+  "categories": [
+   "Water Splitting",
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "COFs",
+   "Charge Separation",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Water Splitting"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "b0702d079400bcd7",
+  "title": "Effects of titanium dioxide nanoparticles concentrations on the removal efficiency of nutrients and antibiotics by different microalgae-based technologies for swine wastewater.",
+  "authors": [
+   "Fu H",
+   "Zhao C",
+   "Jia F",
+   "Wang Z",
+   "Zhao Y",
+   "Zhang H."
+  ],
+  "journal": "World journal of microbiology & biotechnology",
+  "publisher": "",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1007/s11274-026-05444-5",
+  "url": "https://doi.org/10.1007/s11274-026-05444-5",
+  "source": "europepmc",
+  "categories": [
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Photocatalysis",
+   "Pollutants",
+   "ROS",
+   "TiO2",
+   "Wastewater"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "af4382b24f4364fb",
+  "title": "Synergistic charge transfers in NaNbO3/g-C3N5 S-scheme heterojunction for enhanced photocatalytic and electrochemical studies",
+  "authors": [
+   "Roopashree B.N.",
+   "K. Gurushantha",
+   "Nagaraju Kottam",
+   "Ashly P.C.",
+   "Shankar Shashidhar"
+  ],
+  "journal": "Topics in Catalysis",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1007/s11244-026-02374-2",
+  "url": "https://doi.org/10.1007/s11244-026-02374-2",
+  "source": "openalex",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Heterojunctions",
+   "Photocatalysis",
+   "S-Scheme"
+  ],
+  "relevance_score": 87,
+  "affiliations": [
+   "Ramaiah Institute of Technology",
+   "Visvesvaraya Technological University",
+   "New Horizon College of Engineering"
+  ],
+  "added": "2026-11-30",
+  "issn": "1022-5528"
+ },
+ {
+  "id": "ab69808237dfd278",
+  "title": "Photocatalysis for CO₂-to-C₂⁺ Solar Fuels: Mechanisms and Structure–Selectivity Relationships",
+  "authors": [
+   "Pankaj Popatrao Yenare",
+   "Rohini Dattatraya Patare",
+   "Kailas Khandu Sanap"
+  ],
+  "journal": "Topics in Catalysis",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1007/s11244-026-02373-3",
+  "url": "https://doi.org/10.1007/s11244-026-02373-3",
+  "source": "openalex",
+  "categories": [
+   "Solar Fuels"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Solar Fuels"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "Marathwada Mitra Mandal's College of Engineering",
+   "Gokhale Education Society"
+  ],
+  "added": "2026-11-30",
+  "issn": "1022-5528"
+ },
+ {
+  "id": "aadc516703a3b14f",
+  "title": "Surface-Enhanced Raman Scattering and Electronic Spectroscopies to Evaluate the Catalytic Performance of Ag/ZnO Plasmonic Photocatalysts for the Photodegradation of Cationic and Anionic Dyes",
+  "authors": [
+   "Patrícia Barros dos Santos",
+   "Thayla C. A. Coelho",
+   "Gustavo F. S. Andrade"
+  ],
+  "journal": "ACS Omega",
+  "publisher": "American Chemical Society",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c08855",
+  "url": "https://doi.org/10.1021/acsomega.6c08855",
+  "source": "openalex",
+  "categories": [
+   "Plasmonic Photocatalysis",
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Dye Degradation",
+   "Photocatalysis",
+   "Photodegradation",
+   "Plasmonic",
+   "Plasmonics",
+   "Pollutants",
+   "Visible Light",
+   "ZnO"
+  ],
+  "relevance_score": 96,
+  "affiliations": [
+   "Universidade Federal de Juiz de Fora"
+  ],
+  "added": "2026-11-30",
+  "issn": "2470-1343"
+ },
+ {
+  "id": "a248d62d5868e45a",
+  "title": "ZrSe2/GaAs van der Waals heterojunction: A direct Z-scheme photocatalyst with high catalytic activity for overall water-splitting under acidic and alkaline conditions",
+  "authors": [
+   "Yan Zhang",
+   "Ze Zhou",
+   "Xian-Min Meng",
+   "Shi-Hao Xu",
+   "Liu Bo-Yu",
+   "Li Duan"
+  ],
+  "journal": "Journal of Physics and Chemistry of Solids",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1016/j.jpcs.2026.114309",
+  "url": "https://doi.org/10.1016/j.jpcs.2026.114309",
+  "source": "openalex",
+  "categories": [
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photocatalysis",
+   "Z-Scheme"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "Chang'an University"
+  ],
+  "added": "2026-11-30",
+  "issn": "0022-3697"
+ },
+ {
+  "id": "9970240de458cd3f",
+  "title": "Dual-Defect Engineering in g-C3N4 with Atomically Dispersed Ni for Efficient Visible-Light Photocatalytic H2O2 Production",
+  "authors": [
+   "Yaqi Zhang",
+   "Hongbing Wang",
+   "Qianqian Shang",
+   "Xingjun Yao",
+   "Rui Ding",
+   "Shiva Pandeya",
+   "Fatemeh Davar",
+   "Ziliang Li",
+   "mohammad reza Loghman estarki",
+   "Mahesh Kumar Joshi"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1016/j.ijhydene.2026.158853",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.158853",
+  "source": "openalex",
+  "categories": [
+   "Solar Fuels",
+   "g-C3N4 & Carbon Materials",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Defect Engineering",
+   "H2O2 Production",
+   "Photocatalysis",
+   "Visible Light",
+   "g-C3N4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [
+   "Liaocheng University",
+   "Tribhuvan University",
+   "Isfahan University of Technology",
+   "Malek Ashtar University of Technology"
+  ],
+  "added": "2026-11-30",
+  "issn": "0360-3199"
  },
  {
   "id": "972919e95809a622",
@@ -74,6 +493,38 @@
   "issn": ""
  },
  {
+  "id": "90861d97c944c1dd",
+  "title": "Integrated electrochemical sensing and sunlight-driven photocatalytic removal of perfluorooctanoic acid in water samples using ZnS/WS2/f-MWCNTs",
+  "authors": [
+   "Aravindan Santhan",
+   "Agnes Felicia Roy Ishidhor Rajan",
+   "Kuo-Yuan Hwa",
+   "Slava V. Rotkin"
+  ],
+  "journal": "Journal of Water Process Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1016/j.jwpe.2026.111303",
+  "url": "https://doi.org/10.1016/j.jwpe.2026.111303",
+  "source": "openalex",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Sunlight-Driven",
+   "ZnS"
+  ],
+  "relevance_score": 71,
+  "affiliations": [
+   "National Taipei University of Technology",
+   "Pennsylvania State University"
+  ],
+  "added": "2026-11-30",
+  "issn": "2214-7144"
+ },
+ {
   "id": "8d7565af6e82fde4",
   "title": "Benchmarking the photophysics of a rigid square-planar Ni(II) complex using GASSCF, MC-PDFT, and TDDFT.",
   "authors": [
@@ -106,6 +557,35 @@
   "issn": ""
  },
  {
+  "id": "86817b7038edf3d6",
+  "title": "Classification design and performance optimization of Cu-based photocatalysts: Mechanisms and advances in product selectivity for PCO2RR",
+  "authors": [
+   "Yana Luo",
+   "Jiale Wang",
+   "Feng Gao",
+   "Qingyi Lu"
+  ],
+  "journal": "Journal of Power Sources",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1016/j.jpowsour.2026.242086",
+  "url": "https://doi.org/10.1016/j.jpowsour.2026.242086",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Nanjing University"
+  ],
+  "added": "2026-11-30",
+  "issn": "0378-7753"
+ },
+ {
   "id": "7f35021b059f2bde",
   "title": "PER- AND POLYFLUOROALKYL SUBSTANCES (PFAS) DESTRUCTION AND MINERALIZATION: SCALABLE, ENERGY-EFFICIENT STRATEGIES FOR WATER AND ENVIRONMENTAL REMEDIATION",
   "authors": [
@@ -133,6 +613,254 @@
   ],
   "added": "2026-11-29",
   "issn": "2980-4213"
+ },
+ {
+  "id": "6e7f573548b258a1",
+  "title": "MoO3–ZnO–C3N4 ternary nanohybrid for electrochemical monitoring of fenbendazole and visible-light photocatalytic degradation of organic pollutants",
+  "authors": [
+   "Zhenshan Zhang",
+   "Xia Feng",
+   "Cuiqiong Wang",
+   "Yu Long",
+   "Zhu Wu",
+   "唐彤"
+  ],
+  "journal": "Environmental Geochemistry and Health",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1007/s10653-026-03588-9",
+  "url": "https://doi.org/10.1007/s10653-026-03588-9",
+  "source": "openalex",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Pollutants",
+   "Visible Light",
+   "ZnO"
+  ],
+  "relevance_score": 87,
+  "affiliations": [
+   "Changsha Medical University"
+  ],
+  "added": "2026-11-30",
+  "issn": "0269-4042"
+ },
+ {
+  "id": "58692b95ca3e5908",
+  "title": "Tuning cocatalyst composition: From Pt to Rux-Pt1-x on TiO2 photoanodes for improved photoelectrocatalytic water splitting",
+  "authors": [
+   "Sanaz Chamani",
+   "David M. Köpfler",
+   "Malek Y. S. Ibrahim",
+   "Dong-Won Kwon",
+   "Se Yun Kim",
+   "Per Morgen",
+   "Sašo Gyergyek",
+   "Hadi Jahangiri",
+   "Raghunandan Sharma",
+   "Shuang Ma Andersen"
+  ],
+  "journal": "Fuel",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1016/j.fuel.2026.142400",
+  "url": "https://doi.org/10.1016/j.fuel.2026.142400",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Co-catalysts & Surface",
+   "Water Splitting",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Co-catalysts",
+   "DFT",
+   "Oxygen Evolution",
+   "Photoanodes",
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "Photoluminescence",
+   "TiO2",
+   "Water Splitting"
+  ],
+  "relevance_score": 96,
+  "affiliations": [
+   "University of Southern Denmark",
+   "Gyeongsang National University",
+   "Jožef Stefan Institute",
+   "Jožef Stefan International Postgraduate School",
+   "Koç University"
+  ],
+  "added": "2026-11-30",
+  "issn": "0016-2361"
+ },
+ {
+  "id": "54c43d4bfee4882f",
+  "title": "Electronic Structure Modulation of Nanocrystalline CeO2 by Boron Doping for Enhanced Photocatalytic Hydrogen Production",
+  "authors": [
+   "Jil Rose Perutil",
+   "Palash Jyoti Gogoi",
+   "Manish Kumar Verma",
+   "Shamita Dessai",
+   "Nikhil N. Rao",
+   "Mukul Gupta",
+   "Roshan Castelino",
+   "Neena S. John"
+  ],
+  "journal": "ACS Applied Energy Materials",
+  "publisher": "American Chemical Society",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acsaem.6c02485",
+  "url": "https://doi.org/10.1021/acsaem.6c02485",
+  "source": "openalex",
+  "categories": [
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "Charge Separation",
+   "DFT",
+   "Defect Engineering",
+   "Doping",
+   "Electron-Hole Pairs",
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Oxygen Vacancies",
+   "Photocatalysis",
+   "Solar Hydrogen"
+  ],
+  "relevance_score": 98,
+  "affiliations": [
+   "Manipal Academy of Higher Education",
+   "Centre for Nano and Soft Matter Sciences",
+   "St Joseph's University, Bengaluru, India",
+   "UGC DAE Consortium for Scientific Research"
+  ],
+  "added": "2026-11-30",
+  "issn": "2574-0962"
+ },
+ {
+  "id": "16fcff6f62fb7a80",
+  "title": "Long- and Near-Range Electronic Modulation of Operando-Formed Pd-*OH Ensemble for Photocatalytic CH 4 Carbonylation to CH 3 COOH.",
+  "authors": [
+   "Si F",
+   "Lv M",
+   "Li M",
+   "Bai J",
+   "Li Y",
+   "Hou T",
+   "Li Y."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/anie.9367323",
+  "url": "https://doi.org/10.1002/anie.9367323",
+  "source": "europepmc",
+  "categories": [
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "0b0ff1f069d8480d",
+  "title": "Source Code for \"Predictive Reliability and Uncertainty for Pharmaceutical Removal by Photocatalytic Membranes under Molecular and Study-Level Transfer\"",
+  "authors": [
+   "Bouchra El Boujdaini"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.5281/zenodo.24626286",
+  "url": "https://doi.org/10.5281/zenodo.24626286",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Mohamed I University"
+  ],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
+  "id": "06aaa89dfdc62c06",
+  "title": "Hierarchical Flower-Like SnSe/NiSe Heterojunction for Efficient Solar-Driven Water Oxidation",
+  "authors": [
+   "Priya Pandey",
+   "Bheem Singh",
+   "Pooja Rani",
+   "Aswathi Pullan Kunnan",
+   "Lisha Raghavan",
+   "Ramakrishnan Ganesan",
+   "Somnath C. Roy",
+   "Vinay Shankar Pandey",
+   "Sunil Singh Kushvaha"
+  ],
+  "journal": "ACS Applied Electronic Materials",
+  "publisher": "American Chemical Society",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acsaelm.6c01954",
+  "url": "https://doi.org/10.1021/acsaelm.6c01954",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "2D Materials",
+   "Sacrificial Reagents"
+  ],
+  "tags": [
+   "Band Alignment",
+   "Charge Carriers",
+   "Charge Separation",
+   "Charge Transfer",
+   "Heterojunctions",
+   "Na2S/Na2SO3",
+   "Nanosheets",
+   "Photoelectrochemistry",
+   "Photogenerated Carriers",
+   "Water Splitting"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "National Institute of Technology Delhi",
+   "Council of Scientific and Industrial Research",
+   "CSIR National Physical Laboratory of India",
+   "Academy of Scientific and Innovative Research",
+   "Indian Institute of Technology Madras",
+   "Birla Institute of Technology and Science - Hyderabad Campus",
+   "Birla Institute of Technology and Science, Pilani"
+  ],
+  "added": "2026-11-30",
+  "issn": "2637-6113"
  },
  {
   "id": "fd75a1d0ab6a8dc8",
@@ -604,6 +1332,34 @@
   "issn": "2470-1343"
  },
  {
+  "id": "c4f10b9558586add",
+  "title": "Light‐Driven Decarboxylation Reactions",
+  "authors": [
+   "Guodong Zhang"
+  ],
+  "journal": "Wiley eBooks",
+  "publisher": "Wiley",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1002/9783527854752.ch8",
+  "url": "https://doi.org/10.1002/9783527854752.ch8",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Organic Synthesis",
+   "Photocatalysis",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "Yangzhou University"
+  ],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "c42bb3c523f7cedf",
   "title": "Mechanistic Insights into CO2 Photoreduction to HCOOH on BH- and NH-Modified g‑C3N4‑Based Photocatalysts",
   "authors": [
@@ -716,6 +1472,41 @@
   ],
   "added": "2026-11-29",
   "issn": "1528-7483"
+ },
+ {
+  "id": "95919ee0cab7f235",
+  "title": "Photocatalytic Conversion of Polyethylene and Polypropylene: Mechanisms, Catalysts, and Sustainable Upcycling Strategies",
+  "authors": [
+   "Yunfei Liu",
+   "Peng Hu"
+  ],
+  "journal": "Wiley eBooks",
+  "publisher": "Wiley",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1002/9783527854752.ch19",
+  "url": "https://doi.org/10.1002/9783527854752.ch19",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Charge Transfer",
+   "LMCT",
+   "Photocatalysis",
+   "Semiconductors",
+   "Visible Light",
+   "ZnO"
+  ],
+  "relevance_score": 89,
+  "affiliations": [
+   "Sun Yat-sen University"
+  ],
+  "added": "2026-11-30",
+  "issn": ""
  },
  {
   "id": "952f0e0f9def3d6a",
@@ -1422,6 +2213,37 @@
   "relevance_score": 88,
   "affiliations": [],
   "added": "2026-11-29",
+  "issn": ""
+ },
+ {
+  "id": "015d15a0ee847af7",
+  "title": "Photochemical Transformation of Liquid Alkanes",
+  "authors": [
+   "Muneer-ul-Shafi Bhat",
+   "Wei Shu"
+  ],
+  "journal": "Wiley eBooks",
+  "publisher": "Wiley",
+  "published": "2026-11-27",
+  "year": 2026,
+  "doi": "10.1002/9783527854752.ch11",
+  "url": "https://doi.org/10.1002/9783527854752.ch11",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 64,
+  "affiliations": [
+   "Southern University of Science and Technology"
+  ],
+  "added": "2026-11-30",
   "issn": ""
  },
  {
@@ -36802,6 +37624,40 @@
   "issn": "0008-6223"
  },
  {
+  "id": "f537610e8c7a68fd",
+  "title": "Preparation of Carbon Coral Nitride (CCN)/Iron Phthalocyanine (FePc) Composite Photocatalyst and Its Photo-Fenton Degradation of Tetracycline",
+  "authors": [
+   "Yuezhen Tang",
+   "Lijing Wang",
+   "Enbo Li",
+   "Yue Zhang",
+   "Zuwang Zhao",
+   "Yangyang Liu",
+   "Xin Cui",
+   "Xue Lin",
+   "Junyou Shi",
+   "Yuanzhi Hong"
+  ],
+  "journal": "Journal of Physics and Chemistry of Solids",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1016/j.jpcs.2026.114310",
+  "url": "https://doi.org/10.1016/j.jpcs.2026.114310",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "f2b26ed09b3f74ef",
   "title": "Research data for green synthesis of TiO₂ nanoparticles using Acacia auriculiformis, Curcuma longa, and Tamarindus indica plant extracts: Physicochemical properties, photocatalytic degradation, and kinetic behavior",
   "authors": [
@@ -37187,6 +38043,36 @@
   "issn": ""
  },
  {
+  "id": "ddb62cc3882fde18",
+  "title": "Regenerable Ti3C2Tx loaded with Bi2S3@MoS2 for efficient photocatalytic degradation of tetracycline",
+  "authors": [
+   "Huan Xi",
+   "Tianqi Gao",
+   "Haimeng Huang",
+   "Ziming Zheng"
+  ],
+  "journal": "Journal of Nanoparticle Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1007/s11051-026-06802-y",
+  "url": "https://doi.org/10.1007/s11051-026-06802-y",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "MoS2",
+   "Photocatalysis"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-11-30",
+  "issn": ""
+ },
+ {
   "id": "db464982a7999afb",
   "title": "MOF-derived Zn/N-modified TiO2 for efficient photocatalytic hydrogen evolution",
   "authors": [
@@ -37338,6 +38224,39 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-10-03",
+  "issn": ""
+ },
+ {
+  "id": "d30a65ec24666326",
+  "title": "Engineering mesoporous hollow nitrogen-rich graphitic carbon nitride (g-C3N5) photocatalyst with ROS-driven photo-degradation of tetracycline and microbial inhibition",
+  "authors": [
+   "Aslisha Champati",
+   "Abanti Pradhan",
+   "Brundabana Naik",
+   "Pratyush Kumar Sahu",
+   "Alaka Rath"
+  ],
+  "journal": "Journal of Nanoparticle Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1007/s11051-026-06804-w",
+  "url": "https://doi.org/10.1007/s11051-026-06804-w",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation",
+   "g-C3N4 & Carbon Materials"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Carbon Nitride",
+   "Photocatalysis",
+   "Photodegradation",
+   "g-C3N4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-11-30",
   "issn": ""
  },
  {
@@ -38089,6 +39008,42 @@
   "relevance_score": 52,
   "affiliations": [],
   "added": "2026-11-02",
+  "issn": ""
+ },
+ {
+  "id": "9c169e32fe0a25ac",
+  "title": "Heterophase of anodic TiO2 nanostructures: characterisation and photocatalytic degradation of methylene blue",
+  "authors": [
+   "Assane Talla",
+   "Arnold Mutubuki",
+   "Andi I. Pujirana",
+   "Sinoyolo Ngongo",
+   "William E. Goosen",
+   "Ettienne Minnaar",
+   "Andre Venter",
+   "Zelalem N. Urgessa",
+   "Johannes R. Botha"
+  ],
+  "journal": "Journal of Nanoparticle Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1007/s11051-026-06808-6",
+  "url": "https://doi.org/10.1007/s11051-026-06808-6",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Photocatalysis",
+   "Pollutants",
+   "TiO2"
+  ],
+  "relevance_score": 79,
+  "affiliations": [],
+  "added": "2026-11-30",
   "issn": ""
  },
  {
