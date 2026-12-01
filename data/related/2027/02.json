@@ -30,6 +30,75 @@
   "issn": ""
  },
  {
+  "id": "a59835d03afb521a",
+  "title": "Tuning the optical properties and localized defect states of 1D CeOCl nanorods via oxygen vacancy engineering for efficient peroxymonosulfate activation towards the degradation of ofloxacin and bacterial inactivation",
+  "authors": [
+   "V. Vinotha Sre",
+   "Asad Syed",
+   "Ali H. Bahkali",
+   "Ling Shing Wong",
+   "Abdallah M. Elgorban",
+   "Meenakshi Verma",
+   "Abu ul Hassan S. Rana",
+   "S. Sudheer Khan"
+  ],
+  "journal": "Optical Materials",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.optmat.2026.118643",
+  "url": "https://doi.org/10.1016/j.optmat.2026.118643",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": ""
+ },
+ {
+  "id": "9b3f649462364bed",
+  "title": "PW11M-MOF-808/g-C3N4 (M=Zn, Cu, Ni, Co) heterostructures with hollow-structure for deep photo-thermal catalysis oxidation desulfurization performance",
+  "authors": [
+   "Wen-Wen Ma",
+   "Ke-Xin Liang",
+   "Wen-Qiang Liao",
+   "Yan-Jun Chen",
+   "Ping-Han Liu",
+   "Dan-Yi Zhang",
+   "Dong Li",
+   "Feng-Yang Bai",
+   "Xu Yang",
+   "Lin-Jiao Yang",
+   "Lian Kong",
+   "Zhen Zhao"
+  ],
+  "journal": "Molecular Catalysis",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.mcat.2026.116483",
+  "url": "https://doi.org/10.1016/j.mcat.2026.116483",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Heterostructures",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": ""
+ },
+ {
   "id": "8788bc2f8329ab08",
   "title": "Soft biopolymer-engineered g-C3N4 for metal-free selective sonophotocatalytic benzyl alcohol oxidation",
   "authors": [

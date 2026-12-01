@@ -1,5 +1,106 @@
 [
  {
+  "id": "8f0d66280bb587b7",
+  "title": "Interfacial Tafel Recombination Enables Chemical‐Electrochemical Coupling for Bipolar Hydrogen Production",
+  "authors": [
+   "Kaixun Li, Qi Liang, Yu Chen, Jingwen Jiang, Jiaming Miao, Zhipeng Sun, Yinlong Zhu, Shaochun Tang"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1002/anie.5026887",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5026887?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Related",
+   "Tafel"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "7ef87e872efedbb9",
+  "title": "Interfacial Phase‐Mediated Modulation of Metal Active Sites for Enhanced Hydrogen Evolution",
+  "authors": [
+   "Qian Lv, Mingyu Ma, Junyang Tan, Zhijie Wang, Ming Lin, Zhengyang Zhang, Jia Li, Kian Ping Loh, Zheng Liu"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1002/adma.75942",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75942?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": "1521-4095"
+ },
+ {
+  "id": "5e54f79da98f3343",
+  "title": "Atomically Engineered HfRu Dual‐Atom Coordination Enables Potent Radiosensitization for Radiocatalytic Immunotherapy",
+  "authors": [
+   "Bo Chen, Yinggang Wang, Hui Li, Chenqian Feng, Susu Xiao, Min Mu, Wei Yu, Bo Han, Rangrang Fan, Bingwen Zou, Gang Guo"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1002/advs.79035",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79035?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Dual-Atom Catalysts",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": "2198-3844"
+ },
+ {
+  "id": "e08017d933041a19",
+  "title": "Dual Synergy of Pr Single Atoms and In Situ Oxygen Vacancies Enables Interfacial Water Reorganization and Pathway Switching Toward Efficient Nitrate‐to‐Ammonia Electrosynthesis",
+  "authors": [
+   "Yuting Deng, Yongjie Wang, Zhongqing Jiang, Zhong-Jie Jiang"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/smll.76870",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76870?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": "1613-6810"
+ },
+ {
   "id": "aede8bce6b5b5260",
   "title": "High-Entropy High-Density Single-Atom Synergy Inducing Axial Oxygen Coordination for Superior Bifunctional Oxygen Electrocatalysis",
   "authors": [
@@ -35,6 +136,31 @@
   "affiliations": [],
   "added": "2026-11-30",
   "issn": ""
+ },
+ {
+  "id": "997c98ec27f9793a",
+  "title": "Tendon‐Inspired High‐Stiffness Adhesive Hydrogel Coating Enabling Efficient Micro‐Bubble Release in High‐Current Hydrogen Evolution",
+  "authors": [
+   "Min Jae Kim, Ziwen Fan, Jaemin Park, Jinsoo Yoon, Changhyun Seong, Kaiying Wang, Sunghak Park, Jaeyun Kim, Wooseok Yang"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1002/smll.76940",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76940?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": "1613-6810"
  },
  {
   "id": "7d34e9078c4315c7",

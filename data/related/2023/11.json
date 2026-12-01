@@ -36,5 +36,36 @@
   "affiliations": [],
   "added": "2026-11-16",
   "issn": ""
+ },
+ {
+  "id": "07d8ab9a308c31e0",
+  "title": "High efficient PMS activation by synergistic effects of bimetallic sulfide FeS2@MoS2 for rapid OFX degradation",
+  "authors": [
+   "Juan Tang",
+   "Jin Xu",
+   "Hengrui Zhang",
+   "Wen Liu",
+   "Hongna Li",
+   "Jianxin Xia",
+   "Xuan Xing"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2023-11-01",
+  "year": 2023,
+  "doi": "10.1016/j.cej.2023.146023",
+  "url": "https://doi.org/10.1016/j.cej.2023.146023",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-01",
+  "issn": ""
  }
 ]
