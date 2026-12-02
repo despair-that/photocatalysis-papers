@@ -22218,6 +22218,37 @@
   "added": "2026-07-24"
  },
  {
+  "id": "6f3fab4ce59bd2db",
+  "title": "Defect-Mediated Cu–S Pair Active Sites Modulating Proton Supply to Facilitate Overall CO 2 Photoreduction with H 2 O",
+  "authors": [
+   "Heng Cao",
+   "Xiaodi Zhu",
+   "Jiawei Xue",
+   "Ruyang Wang",
+   "Jiusi Shang",
+   "Peiyu Ma",
+   "Chengyuan Liu",
+   "Jun Bao"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2024-06-14",
+  "year": 2024,
+  "doi": "10.1021/acscatal.4c02857",
+  "url": "https://doi.org/10.1021/acscatal.4c02857",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction"
+  ],
+  "tags": [
+   "Photoreduction"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": ""
+ },
+ {
   "id": "65ec65d24716dfa8",
   "title": "Molecular Doping on Carbon Nitride for Efficient Photocatalytic Hydrogen Production",
   "authors": [

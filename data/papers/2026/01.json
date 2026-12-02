@@ -100861,6 +100861,40 @@
   "added": "2026-07-24"
  },
  {
+  "id": "49352b75aaa779b0",
+  "title": "Electron-withdrawing pyridine-functionalized g-C 3 N 4 -coordinated cobalt phthalocyanine for enhanced photocatalytic CO 2 reduction",
+  "authors": [
+   "Xuehua Zhang",
+   "Chunlei Su",
+   "Rui Shi",
+   "Mingming Li",
+   "Lili Fu",
+   "Rongji Liu",
+   "Yong Chen",
+   "Bin Li",
+   "Guangjin Zhang"
+  ],
+  "journal": "Industrial Chemistry & Materials",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2026-01-01",
+  "year": 2026,
+  "doi": "10.1039/d5im00296f",
+  "url": "https://doi.org/10.1039/d5im00296f",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoreduction",
+   "Visible Light"
+  ],
+  "relevance_score": 66,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": ""
+ },
+ {
   "id": "48eda514d9bc475b",
   "title": "Electronegativity-dictated selectivity of CH3OH versus CH4 in CO2 photoreduction on doped SnO2/TiO2 S-scheme heterojunctions",
   "authors": [

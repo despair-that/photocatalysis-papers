@@ -575,5 +575,40 @@
   "affiliations": [],
   "added": "2026-11-21",
   "issn": ""
+ },
+ {
+  "id": "218afe04d32bf73c",
+  "title": "Interface-engineered CNT/g-C3N4/Cu ternary nanocomposite with dual-channel charge transfer for solar-driven synchronous Cr(VI) reduction and organic pollutant degradation",
+  "authors": [
+   "Yan Wang",
+   "Wenxuan Ma",
+   "Wenzhi Li",
+   "Zhu Yang",
+   "Xiaochao Zhang",
+   "Na Li"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.apsusc.2026.169106",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169106",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Pollutants",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [
+   "Taiyuan University of Science and Technology",
+   "Taiyuan University of Technology"
+  ],
+  "added": "2026-12-02",
+  "issn": "0169-4332"
  }
 ]

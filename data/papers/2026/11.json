@@ -239,6 +239,80 @@
   "issn": ""
  },
  {
+  "id": "cf6ff4b8ee3d4a26",
+  "title": "Engineering heterogeneous CoN 5 single-sites in an aluminum-based coordination polymer for solar-driven CO 2 reduction.",
+  "authors": [
+   "Rojas-Luna R",
+   "Esquivel D",
+   "Roy S."
+  ],
+  "journal": "Materials advances",
+  "publisher": "",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1039/d6ma01278g",
+  "url": "https://doi.org/10.1039/d6ma01278g",
+  "source": "europepmc",
+  "categories": [
+   "Solar Fuels",
+   "Sacrificial Reagents"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Solar Fuels",
+   "TEOA"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": ""
+ },
+ {
+  "id": "cb8ae0296f83aa2e",
+  "title": "Ligand‐Engineered MOF Heterojunctions Redirect Photoelectrocatalytic CO 2 /NO 3 − Co‐Reduction Toward Selective Urea Synthesis",
+  "authors": [
+   "Xinyue Jia",
+   "Yuting Li",
+   "Chenjia Yang",
+   "Zhe Zhang",
+   "Tiantian Xu",
+   "Yanmin Guo",
+   "Jiao Chen",
+   "Mengyao She",
+   "Ping Liu",
+   "Shengyong Zhang",
+   "Jianli Li"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1002/anie.3894100",
+  "url": "https://doi.org/10.1002/anie.3894100",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "CO2 Reduction",
+   "Z-Scheme & Heterojunctions",
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Charge Separation",
+   "Heterojunctions",
+   "MOFs",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 82,
+  "affiliations": [
+   "Northwest University",
+   "Ministry of Education of the People's Republic of China"
+  ],
+  "added": "2026-12-02",
+  "issn": "1433-7851"
+ },
+ {
   "id": "c6e144569f59b819",
   "title": "Decoupling Plasmonic and Electron Relay Contributions in Gold-Loaded Covalent Organic Framework for Photocatalytic Carbon Dioxide Reduction.",
   "authors": [
@@ -817,6 +891,36 @@
   "issn": "0010-8545"
  },
  {
+  "id": "643b6669cdf711e9",
+  "title": "Beyond photoinduced electron transfer: Chloride-ion exchange as the dominant pathway in the CsPbBr₃–methyl Viologen dichloride system",
+  "authors": [
+   "P. Divya",
+   "K. Binduja",
+   "Livin Paul",
+   "K. Sandeep"
+  ],
+  "journal": "Journal of Photochemistry and Photobiology A Chemistry",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1016/j.jphotochem.2026.117912",
+  "url": "https://doi.org/10.1016/j.jphotochem.2026.117912",
+  "source": "openalex",
+  "categories": [
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Photoinduced ET"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "University of Calicut",
+   "Tel Aviv University"
+  ],
+  "added": "2026-12-02",
+  "issn": "1010-6030"
+ },
+ {
   "id": "42062c925951d572",
   "title": "Boosting Visible-Light Photo-Fenton Activity of g-C3N4 Through Ferrocene Functionalization",
   "authors": [
@@ -987,6 +1091,35 @@
   ],
   "added": "2026-12-01",
   "issn": "1944-8244"
+ },
+ {
+  "id": "3024e17aa6a1e6f1",
+  "title": "Influence of CO 2 exposure on the mechanical properties of cement-sand mortar incorporating titanium dioxide nanoparticles.",
+  "authors": [
+   "Dabiri R",
+   "Gharbani P",
+   "Khodadadi L",
+   "Torkanpouri KE",
+   "Abbaspour A."
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1039/d6ra06330f",
+  "url": "https://doi.org/10.1039/d6ra06330f",
+  "source": "europepmc",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "TiO2"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": ""
  },
  {
   "id": "29f9b1fa9eb8a11d",

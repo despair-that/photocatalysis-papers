@@ -169,6 +169,38 @@
   "issn": "2052-1545"
  },
  {
+  "id": "e77249a74a62da2f",
+  "title": "SYNTHESIS, CHARACTERIZATIONANDMULTIFUNCTIONAL APPLICATIONS OF CDS/TIO2/WO3NANOCOMPOSITE FOR PHOTOCATALYTICDYEDEGRADATION AND ANTIBACTERIALACTIVITY",
+  "authors": [
+   "M. Suresh",
+   "T. Thamaraikannan",
+   "R.M. Vimalathithan",
+   "P. Vadivel"
+  ],
+  "journal": "RASAYAN Journal of Chemistry",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.31788/rjc.2027.2019979",
+  "url": "https://doi.org/10.31788/rjc.2027.2019979",
+  "source": "openalex",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CdS",
+   "Photocatalysis",
+   "TiO2",
+   "WO3"
+  ],
+  "relevance_score": 79,
+  "affiliations": [
+   "Periyar University"
+  ],
+  "added": "2026-12-02",
+  "issn": "0974-1496"
+ },
+ {
   "id": "e5fa75282efdf335",
   "title": "Enhanced UV-photocatalytic removal of low concentration malachite green oxalate utilizing zinc oxide/ clinoptilolite zeolite nanocomposite in acidic solution: mechanism and kinetic study",
   "authors": [
@@ -367,6 +399,44 @@
   "affiliations": [],
   "added": "2026-11-11",
   "issn": ""
+ },
+ {
+  "id": "c61732ac27234fa8",
+  "title": "CONSTRUCTION OF TYPE-II SnWO4/Bi2WO6 HETEROSTRUCTURE FOR ENHANCED PHOTOCATALYTICTREATMENT OF TETRACYCLINE-CONTAMINATEDWATER",
+  "authors": [
+   "R. Kumar",
+   "P. Mathur",
+   "G. Kumar"
+  ],
+  "journal": "RASAYAN Journal of Chemistry",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.31788/rjc.2027.20110086",
+  "url": "https://doi.org/10.31788/rjc.2027.20110086",
+  "source": "openalex",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics",
+   "Z-Scheme & Heterojunctions",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Heterostructures",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 82,
+  "affiliations": [
+   "Bhagwant University",
+   "M.J.P. Rohilkhand University",
+   "Galgotias University"
+  ],
+  "added": "2026-12-02",
+  "issn": "0974-1496"
  },
  {
   "id": "c14269e81eecbbc7",
@@ -603,6 +673,41 @@
   ],
   "added": "2026-11-20",
   "issn": "2976-8683"
+ },
+ {
+  "id": "8fe23b0f7b9d0525",
+  "title": "FACILE SYNTHESIS OF SnO2 QUANTUMDOT-DECORATEDCU NANOWIRE HETEROSTRUCTURES FORENHANCEDPHOTOCATALYTIC PERFORMANCE",
+  "authors": [
+   "S. Suresh",
+   "C. Parthasaradhi Reddy"
+  ],
+  "journal": "RASAYAN Journal of Chemistry",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.31788/rjc.2027.2019976",
+  "url": "https://doi.org/10.31788/rjc.2027.2019976",
+  "source": "openalex",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Pollutant Degradation",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Heterostructures",
+   "Photocatalysis",
+   "Pollutants",
+   "Wastewater"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "Siddhartha Medical College",
+   "Institute of Engineering",
+   "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology"
+  ],
+  "added": "2026-12-02",
+  "issn": "0974-1496"
  },
  {
   "id": "8fa18891e2340b34",
@@ -1049,6 +1154,47 @@
   "issn": ""
  },
  {
+  "id": "52555ba1497478be",
+  "title": "PREPARATION AND CHARACTERIZATIONOFCd(1−X)Sm(X)S/REDUCED GRAPHENE OXIDE COMPOSITESBYULTRASONICATION METHOD ANDTHEIRPHOTOCATALYTIC DEGRADATION OF METHYLORANGEDYE",
+  "authors": [
+   "R. Kiruthika",
+   "S. Jayanthi",
+   "H. Naresh",
+   "A. Geetha",
+   "N. Anbil Saradha"
+  ],
+  "journal": "RASAYAN Journal of Chemistry",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.31788/rjc.2027.2019918",
+  "url": "https://doi.org/10.31788/rjc.2027.2019918",
+  "source": "openalex",
+  "categories": [
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "g-C3N4 & Carbon Materials",
+   "Co-catalysts & Surface",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "CdS",
+   "Charge Separation",
+   "Doping",
+   "Graphene",
+   "Photocatalysis",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "St. Joseph University",
+   "Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology"
+  ],
+  "added": "2026-12-02",
+  "issn": "0974-1496"
+ },
+ {
   "id": "523545cf4c0a6412",
   "title": "Synergistic piezo-enhanced photocatalytic effect of bimetallic (Ba/Bi)-codoped TiO",
   "authors": [
@@ -1262,6 +1408,31 @@
   "affiliations": [],
   "added": "2026-11-21",
   "issn": ""
+ },
+ {
+  "id": "37b534558ef8ea17",
+  "title": "Fe-Modified BiOBr Hollow Microtubes for In Situ H2O2 Generation and Activation in Photocatalytic Self-Fenton Oxidation",
+  "authors": [
+   "Yuqing Deng",
+   "Chun Cai"
+  ],
+  "journal": "Inorganic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qi02306a",
+  "url": "https://doi.org/10.1039/d6qi02306a",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": "2052-1545"
  },
  {
   "id": "314390cd23bf9fd3",
@@ -1574,6 +1745,36 @@
   "affiliations": [],
   "added": "2026-11-15",
   "issn": ""
+ },
+ {
+  "id": "0737ae64e742ea88",
+  "title": "Photocatalytic Vinyl Radical Cascade HAT/Cyclization: A Versatile Platform for Diverse Five-membered Carbocycles and Heterocycles",
+  "authors": [
+   "Mei Huang",
+   "Jing-Xi Deng",
+   "Yun-Xia Hu",
+   "Can-Quan Ye",
+   "Riyuan Tang",
+   "Bo Yang"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qo01343k",
+  "url": "https://doi.org/10.1039/d6qo01343k",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": "2052-4110"
  },
  {
   "id": "0595960d70828eaf",

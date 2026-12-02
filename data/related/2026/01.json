@@ -66,6 +66,34 @@
   "issn": ""
  },
  {
+  "id": "e020326e29cb5ed2",
+  "title": "Recent Advances in Mediator and Proton Relay Usage in Molecular Catalysis",
+  "authors": [
+   "Yu-Lin Chi",
+   "Wei-Shuo Chuang",
+   "Jing-Ke Lin",
+   "Yu-Heng Wang"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-01-08",
+  "year": 2026,
+  "doi": "10.1002/advs.202515364",
+  "url": "https://doi.org/10.1002/advs.202515364",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Tafel"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-02",
+  "issn": ""
+ },
+ {
   "id": "f4ccc9087e89100a",
   "title": "Decoupling CO 2 reduction and hydrogen evolution reactions on CuZn alloys by constructing asymmetric active microenvironments",
   "authors": [
