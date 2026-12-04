@@ -268,6 +268,37 @@
   "issn": ""
  },
  {
+  "id": "384ae8710a2ac46f",
+  "title": "δ-MnO2 nanoflowers as both framework and oxidation component in a direct Z-scheme heterojunction for visible-light methyl orange degradation",
+  "authors": [
+   "Jiawen Li",
+   "Weixing Lin",
+   "Bo Yan",
+   "Zhaohui Meng",
+   "Weiwei Cai",
+   "Yufeng Zhang",
+   "Xueao Zhang"
+  ],
+  "journal": "Materials Letters",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.matlet.2026.142058",
+  "url": "https://doi.org/10.1016/j.matlet.2026.142058",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Z-Scheme"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-04",
+  "issn": ""
+ },
+ {
   "id": "1188934f237f2566",
   "title": "Facet-defined CoNiO2 homointerfaces promote interfacial charge redistribution for photocatalytic CO2-to-fuel conversion",
   "authors": [

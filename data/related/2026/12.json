@@ -1,5 +1,30 @@
 [
  {
+  "id": "78751d8a936a7def",
+  "title": "Co/Au(111) Single‐Atom Alloy Enables On‐Surface Synthesis of Nanographene Through Methyl–Methyl Coupling",
+  "authors": [
+   "Xinzhe Wang, Liangbo Liang, Alexander A. Puretzky, Saban Hus, Jingsong Huang, Ganesh Narasimha, Jacob D. Teeter, Guangwu Li, Jishan Wu, An-Ping Li, Eric I. Altman, Mykola Telychko"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-02",
+  "year": 2026,
+  "doi": "10.1002/anie.6116086",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6116086?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-04",
+  "issn": "1521-3773"
+ },
+ {
   "id": "efa2997fd6931677",
   "title": "Electrochemical self-activation of TaS2 for hydrogen evolution – Revealing the mechanism and demonstrating the key role of H2S evolution and Pt doping",
   "authors": [
@@ -113,6 +138,35 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-11-11",
+  "issn": ""
+ },
+ {
+  "id": "c5876fa75109b31c",
+  "title": "NiCoCuMo Multimetallic Nanocatalysts on Coal Gasification Slag-Derived Carbon–Silica Composite Supports for Alkaline Hydrogen Evolution",
+  "authors": [
+   "Tehreem Ayaz",
+   "Mudassir Habib",
+   "Sara Khan",
+   "Xiuchen Qiao"
+  ],
+  "journal": "Environmental Research",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.envres.2026.126356",
+  "url": "https://doi.org/10.1016/j.envres.2026.126356",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-04",
   "issn": ""
  },
  {
@@ -326,6 +380,38 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-10-15",
+  "issn": ""
+ },
+ {
+  "id": "8ddf9ed473a3a517",
+  "title": "Multiscale engineering of MoS2-based electrocatalysts for enhanced HER: Extending the same material to a cascaded solar to hydrogen conversion",
+  "authors": [
+   "Jianyu Liu",
+   "Yi Wang",
+   "Yuefeng Li",
+   "Decheng Li",
+   "Linan Xu",
+   "Xiaodong Li",
+   "Yilei Yue",
+   "Song Lin"
+  ],
+  "journal": "Journal of Alloys and Compounds",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.jallcom.2026.192805",
+  "url": "https://doi.org/10.1016/j.jallcom.2026.192805",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-04",
   "issn": ""
  },
  {

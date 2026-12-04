@@ -28,5 +28,32 @@
   ],
   "added": "2026-10-02",
   "issn": "0960-1481"
+ },
+ {
+  "id": "f6d8c36e54b93900",
+  "title": "Biomass-derived poly(lactic acid) and poly(3-methyl-1,5-pentanediol sebacate) alternating multiblock copolymers with improved marine biodegradability and mechanical properties",
+  "authors": [
+   "Atsuki Takagi",
+   "Yu-I Hsu",
+   "Hiroshi Uyama"
+  ],
+  "journal": "Polymer Degradation and Stability",
+  "publisher": "Elsevier BV",
+  "published": "2025-06-01",
+  "year": 2025,
+  "doi": "10.1016/j.polymdegradstab.2025.111301",
+  "url": "https://doi.org/10.1016/j.polymdegradstab.2025.111301",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-04",
+  "issn": ""
  }
 ]

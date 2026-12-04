@@ -127,5 +127,33 @@
   "affiliations": [],
   "added": "2026-11-18",
   "issn": ""
+ },
+ {
+  "id": "7bd04070a1c37a8f",
+  "title": "Visible-light degradation of tetracycline using S-doped g-C3N4: Performance, stability, and degradation mechanism",
+  "authors": [
+   "Nur Izzah Kamarul Zaman",
+   "Nurfatehah Wahyuny Che Jusoh",
+   "Eleen Dayana Mohamed Isa"
+  ],
+  "journal": "Diamond and Related Materials",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.diamond.2026.114475",
+  "url": "https://doi.org/10.1016/j.diamond.2026.114475",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-04",
+  "issn": ""
  }
 ]

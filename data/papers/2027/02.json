@@ -419,6 +419,38 @@
   "issn": ""
  },
  {
+  "id": "69fad9f11e22ce86",
+  "title": "From photocatalytic pollutant degradation to enzyme inhibitory potential: Expanding the functional landscape of ZnO nanoparticles",
+  "authors": [
+   "G. Revathi",
+   "N. Uma Sangari",
+   "C. Keerthana"
+  ],
+  "journal": "Journal of Photochemistry and Photobiology",
+  "publisher": "Elsevier",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpap.2026.100330",
+  "url": "https://doi.org/10.1016/j.jpap.2026.100330",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Pollutants",
+   "ZnO"
+  ],
+  "relevance_score": 79,
+  "affiliations": [],
+  "added": "2026-12-04",
+  "issn": ""
+ },
+ {
   "id": "66ddbaf8382ab039",
   "title": "Cu-doped Bi2MoO6 with oxygen vacancies for efficient visible-light photocatalytic degradation of Rhodamine B",
   "authors": [
