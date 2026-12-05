@@ -103,6 +103,38 @@
   "issn": "2159-6867"
  },
  {
+  "id": "e18b21150464ffff",
+  "title": "Interfacial binding directs hierarchical photocatalytic disintegration of viral aerosols.",
+  "authors": [
+   "Liming Liu",
+   "Chenyang Zhou",
+   "Lipeng Ma",
+   "Zhurui Shen",
+   "Can Wang"
+  ],
+  "journal": "Journal of hazardous materials",
+  "publisher": "",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1016/j.jhazmat.2026.144389",
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144389",
+  "source": "pubmed",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Photocatalysis",
+   "ROS",
+   "TiO2"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-05",
+  "issn": ""
+ },
+ {
   "id": "ddff9b9e6c14a2bc",
   "title": "Visible-Light-Driven Manganese-Catalyzed Vicinal Dibromination of Alkenes with Dibromomethane",
   "authors": [
@@ -855,6 +887,52 @@
   "relevance_score": 55,
   "affiliations": [],
   "added": "2026-12-01",
+  "issn": ""
+ },
+ {
+  "id": "7c2a94e51accca6d",
+  "title": "Direct Z-scheme covalent organic framework/MoS2 heterojunction for efficient photocatalytic tetracycline degradation and bacterial inactivation.",
+  "authors": [
+   "Shuaishuai Guo",
+   "Jie Sun",
+   "Dingquan Li",
+   "Dongyang Xu",
+   "Zhenfei Zhu",
+   "Minjie Cao",
+   "Runze Sun",
+   "Xilin Xiao",
+   "Guowen Peng",
+   "Qingyi Zeng"
+  ],
+  "journal": "Journal of colloid and interface science",
+  "publisher": "",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1016/j.jcis.2026.142097",
+  "url": "https://doi.org/10.1016/j.jcis.2026.142097",
+  "source": "pubmed",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Co-catalysts & Surface",
+   "MOFs & COFs",
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "COFs",
+   "Charge Carriers",
+   "Heterojunctions",
+   "MoS2",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Pollutants",
+   "Wastewater",
+   "Z-Scheme"
+  ],
+  "relevance_score": 96,
+  "affiliations": [],
+  "added": "2026-12-05",
   "issn": ""
  },
  {

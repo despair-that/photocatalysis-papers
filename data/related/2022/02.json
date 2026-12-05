@@ -1,5 +1,37 @@
 [
  {
+  "id": "6e63b1b2be94f249",
+  "title": "Co-catalyst-free large ZnO single crystal for high-efficiency piezocatalytic hydrogen evolution from pure water",
+  "authors": [
+   "Biao Wang",
+   "Qian Zhang",
+   "Jiaqing He",
+   "Feng Huang",
+   "Caifu Li",
+   "Mengye Wang"
+  ],
+  "journal": "Journal of Energy Chemistry",
+  "publisher": "Elsevier BV",
+  "published": "2022-02-01",
+  "year": 2022,
+  "doi": "10.1016/j.jechem.2021.06.004",
+  "url": "https://doi.org/10.1016/j.jechem.2021.06.004",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "Related",
+   "ZnO"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-05",
+  "issn": ""
+ },
+ {
   "id": "58a83234e01a020a",
   "title": "Recent progress in seawater electrolysis for hydrogen evolution by transition metal phosphides",
   "authors": [
