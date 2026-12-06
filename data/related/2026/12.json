@@ -48,6 +48,107 @@
   "issn": ""
  },
  {
+  "id": "b0036b560d8f9049",
+  "title": "Communicating science in the attention economy: visibility, credibility, and public understanding in contested domains",
+  "authors": [
+   "Marina A. Murphy"
+  ],
+  "journal": "Frontiers in Communication",
+  "publisher": "Frontiers Media",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.3389/fcomm.2026.1805896",
+  "url": "https://doi.org/10.3389/fcomm.2026.1805896",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": "2297-900X"
+ },
+ {
+  "id": "27e07938297908f8",
+  "title": "Interface‐Directed Two‐Dimensional Growth of Non‐Layered NiO on MoS2 Under Coupled External Fields",
+  "authors": [
+   "Liang Zhou, Hao Li, Wanhao Luo, Yinghui Sun, Yuchen Zhu, Huanyu Ye, Yifei Sun, Wengui Jiang, Kexin Chen, Yixuan Gao, Rongming Wang"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1002/adma.75637",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75637?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": "1521-4095"
+ },
+ {
+  "id": "1de2059434f2bac4",
+  "title": "Oxygen Vacancy‐Induced Hetero‐Interfacial Active Site Competition for Tunable Oxygen Evolution Pathways",
+  "authors": [
+   "Xiaoyu Zheng, Xiaotao Zhang, Minghui Li, Yanping Cui, Yuxin Zhu, Ziqi Wang, Lin Zhang, Cheng'ao Liu, Ziyi Li, Xiang Miao, Lin Guo, Yao Zhou"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1002/adma.75974",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75974?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Evolution",
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": "1521-4095"
+ },
+ {
+  "id": "d16080ed8a8dfdfc",
+  "title": "Thermodynamically Controlled MOF Crystallization Stabilizes NiCo‐LDH for Multi‐Ampere Alkaline Seawater Electrolysis",
+  "authors": [
+   "Yan-Kai Huang, Tong Li, Min Tang, Kai-Hang Ye, Hongwei Jian, Jing Zhao, Mingyang Li, Hengjun Xie, Zhan Lin, Shanqing Zhang, Shihe Yang, Yongqing Wang"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1002/anie.4116780",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4116780?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": "1521-3773"
+ },
+ {
   "id": "78751d8a936a7def",
   "title": "Co/Au(111) Single‐Atom Alloy Enables On‐Surface Synthesis of Nanographene Through Methyl–Methyl Coupling",
   "authors": [

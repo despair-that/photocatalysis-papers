@@ -165,5 +165,37 @@
   "affiliations": [],
   "added": "2026-10-10",
   "issn": ""
+ },
+ {
+  "id": "3470a9c1d3befd5c",
+  "title": "Photoinduced cobaloxime catalysis for allylic mono- and diphosphinylation of alkenes with hydrogen evolution",
+  "authors": [
+   "Aijun Zhang",
+   "Miao-Miao Li",
+   "Lei Guo",
+   "Huaixiang Yang",
+   "Jiefei Guo",
+   "Da Xu",
+   "Wei Ding"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2025-01-01",
+  "year": 2025,
+  "doi": "10.1039/d4qo01638f",
+  "url": "https://doi.org/10.1039/d4qo01638f",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Radical Chemistry",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": ""
  }
 ]

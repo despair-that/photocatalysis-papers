@@ -23155,6 +23155,38 @@
   "issn": "0019-5480"
  },
  {
+  "id": "791b3f7e9b6647fd",
+  "title": "Advances in Biosensors for Detection of Circulating Tumor Cells and Related Biomarkers in Lung Cancer.",
+  "authors": [
+   "Yan Dong",
+   "Guozhong Zhou",
+   "Xin Guo",
+   "Yingfang Tian",
+   "Yuanmei Zhang",
+   "Yinglin Guo",
+   "Hongjiang Zhang"
+  ],
+  "journal": "Cancer informatics",
+  "publisher": "",
+  "published": "2026-11-13",
+  "year": 2026,
+  "doi": "10.1177/11769351261488446",
+  "url": "https://doi.org/10.1177/11769351261488446",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry",
+   "Machine Learning for Photocatalysis"
+  ],
+  "tags": [
+   "Deep Learning",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": ""
+ },
+ {
   "id": "74afbfdd48893103",
   "title": "Unraveling Solvent-Dependent Carrier Dynamics in WO3 Nanoparticles for Photocatalytic Water Oxidation",
   "authors": [
@@ -43287,6 +43319,43 @@
   "relevance_score": 79,
   "affiliations": [],
   "added": "2026-10-03",
+  "issn": ""
+ },
+ {
+  "id": "1fa377a900bf6350",
+  "title": "Unveiling intrinsic structure–property–activity relationships in hierarchical LaFeO3 perovskite for efficient visible-light photocatalysis in Rhodamine B degradation: Role of charge dynamics and dielectric behavior",
+  "authors": [
+   "Khaled Derkaoui",
+   "Khaled O. Sebakhy",
+   "Amal Elfiad",
+   "Khadidja Boukhouidem",
+   "Afaf Brik",
+   "Yamina Mebdoua",
+   "Mustapha El Hariri El Nokab",
+   "Ahmed Abd El-Fattah",
+   "Toufik Hadjersi",
+   "Ismail Bencherifa"
+  ],
+  "journal": "Ceramics International",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1016/j.ceramint.2026.08.268",
+  "url": "https://doi.org/10.1016/j.ceramint.2026.08.268",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation",
+   "Perovskites"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Perovskites",
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 81,
+  "affiliations": [],
+  "added": "2026-12-06",
   "issn": ""
  },
  {

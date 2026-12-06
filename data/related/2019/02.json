@@ -23,5 +23,34 @@
   "affiliations": [],
   "added": "2026-10-02",
   "issn": ""
+ },
+ {
+  "id": "1c571bd5f5b9d197",
+  "title": "Photo-Fenton degradation of phenol by CdS/rGO/Fe2+ at natural pH with in situ-generated H2O2",
+  "authors": [
+   "Zhenying Jiang",
+   "Lingzhi Wang",
+   "Juying Lei",
+   "Yongdi Liu",
+   "Jinlong Zhang"
+  ],
+  "journal": "Applied Catalysis B: Environmental",
+  "publisher": "Elsevier BV",
+  "published": "2019-02-01",
+  "year": 2019,
+  "doi": "10.1016/j.apcatb.2018.09.049",
+  "url": "https://doi.org/10.1016/j.apcatb.2018.09.049",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "CdS",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-06",
+  "issn": ""
  }
 ]
