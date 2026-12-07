@@ -18874,6 +18874,43 @@
   "issn": "2073-4344"
  },
  {
+  "id": "4268ce0c340d1634",
+  "title": "Photocatalysis for Wastewater Treatment: Green Chemistry Solutions",
+  "authors": [
+   "Pankaj Madhukar Mansute"
+  ],
+  "journal": "International Journal of Integrated Research and Practice",
+  "publisher": "Paradox International Publications",
+  "published": "2026-10-20",
+  "year": 2026,
+  "doi": "10.65579/31075037.0187",
+  "url": "https://doi.org/10.65579/31075037.0187",
+  "source": "crossref",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Photocatalysis",
+   "Pollutants",
+   "ROS",
+   "Reactor Design",
+   "Semiconductors",
+   "TiO2",
+   "Wastewater",
+   "ZnO",
+   "g-C3N4"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "2ad8921e5b477924",
   "title": "Boosted H2O2 Photosynthesis via Synergistic Tuning Electronic Structure and Interfacial O2 Transfer on Floatable Carbon Nitride Networks.",
   "authors": [

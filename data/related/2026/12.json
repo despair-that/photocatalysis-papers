@@ -1,5 +1,64 @@
 [
  {
+  "id": "9875a22494237f50",
+  "title": "Strong Metal-Support Interaction Triggered Ru Sites on Carbon Nitride for High-Activity and Long-Durability Alkaline Hydrogen Evolution",
+  "authors": [
+   "Yueqiang Zheng",
+   "Junhu Ma",
+   "Hongfu Gao",
+   "Hailong Xi",
+   "Jie Zhang",
+   "Maierwaiti Jimosi",
+   "Haotian Tan",
+   "Yuqian Gao",
+   "Xiaoyuan Zeng"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05598-9",
+  "url": "https://doi.org/10.1007/s10562-026-05598-9",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 26,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
+  "id": "e49bd520dbcf3ad7",
+  "title": "Cross‐Scale Engineering of Single‐Atom Catalysts from Local Planar Coordination to Spatial Architectures",
+  "authors": [
+   "Dazhi Yao, Siheng Yang, Shuhao Wang, Bernt Johannessen, Cheng Tang"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1002/smll.75310",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.75310?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": "1613-6810"
+ },
+ {
   "id": "ca68654b9866dd3b",
   "title": "Nicotinic signaling drives silent synapse maturation in the developing prefrontal cortex",
   "authors": [
@@ -23,6 +82,31 @@
   "affiliations": [],
   "added": "2026-12-05",
   "issn": "2375-2548"
+ },
+ {
+  "id": "c4d8347f62d18d74",
+  "title": "Lewis Acid‐Activated High‐Entropy Layered Double Hydroxide for Superior Seawater Electrolysis",
+  "authors": [
+   "Tengyu Gui, Yifan Liu, Zhuotao Zheng, Yuchen Wang, Zhenxi Li, Zhuohang Wu, Hui Luo, Wenxian Liu, Cejun Hu, Yang Luo, Longchao Zhuo, Xuping Sun, Xijun Liu"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1002/adma.75680",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75680?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": "1521-4095"
  },
  {
   "id": "b288f34fceb3a8b4",
@@ -71,6 +155,32 @@
   "affiliations": [],
   "added": "2026-12-06",
   "issn": "2297-900X"
+ },
+ {
+  "id": "61f2ba7ea122e6c2",
+  "title": "Ni‐Loaded SnO2‐MoS2 Heterostructure for Highly Selective and Low‐Temperature SO2 Sensing With Real‐Time Device Integration",
+  "authors": [
+   "Vikash Kumar Verma, Sourajit Mukherjee, Shorinjiryu Bhowmick, Usha Phogat, Pallabi Mukherjee, Rajour Tanyi Ako, Sharath Sriram, Shaibal Mukherjee"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1002/smll.75902",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.75902?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Heterostructures",
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": "1613-6810"
  },
  {
   "id": "27e07938297908f8",
@@ -743,6 +853,39 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-10-05",
+  "issn": ""
+ },
+ {
+  "id": "3d99b600a0a0d59a",
+  "title": "A High-Performance g-C3N4 Nanosheet Membrane with Built-In Hydrogen-Bonded Networks for Efficient and Safe Alkaline Water Electrolysis",
+  "authors": [
+   "Jian You",
+   "Miao Zhang",
+   "Yuanzhong Gao",
+   "Yingzhen Zhang",
+   "Huaiyin Chen",
+   "Yuekun Lai",
+   "Weilong Cai",
+   "Jianying Huang"
+  ],
+  "journal": "Green Energy & Environment",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.gee.2026.11.005",
+  "url": "https://doi.org/10.1016/j.gee.2026.11.005",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Nanosheets",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-07",
   "issn": ""
  },
  {

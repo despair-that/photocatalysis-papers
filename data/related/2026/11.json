@@ -724,6 +724,36 @@
   "issn": ""
  },
  {
+  "id": "2ce9c70fe2ea1b39",
+  "title": "Morphology-Dependent Photothermal CO Oxidation Over Co3O4 Nanocrystals: Roles of Surface Co3+ and Oxygen Vacancies",
+  "authors": [
+   "Yong Jia",
+   "Hui Xu",
+   "Fanyu Meng",
+   "Lina Guo",
+   "Zimin Liu",
+   "Xinchuanzhou Cao"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-24",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05594-z",
+  "url": "https://doi.org/10.1007/s10562-026-05594-z",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "1eecdab655f436c8",
   "title": "Heteroatom‐Modulated Aggregation of Diketopyrrolopyrrole Derivatives by Single‐Atom Substitution to Construct NIR‐II‐Absorbing Photothermal Agents With Over 90% Efficiency",
   "authors": [
@@ -1056,6 +1086,36 @@
   ],
   "added": "2026-11-20",
   "issn": "0927-796X"
+ },
+ {
+  "id": "5a86991bbdd53869",
+  "title": "Biomass‐Based Hydrochar/NiFe‐MOF Composite Electrodes for Hydrogen Production Using Water Electrolysis",
+  "authors": [
+   "Aysegul Yagmur Goren",
+   "Ibrahim Dincer"
+  ],
+  "journal": "Applied Organometallic Chemistry",
+  "publisher": "Wiley",
+  "published": "2026-11-18",
+  "year": 2026,
+  "doi": "10.1002/aoc.70693",
+  "url": "https://doi.org/10.1002/aoc.70693",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "MOFs",
+   "Related",
+   "Tafel",
+   "Water Splitting"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
  },
  {
   "id": "289ca2b759abe87d",
@@ -1488,6 +1548,37 @@
   "issn": ""
  },
  {
+  "id": "60b65d7f1bfd560e",
+  "title": "Effect of Microenvironment of Single Pd Atoms Supported on g-C3N4/C for Formic Acid Decomposition",
+  "authors": [
+   "Dmitri A. Bulushev",
+   "Lyubov G. Bulusheva",
+   "Valentina V. Zvereva",
+   "Svetlana V. Trubina",
+   "Fedor S. Golub",
+   "Quanjun Xiang",
+   "Valentin N. Parmon"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-13",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05579-y",
+  "url": "https://doi.org/10.1007/s10562-026-05579-y",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "55403c1357b57a99",
   "title": "Spin‐Selective Orbital Reconfiguration Enables Concurrent Fast Kinetics and Structural Stability in Layered Oxides",
   "authors": [
@@ -1696,6 +1787,34 @@
   ],
   "added": "2026-11-13",
   "issn": "0360-3199"
+ },
+ {
+  "id": "5a617d101b71eac0",
+  "title": "MnCr-Layered Double Hydroxide as a Promising Heterogeneous Fenton-Like Catalyst: Optimization, Kinetics, and Mechanistic Insights",
+  "authors": [
+   "Asma Ehzari",
+   "Jalal Basiri Parsa",
+   "Farnaz Jafari",
+   "Tecush Mohammadi"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-11",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05565-4",
+  "url": "https://doi.org/10.1007/s10562-026-05565-4",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
  },
  {
   "id": "4e5dff2c94dc924b",

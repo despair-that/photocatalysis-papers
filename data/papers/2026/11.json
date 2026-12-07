@@ -22961,6 +22961,36 @@
   "issn": ""
  },
  {
+  "id": "99761c658c22ad66",
+  "title": "Ru-Decorated Decatungstate as a Highly Efficient Photocatalyst for Visible-Light-Driven Selective Oxidation of Hydrocarbons with N2O",
+  "authors": [
+   "Bo Yang",
+   "Shigeng Li",
+   "Yubo Zengzhao",
+   "Zaihui Fu",
+   "Ming Yang"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-13",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05545-8",
+  "url": "https://doi.org/10.1007/s10562-026-05545-8",
+  "source": "crossref",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Selective Oxidation",
+   "Visible Light"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "92cc286f88e748a1",
   "title": "Solid-state synthesis of Al2xFe2-2xO3 nanopowder for multifunctional magnetic, photocatalytic, and antibacterial performance",
   "authors": [
@@ -23023,6 +23053,34 @@
    "Ramakrishna Mission Vidyamandira"
   ],
   "added": "2026-11-15",
+  "issn": ""
+ },
+ {
+  "id": "8a7e74d391151be8",
+  "title": "In situ Construction of a Tightly Coupled 0D/2D Cs3Bi2Br9/Bi4TaO8Br Heterojunction for Efficient CO2 Photoreduction",
+  "authors": [
+   "Changjin Wei",
+   "Xianmin Ye",
+   "Jiaming Liu"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-13",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05571-6",
+  "url": "https://doi.org/10.1007/s10562-026-05571-6",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photoreduction"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-07",
   "issn": ""
  },
  {
@@ -26666,6 +26724,37 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-11-13",
+  "issn": ""
+ },
+ {
+  "id": "5284eb5785fb034f",
+  "title": "Bi2MoO6/Modified Basalt Fiber Photocatalyst for Visible-Light Photocatalytic Degradation of Tetracycline",
+  "authors": [
+   "Dongmei Li",
+   "Tao Wan",
+   "Haoqiang Yang",
+   "Junxian Liu",
+   "Yifeng Li",
+   "Luyao Zhao"
+  ],
+  "journal": "Catalysis Letters",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-11",
+  "year": 2026,
+  "doi": "10.1007/s10562-026-05568-1",
+  "url": "https://doi.org/10.1007/s10562-026-05568-1",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-07",
   "issn": ""
  },
  {
@@ -37243,6 +37332,43 @@
   "relevance_score": 92,
   "affiliations": [],
   "added": "2026-11-07",
+  "issn": ""
+ },
+ {
+  "id": "c15db88c5a9cbea9",
+  "title": "Photoelectrocatalysis/Photoelectro-Fenton Coupling for Methylparaben Degradation Using a TiO2 Nanotube Photoanode",
+  "authors": [
+   "Aline B. Trench",
+   "Nihal Oturan",
+   "João Paulo C. Moura",
+   "Caio Machado Fernandes",
+   "Lorena A. Goulart",
+   "Roger Gonçalves",
+   "Clément Trellu",
+   "Lucia H. Mascaro",
+   "Ernesto C. Pereira",
+   "Mehmet A. Oturan",
+   "Mauro C. Santos"
+  ],
+  "journal": "Electrocatalysis",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-11-03",
+  "year": 2026,
+  "doi": "10.1007/s12678-026-01069-2",
+  "url": "https://doi.org/10.1007/s12678-026-01069-2",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "TiO2"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-07",
   "issn": ""
  },
  {

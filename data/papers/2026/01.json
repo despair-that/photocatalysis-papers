@@ -56362,6 +56362,36 @@
   "added": "2026-07-24"
  },
  {
+  "id": "eeeabdea1d1d772c",
+  "title": "Donor-Acceptor Metal-Organic Frameworks with Confined Water Regulation for Robust Photocatalytic Nitrogen Reduction",
+  "authors": [
+   "Yufei Shan",
+   "Hu Yang",
+   "Xue Bian",
+   "Ruijie Wang",
+   "Zhanning Liu",
+   "Jian Tian"
+  ],
+  "journal": "Chemical Communications",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2026-01-01",
+  "year": 2026,
+  "doi": "10.1039/d6cc06690a",
+  "url": "https://doi.org/10.1039/d6cc06690a",
+  "source": "crossref",
+  "categories": [
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "MOFs",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "eed01cff82d54118",
   "title": "Visible-light-driven activation of micro-concentration H2O2 by Fe(III)-fulvic acid complexes for efficient pollutant degradation",
   "authors": [

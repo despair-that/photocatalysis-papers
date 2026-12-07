@@ -137,6 +137,42 @@
   "issn": ""
  },
  {
+  "id": "d4f9659786f8fbb9",
+  "title": "Enhanced photocatalytic upcycling of polyethylene terephthalate into hydrogen fuel using S-scheme g-C3N4/WO3 heterojunction",
+  "authors": [
+   "Nasser Alqahtani",
+   "Naif S. Almuqati",
+   "Manal Khered",
+   "Abdullah M. Alotaibi",
+   "Hamad S. Alromaih",
+   "Meshal Aljohani",
+   "Ahmad Aladeem"
+  ],
+  "journal": "Materials Science in Semiconductor Processing",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mssp.2026.111486",
+  "url": "https://doi.org/10.1016/j.mssp.2026.111486",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "g-C3N4 & Carbon Materials",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photocatalysis",
+   "S-Scheme",
+   "WO3",
+   "g-C3N4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-07",
+  "issn": ""
+ },
+ {
   "id": "c35d3e81f750e452",
   "title": "Green synthesis and characterisation of TiO",
   "authors": [
@@ -266,6 +302,36 @@
   "relevance_score": 64,
   "affiliations": [],
   "added": "2026-11-15",
+  "issn": ""
+ },
+ {
+  "id": "7980f3952957d5e8",
+  "title": "High temperature photocatalytic CO2 hydrogenation over La doped SrTiO3",
+  "authors": [
+   "Junyu Lin",
+   "Qingmei Zhang",
+   "Guokai Cuia",
+   "Stephane Abanades",
+   "Zekai Zhang",
+   "Hanfeng Lu"
+  ],
+  "journal": "Molecular Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mcat.2026.116548",
+  "url": "https://doi.org/10.1016/j.mcat.2026.116548",
+  "source": "crossref",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "SrTiO3"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-07",
   "issn": ""
  },
  {
