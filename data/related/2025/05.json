@@ -72,6 +72,39 @@
   "issn": "0016-2361"
  },
  {
+  "id": "5d05d87e1f0832b6",
+  "title": "An Interlayer Anchored NiMo/MoO 2 Electrocatalyst for Hydrogen Evolution Reaction in Anion Exchange Membrane Water Electrolysis at High Current Density",
+  "authors": [
+   "Gaoxin Lin",
+   "Anrui Dong",
+   "Zhiheng Li",
+   "Wenlong Li",
+   "Xing Cao",
+   "Yilong Zhao",
+   "Linqin Wang",
+   "Licheng Sun"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2025-05-16",
+  "year": 2025,
+  "doi": "10.1002/adma.202507525",
+  "url": "https://doi.org/10.1002/adma.202507525",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "9f250331aa9bcb2f",
   "title": "Tailoring OH Formation and Desorption on Nickel Catalysts via Surface Oxidation for Enhanced Hydrogen Evolution Stability and Kinetics",
   "authors": [

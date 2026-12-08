@@ -31,5 +31,36 @@
   "affiliations": [],
   "added": "2026-11-24",
   "issn": ""
+ },
+ {
+  "id": "2868346a5e2f8bc8",
+  "title": "Overall electrochemical splitting of water at the heterogeneous interface of nickel and iron oxide",
+  "authors": [
+   "Bryan H. R. Suryanto",
+   "Yun Wang",
+   "Rosalie K. Hocking",
+   "William Adamson",
+   "Chuan Zhao"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2019-12-06",
+  "year": 2019,
+  "doi": "10.1038/s41467-019-13415-8",
+  "url": "https://doi.org/10.1038/s41467-019-13415-8",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Hydrogen Evolution",
+   "Oxygen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
  }
 ]

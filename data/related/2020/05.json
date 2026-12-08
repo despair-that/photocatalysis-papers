@@ -28,6 +28,52 @@
   "issn": "0031-2290"
  },
  {
+  "id": "92097532f6f24d10",
+  "title": "In-situ structure and catalytic mechanism of NiFe and CoFe layered double hydroxides during oxygen evolution",
+  "authors": [
+   "Fabio Dionigi",
+   "Zhenhua Zeng",
+   "Ilya Sinev",
+   "Thomas Merzdorf",
+   "Siddharth Deshpande",
+   "Miguel Bernal Lopez",
+   "Sebastian Kunze",
+   "Ioannis Zegkinoglou",
+   "Hannes Sarodnik",
+   "Dingxin Fan",
+   "Arno Bergmann",
+   "Jakub Drnec",
+   "Jorge Ferreira de Araujo",
+   "Manuel Gliech",
+   "Detre Teschner",
+   "Jing Zhu",
+   "Wei-Xue Li",
+   "Jeffrey Greeley",
+   "Beatriz Roldan Cuenya",
+   "Peter Strasser"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2020-05-20",
+  "year": 2020,
+  "doi": "10.1038/s41467-020-16237-1",
+  "url": "https://doi.org/10.1038/s41467-020-16237-1",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "LDH",
+   "Oxygen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "4aa54acbf8329dfe",
   "title": "Two types of cooperative nitrogen vacancies in polymeric carbon nitride for efficient solar-driven H2O2 evolution",
   "authors": [

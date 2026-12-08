@@ -32,6 +32,33 @@
   "issn": ""
  },
  {
+  "id": "2457bf3351628b17",
+  "title": "2D MXenes: A New Family of Promising Catalysts for the Hydrogen Evolution Reaction",
+  "authors": [
+   "Guoping Gao",
+   "Anthony P. O’Mullane",
+   "Aijun Du"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2016-12-14",
+  "year": 2016,
+  "doi": "10.1021/acscatal.6b02754",
+  "url": "https://doi.org/10.1021/acscatal.6b02754",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "16c26b6aab67dbc6",
   "title": "On the Preferred Active Sites of Promoted MoS2 for Hydrodesulfurization with Minimal Organonitrogen Inhibition",
   "authors": [

@@ -30,6 +30,44 @@
   "issn": ""
  },
  {
+  "id": "f711004e6bf9128d",
+  "title": "ZnO nanoparticles: Synthesis, structure-property relationships and materials engineering strategies for photocatalytic wastewater treatment",
+  "authors": [
+   "Melese Asres",
+   "Paulos Taddesse",
+   "Negussie Tadege Demeke",
+   "Girma Moges",
+   "Baye Zinabe"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104245",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104245",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Band Gap",
+   "Charge Carriers",
+   "Charge Separation",
+   "Doping",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Wastewater",
+   "ZnO"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "f49ebb9f6325ec9b",
   "title": "Recent advances in modified graphitic carbon nitride (g-C 3 N 4) for photocatalytic hydrogen peroxide production",
   "authors": [
@@ -2237,6 +2275,38 @@
   "relevance_score": 73,
   "affiliations": [],
   "added": "2026-11-17",
+  "issn": ""
+ },
+ {
+  "id": "2a7e45ba6331040e",
+  "title": "PV solid waste derived composite photocatalyst for efficient hydrogen evolution",
+  "authors": [
+   "Ren-Jie Li",
+   "Xiu-Feng Li",
+   "Tian-Hao Xiao",
+   "Zhi-Wei Li",
+   "Pan-Xin Gao",
+   "Feng-Shuo Xi",
+   "Jie Yu",
+   "Wen-Hui Ma"
+  ],
+  "journal": "Solar Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.solener.2026.115361",
+  "url": "https://doi.org/10.1016/j.solener.2026.115361",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-08",
   "issn": ""
  },
  {

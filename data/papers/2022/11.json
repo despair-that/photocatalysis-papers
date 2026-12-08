@@ -22157,6 +22157,39 @@
   "added": "2026-07-24"
  },
  {
+  "id": "667f854485faf8b6",
+  "title": "Effect of Sr-Doping on the Photocatalytic Performance of LaNiO3−σ",
+  "authors": [
+   "Yuhao Zhang",
+   "Liang Guo",
+   "Qunang Xu",
+   "Qingmao Zhang",
+   "Jiaming Li",
+   "Qiongxiong Ma"
+  ],
+  "journal": "Catalysts",
+  "publisher": "MDPI AG",
+  "published": "2022-11-15",
+  "year": 2022,
+  "doi": "10.3390/catal12111434",
+  "url": "https://doi.org/10.3390/catal12111434",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Doping",
+   "Oxygen Vacancies",
+   "Photocatalysis"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "651a86477148afc8",
   "title": "SrTiO3 nanosheets decorated with ZnFe2O4 nanoparticles as Z-scheme photocatalysts for highly efficient photocatalytic degradation and CO2 conversion",
   "authors": [

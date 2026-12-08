@@ -1,5 +1,132 @@
 [
  {
+  "id": "e97026a387421556",
+  "title": "Interfacial electronic coupling in SrTiO3/Mn0.5Cd0.5S heterojunctions for enhanced visible-light hydrogen evolution",
+  "authors": [
+   "Shi-Mei Liu",
+   "Yan Zhong",
+   "Dian-Hui Wang",
+   "Ke-Wei Chen",
+   "Tian Sang",
+   "Xian-Fu Pan",
+   "Chao-Hao Hu",
+   "Q. Yao",
+   "Jun-Qing Chang"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.1016/j.apsusc.2026.169050",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169050",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Hydrogen Evolution",
+   "Related",
+   "SrTiO3"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "e3b42aaca9bbc26a",
+  "title": "Waste derived carbon–silica supported Ni–NiO heterojunction for stable alkaline hydrogen evolution: experimental and DFT insights",
+  "authors": [
+   "Tehreem Ayaz",
+   "M. Habib",
+   "M. Zeeshan",
+   "X. Qiao"
+  ],
+  "journal": "Fuel",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.1016/j.fuel.2026.141903",
+  "url": "https://doi.org/10.1016/j.fuel.2026.141903",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Heterojunctions",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "d0b817005f765060",
+  "title": "Linear oxygen vacancies directed Pt atomization on plasma-engineered CeO2 nanosheets for efficient hydrogen evolution",
+  "authors": [
+   "Feng Xu",
+   "Guan-Yu Chen",
+   "Jie Chen",
+   "Ying-Rong Li",
+   "Shi-Chun Mu"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.1016/j.apcatb.2026.127754",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127754",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Nanosheets",
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "01ca98b7ad9fb3e3",
+  "title": "Regulating oxygen vacancy concentration to trigger interfacial hydrogen spillover for boosting alkaline hydrogen evolution reaction",
+  "authors": [
+   "Zhi-Li Xu",
+   "Lei Jin",
+   "Jie Chen",
+   "Hui Xu",
+   "Hai-Qun Chen",
+   "Guang-Yu He"
+  ],
+  "journal": "Fuel",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.1016/j.fuel.2026.142008",
+  "url": "https://doi.org/10.1016/j.fuel.2026.142008",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "9875a22494237f50",
   "title": "Strong Metal-Support Interaction Triggered Ru Sites on Carbon Nitride for High-Activity and Long-Durability Alkaline Hydrogen Evolution",
   "authors": [
@@ -31,6 +158,113 @@
   "relevance_score": 26,
   "affiliations": [],
   "added": "2026-12-07",
+  "issn": ""
+ },
+ {
+  "id": "f7008109ab4df444",
+  "title": "Deciphering the Role of N‐Species in the First Coordination Shell of Fe Single‐Atom Nanozyme for Enhanced Oral Cancer Catalytic Therapy",
+  "authors": [
+   "Jianzhao Peng, Bingxuan Zhong, Jingxing Mai, Kaiming Liang, Liling Wen, Yutong Sun, Mingzhe Li, Jianmin Peng, Qinchao Hu"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-06",
+  "year": 2026,
+  "doi": "10.1002/smll.77087",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77087?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": "1613-6810"
+ },
+ {
+  "id": "bd97f2243dcc4fba",
+  "title": "Cu Segregation in ZrO2 With Engineered Metal‐Oxygen Vacancy Ensembles for Efficient CO2 Hydrogenation",
+  "authors": [
+   "Hao Li, Yun Cai, Jiahan Zhao, Aoran Tang, Guangjun Wu, Yuchao Chai, Landong Li"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-06",
+  "year": 2026,
+  "doi": "10.1002/anie.5202027",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5202027?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "4f825359c6cc15d5",
+  "title": "Solution Plasma‐Assisted Interlayer Engineering via Polymer Side‐Chain for Enhanced Electromagnetic Attenuation in MoS2",
+  "authors": [
+   "Shengtao Gao, Jiaming Wen, Yuanchun Zhang, Shengchong Hui, Tao Zhang, Hongjing Wu"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-12-06",
+  "year": 2026,
+  "doi": "10.1002/advs.79207",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79207?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": "2198-3844"
+ },
+ {
+  "id": "b9776cdd6de22ac1",
+  "title": "Wood-derived freestanding carbon electrodes encapsulating Ni@NCNT for stable hydrogen evolution in acidic and alkaline media at ampere-level current densities",
+  "authors": [
+   "Li-Qiong Zhang",
+   "Zhi-Wei Han",
+   "Chen Hao",
+   "Yun-Chen Wang",
+   "Zeeshan Ali",
+   "Pei-Yuan Ni",
+   "Zhi-Qi Zhang",
+   "Rui Xiao"
+  ],
+  "journal": "ENGINEERING Energy",
+  "publisher": "",
+  "published": "2026-12-05",
+  "year": 2026,
+  "doi": "10.1007/s11708-027-1101-9",
+  "url": "https://doi.org/10.1007/s11708-027-1101-9",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
   "issn": ""
  },
  {

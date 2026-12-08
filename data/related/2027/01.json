@@ -1,5 +1,34 @@
 [
  {
+  "id": "e9cb353352a2528e",
+  "title": "Anion-Mediated Assembly of CoO/NiO–MoOx Heterointerfaces for Alkaline Hydrogen Evolution",
+  "authors": [
+   "Rui Zhang",
+   "Shu-Ting Wang",
+   "Fu-Lin Zhang",
+   "Zi-Qin Meng",
+   "Yan Sang"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159044",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159044",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "d19d9f4428f16aed",
   "title": "Machine-learning-guided first-principles investigation of hydrogen evolution on transition-metal-intercalated graphene/WSSiN2",
   "authors": [
@@ -95,6 +124,67 @@
   "issn": ""
  },
  {
+  "id": "7953becbeb3b5de8",
+  "title": "Electrochemical Performance and Modeling of 3D-Printed Copper–Tungsten Carbide Electrodes for Alkaline Hydrogen Evolution",
+  "authors": [
+   "Merve Gezgin",
+   "Evrim Baran Aydın",
+   "Ali Erduman"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.158916",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.158916",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "74618d651e11424d",
+  "title": "Dual organic linker-integrated LaCe-bimetallic–organic framework as a bifunctional electrocatalyst for enhanced oxygen and hydrogen evolution reactions",
+  "authors": [
+   "R. Pavadai",
+   "Asif Iqbal",
+   "Adisak Boonchun",
+   "M. Shariq",
+   "Maha S. Alenezi",
+   "A. Baqais",
+   "S. Kityakarn",
+   "S. Thongmee",
+   "Tunyathep Naweeruengrat",
+   "R. Jayaseelan"
+  ],
+  "journal": "Molecular Catalysis",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.mcat.2026.116417",
+  "url": "https://doi.org/10.1016/j.mcat.2026.116417",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "689f7630df230e0e",
   "title": "Anion-defect engineering of Mo2CO2 MXenes for site-selective hydrogen binding in hydrogen evolution",
   "authors": [
@@ -127,6 +217,69 @@
   "issn": ""
  },
  {
+  "id": "59a94492657532ae",
+  "title": "Orbital-Engineered Site Homogenization: A Ti-Doped CoP Model Catalyst for Efficient Hydrogen Evolution",
+  "authors": [
+   "Wen-Kui Liu",
+   "Hai-Tao Cao",
+   "Shi-Yu He",
+   "Peng Shou",
+   "Jia-Cheng Fan",
+   "Hao-Qiong Zhang",
+   "Ji-Chang Ren",
+   "Shuang Li"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.158867",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.158867",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "5296f03466e974c3",
+  "title": "The Effect of Fe Substitution on Local Coordination for High Entropy Spinel Materials for Electrocatalytic Hydrogen Evolution",
+  "authors": [
+   "Aslam Hossain",
+   "Zheng-You Li",
+   "K. Abdulvakhidov",
+   "A. Soldatov",
+   "M. Ivanova",
+   "P. Bandyopadhyay",
+   "Afzal Hussain"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.158974",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.158974",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "2b46b9121eb54a6d",
   "title": "Potential-Dependent Oxygen Evolution on Axially Water-Ligated Single-Atom Fe-N-C Electrocatalysts",
   "authors": [
@@ -151,6 +304,65 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-11-20",
+  "issn": ""
+ },
+ {
+  "id": "1f8447da1b69a6d3",
+  "title": "A symmetric SnS2/Graphene/SnS2 sandwich heterostructure as an efficient electrocatalyst for the hydrogen evolution reaction",
+  "authors": [
+   "David O. Idisi",
+   "Dieketseng Tsotetsi",
+   "E. Benecha",
+   "Joseph K. O. Asante",
+   "B. Mwakikunga",
+   "M. Dhlamini"
+  ],
+  "journal": "Next Materials",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.103946",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.103946",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Graphene",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "049438da5f0d2753",
+  "title": "Hydrogen evolution reaction (HER) mechanism sensitivity to ultrasound in alkaline media as a function of metal activation energy",
+  "authors": [
+   "Jérémy Gravelle",
+   "J. Hihn",
+   "B. Pollet"
+  ],
+  "journal": "Electrochimica Acta",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.electacta.2026.150280",
+  "url": "https://doi.org/10.1016/j.electacta.2026.150280",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
   "issn": ""
  }
 ]

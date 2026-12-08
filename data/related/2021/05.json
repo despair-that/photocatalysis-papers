@@ -58,6 +58,41 @@
   "issn": ""
  },
  {
+  "id": "83ec0c42f80d508a",
+  "title": "Rh-engineered ultrathin NiFe-LDH nanosheets enable highly-efficient overall water splitting and urea electrolysis",
+  "authors": [
+   "Huachuan Sun",
+   "Wei Zhang",
+   "Jian-Gang Li",
+   "Zhishan Li",
+   "Xiang Ao",
+   "Kan-Hao Xue",
+   "Kostya Ken Ostrikov",
+   "Jiang Tang",
+   "Chundong Wang"
+  ],
+  "journal": "Applied Catalysis B: Environmental",
+  "publisher": "Elsevier BV",
+  "published": "2021-05-01",
+  "year": 2021,
+  "doi": "10.1016/j.apcatb.2020.119740",
+  "url": "https://doi.org/10.1016/j.apcatb.2020.119740",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Nanosheets",
+   "Related",
+   "Ultrathin",
+   "Water Splitting"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "0932a9bb22d4cc00",
   "title": "In situ construction MoS2-Pt nanosheets on 3D MOF-derived S, N-doped carbon substrate for highly efficient alkaline hydrogen evolution reaction",
   "authors": [

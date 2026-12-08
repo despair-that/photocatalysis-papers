@@ -31,6 +31,45 @@
   "issn": ""
  },
  {
+  "id": "121271825dff6932",
+  "title": "Mn Enhanced Dynamic Catalysis on NiCoMnS/NF in Urea Electrooxidation: Insights into Mn 2+ /Mn 4+ Redox Cycle",
+  "authors": [
+   "Miaoting Sun",
+   "Wei Zhou",
+   "Yuming Huang",
+   "Yang Yu",
+   "Xuewei Zhang",
+   "Jiaxiang Chen",
+   "Junshu Yuan",
+   "Wanjing Li",
+   "Yulin Feng",
+   "Shuai Chen",
+   "Xiaoxiao Meng",
+   "Jihui Gao",
+   "Guangbo Zhao"
+  ],
+  "journal": "Advanced Functional Materials",
+  "publisher": "Wiley",
+  "published": "2025-10-23",
+  "year": 2025,
+  "doi": "10.1002/adfm.202511986",
+  "url": "https://doi.org/10.1002/adfm.202511986",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Doping",
+   "Hydrogen Production",
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "c04e9d576a251baf",
   "title": "Local charge density regulation of NiP2 nanosheets via Ru doping for electrocatalytic urea oxidation",
   "authors": [

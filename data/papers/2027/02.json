@@ -90,6 +90,41 @@
   "issn": ""
  },
  {
+  "id": "dfd7cce0a440f00f",
+  "title": "MXenes in solar-driven hydrogen production: Photocatalytic, photoelectrochemical, and photothermal pathways toward sustainable energy conversion",
+  "authors": [
+   "Narinderjit Singh Sawaran Singh",
+   "Murtaja Satea",
+   "S. Awad",
+   "Omer Gheni Abbood Al-janabi",
+   "A. Umarov",
+   "Z. Elqahtani",
+   "N. Abdullayev",
+   "Azam Zoyidov",
+   "R. Aliev"
+  ],
+  "journal": "Journal of Environmental Chemical Engineering",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jece.2026.125808",
+  "url": "https://doi.org/10.1016/j.jece.2026.125808",
+  "source": "semanticscholar",
+  "categories": [
+   "Photoelectrochemistry",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-08",
+  "issn": ""
+ },
+ {
   "id": "dee055db895c5f60",
   "title": "The edge-oriented microstructure endows CeO2 with Strong local optical field for photocatalytic tetracycline degradation",
   "authors": [
@@ -582,6 +617,37 @@
   "relevance_score": 82,
   "affiliations": [],
   "added": "2026-12-01",
+  "issn": ""
+ },
+ {
+  "id": "2b148191275af5b6",
+  "title": "Localized photothermal effect induced by Cu2MoS4 enhances interfacial rapid charge transfer and photocatalytic hydrogen evolution",
+  "authors": [
+   "Ying-Ke He",
+   "Liang-Hong Shu",
+   "Yan-Bing Xiong",
+   "Hao-Qiang Feng",
+   "Qun-Zeng Huang"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.apsusc.2026.169044",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169044",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-08",
   "issn": ""
  },
  {
