@@ -1,5 +1,43 @@
 [
  {
+  "id": "85df47483c3e7809",
+  "title": "Nanoconfinement steers nonradical pathway transition in single atom fenton-like catalysis for improving oxidant utilization",
+  "authors": [
+   "Yan Meng",
+   "Yu-Qin Liu",
+   "Chao Wang",
+   "Yang Si",
+   "Yun-Jie Wang",
+   "Wen-Qi Xia",
+   "Tian Liu",
+   "Xu Cao",
+   "Zhi-Yan Guo",
+   "Jie-Jie Chen",
+   "Wen-Wei Li"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2024-06-22",
+  "year": 2024,
+  "doi": "10.1038/s41467-024-49605-2",
+  "url": "https://doi.org/10.1038/s41467-024-49605-2",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Pollutants",
+   "Related",
+   "Single-Atom Catalysts",
+   "Singlet Oxygen",
+   "Water Purification"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-09",
+  "issn": ""
+ },
+ {
   "id": "cfd583b0ea5448c1",
   "title": "A unique adsorption-diffusion-decomposition mechanism for hydrogen evolution reaction towards high-efficiency Cr, Fe-modified CoP nanorod catalyst",
   "authors": [

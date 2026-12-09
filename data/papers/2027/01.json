@@ -423,6 +423,46 @@
   "issn": ""
  },
  {
+  "id": "dbb6a965856ed409",
+  "title": "Tuning the Ti 3+ defects of LaTiO 2 N by Sr doping for efficient photocatalytic oxygen evolution",
+  "authors": [
+   "Zhaohong Han",
+   "Chenhe Wu",
+   "Jiwei Cui",
+   "Kailun Deng",
+   "Yiqiao Wang",
+   "Yiyuan Wang",
+   "Lequan Liu",
+   "Jinhua Ye"
+  ],
+  "journal": "Sustainable Energy & Fuels",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6se01496h",
+  "url": "https://doi.org/10.1039/d6se01496h",
+  "source": "openalex",
+  "categories": [
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Doping",
+   "Oxygen Evolution",
+   "Photocatalysis",
+   "Quantum Efficiency"
+  ],
+  "relevance_score": 73,
+  "affiliations": [
+   "Tianjin University",
+   "National Institute for Materials Science",
+   "Research Center for Materials Nanoarchitectonics"
+  ],
+  "added": "2026-12-09",
+  "issn": "2398-4902"
+ },
+ {
   "id": "d4bb31f896eac4c0",
   "title": "Novel hybrid Cu",
   "authors": [
@@ -1128,6 +1168,46 @@
   "issn": ""
  },
  {
+  "id": "918f24332240df19",
+  "title": "Degradation of LaTiO 2 N/CoO x particles for solar water splitting and their regeneration",
+  "authors": [
+   "Jakob Praxmair",
+   "Jakub Zálešák",
+   "Bjarne Friedrichs",
+   "Simone Pokrant"
+  ],
+  "journal": "Nanoscale Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6na00817h",
+  "url": "https://doi.org/10.1039/d6na00817h",
+  "source": "openalex",
+  "categories": [
+   "Water Splitting",
+   "Photoelectrochemistry",
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics",
+   "Sacrificial Reagents"
+  ],
+  "tags": [
+   "Band Alignment",
+   "Co-catalysts",
+   "Na2S/Na2SO3",
+   "Oxygen Evolution",
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 100,
+  "affiliations": [
+   "University of Salzburg",
+   "Masaryk University"
+  ],
+  "added": "2026-12-09",
+  "issn": "2516-0230"
+ },
+ {
   "id": "91331647f0aa61e0",
   "title": "Evaluation of photocatalytic properties of Bi 0.5 Na 0.5 Ca(TiO 3 ) 2 perovskites by a mechanochemical method",
   "authors": [
@@ -1690,6 +1770,70 @@
   "affiliations": [],
   "added": "2026-12-04",
   "issn": ""
+ },
+ {
+  "id": "6e340e7b2d3ec32f",
+  "title": "Pore engineering towards efficient COF photocatalysis",
+  "authors": [
+   "Zihan Zhang",
+   "Xinghua Wen",
+   "Ziyang Ke",
+   "Song Wang",
+   "Lei Hao",
+   "Xiao Lin",
+   "Rongchen Shen",
+   "Jianmin Luo",
+   "Xin Li"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta06480a",
+  "url": "https://doi.org/10.1039/d6ta06480a",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "South China Agricultural University",
+   "Hubei University of Arts and Science",
+   "Jishou University",
+   "Shaoguan University"
+  ],
+  "added": "2026-12-09",
+  "issn": "2050-7496"
+ },
+ {
+  "id": "658c4280589b3990",
+  "title": "Rational integration of donor–acceptor skeletons and low-symmetry metal coordination sites in covalent organic frameworks for highly efficient photocatalytic CO 2 reduction to CO",
+  "authors": [
+   "XiFa Wang",
+   "Moyuan Cao",
+   "Ying-Hui Zhang"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta09581j",
+  "url": "https://doi.org/10.1039/d6ta09581j",
+  "source": "openalex",
+  "categories": [
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "COFs",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-09",
+  "issn": "2050-7496"
  },
  {
   "id": "62dd67eea118b03e",
@@ -2276,6 +2420,42 @@
   "affiliations": [],
   "added": "2026-11-17",
   "issn": ""
+ },
+ {
+  "id": "2bbac86d253732d9",
+  "title": "TiO 2 /rice husk ash as a potential photocatalyst for phenol degradation: a kinetic study",
+  "authors": [
+   "Hai D. Duy Tran",
+   "Nguyen Thi Quynh Trang",
+   "Tran Thi Bich Phuong",
+   "Dam Thi Minh Tam",
+   "Tran Thi Van Trinh",
+   "Le Bao Viet",
+   "Kim Chung Nguyen",
+   "Hua Nguyen Phuc",
+   "Nguyen Thi Truc",
+   "Quoc Hai Nguyen"
+  ],
+  "journal": "Materials Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ma00916f",
+  "url": "https://doi.org/10.1039/d6ma00916f",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Trường Đại học Tài nguyên và Môi trường TP. Hồ Chí Minh",
+   "Ton Duc Thang University"
+  ],
+  "added": "2026-12-09",
+  "issn": "2633-5409"
  },
  {
   "id": "2a7e45ba6331040e",

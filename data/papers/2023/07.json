@@ -38364,6 +38364,39 @@
   "added": "2026-07-24"
  },
  {
+  "id": "0e9bddb7fa50b2db",
+  "title": "Exploration of the improving effect of Cd-doping on structural, photocatalytic, and biological properties of ZnO nanoparticles",
+  "authors": [
+   "B. Yalcin",
+   "L. Arda",
+   "I. E. Yalcin",
+   "K. Senturk",
+   "M. C. Alphan",
+   "D. Akcan",
+   "I. I. Ozyigit"
+  ],
+  "journal": "Journal of Nanoparticle Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2023-07-01",
+  "year": 2023,
+  "doi": "10.1007/s11051-023-05771-w",
+  "url": "https://doi.org/10.1007/s11051-023-05771-w",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Doping",
+   "Photocatalysis",
+   "ZnO"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-09",
+  "issn": ""
+ },
+ {
   "id": "0bd248e0eeb79f00",
   "title": "Photocatalytic water splitting in the gap between plasmonic gold nanoclusters",
   "authors": [

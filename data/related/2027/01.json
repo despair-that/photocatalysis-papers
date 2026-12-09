@@ -1,5 +1,41 @@
 [
  {
+  "id": "f08a00afecd444a5",
+  "title": "Sustainable synthesis of atomically dispersed Pt on titanium nitride: insights into catalytic activity and stability",
+  "authors": [
+   "Hirithya Sharad Jeyashangararaj",
+   "Naomi Helsel",
+   "Xuan Pham",
+   "Corey A. Leclerc",
+   "Nikolai G. Kalugin",
+   "Pabitra Choudhury",
+   "Sanchari Chowdhury"
+  ],
+  "journal": "Nanoscale Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6na00700g",
+  "url": "https://doi.org/10.1039/d6na00700g",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Charge Carriers",
+   "DFT",
+   "Plasmonics",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [
+   "New Mexico Institute of Mining and Technology"
+  ],
+  "added": "2026-12-09",
+  "issn": "2516-0230"
+ },
+ {
   "id": "e9cb353352a2528e",
   "title": "Anion-Mediated Assembly of CoO/NiO–MoOx Heterointerfaces for Alkaline Hydrogen Evolution",
   "authors": [
