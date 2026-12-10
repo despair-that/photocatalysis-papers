@@ -751,6 +751,36 @@
   "issn": ""
  },
  {
+  "id": "0e6fdc49b4180872",
+  "title": "Mechanism-guided design of reusable photocatalytic ZnO quantum dots interfaces for selectivity of multi dye with effect of ODA-assisted solvothermal route",
+  "authors": [
+   "Hadi Wijoyo",
+   "Elda Melwita",
+   "Satria Jaya Priatna",
+   "Aldes Lesbani",
+   "Risfidian Mohadi"
+  ],
+  "journal": "Solid State Sciences",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.solidstatesciences.2026.108587",
+  "url": "https://doi.org/10.1016/j.solidstatesciences.2026.108587",
+  "source": "crossref",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Quantum Dots",
+   "ZnO"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-10",
+  "issn": ""
+ },
+ {
   "id": "0a3ec4c6b1e6dddd",
   "title": "Se-induced coordination engineering in MnPX3 for efficient piezo-photocatalytic H2O2 evolution and uranium recovery",
   "authors": [

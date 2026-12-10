@@ -37,5 +37,36 @@
   ],
   "added": "2026-10-02",
   "issn": "2214-7144"
+ },
+ {
+  "id": "19f4c3f3a989b4de",
+  "title": "DFT and machine learning studies on a multi-functional single-atom catalyst for enhanced oxygen and hydrogen evolution as well as CO2 reduction reactions",
+  "authors": [
+   "Mohsen Tamtaji",
+   "Mohammad Kazemeini",
+   "Jafar Abdi"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2024-08-01",
+  "year": 2024,
+  "doi": "10.1016/j.ijhydene.2024.07.244",
+  "url": "https://doi.org/10.1016/j.ijhydene.2024.07.244",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "DFT",
+   "Hydrogen Evolution",
+   "Machine Learning",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 28,
+  "affiliations": [],
+  "added": "2026-12-10",
+  "issn": ""
  }
 ]

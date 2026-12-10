@@ -72380,6 +72380,41 @@
   "added": "2026-07-24"
  },
  {
+  "id": "b9899beaeeb700a8",
+  "title": "Oxygen vacancy engineering enables synergistic optimization of interfacial electric fields and hydrogen adsorption for enhanced photocatalytic hydrogen evolution",
+  "authors": [
+   "jinyu wang",
+   "Yuheng Wang",
+   "Penghui Cao",
+   "Yiwen He",
+   "Jie Xu"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2026-01-01",
+  "year": 2026,
+  "doi": "10.1039/d6cy01661h",
+  "url": "https://doi.org/10.1039/d6cy01661h",
+  "source": "crossref",
+  "categories": [
+   "Hydrogen Evolution",
+   "Co-catalysts & Surface",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Oxygen Vacancies",
+   "Photocatalysis",
+   "Semiconductors",
+   "Sunlight-Driven"
+  ],
+  "relevance_score": 94,
+  "affiliations": [],
+  "added": "2026-12-10",
+  "issn": ""
+ },
+ {
   "id": "b987087f2b18133f",
   "title": "Carboxyl-functionalized flavin as efficient heavy-atom-free triplet photosensitizers: a theoretical investigation",
   "authors": [
