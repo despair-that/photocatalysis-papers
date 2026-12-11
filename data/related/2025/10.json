@@ -70,6 +70,65 @@
   "issn": ""
  },
  {
+  "id": "459d7a1988050b7e",
+  "title": "Engineering metal-based layered double hydroxide catalysts for the valorization of CO 2 into value-added chemicals",
+  "authors": [
+   "Aziza Imene. Boulahbal",
+   "Sophia.A. Korili",
+   "Antonio. Gil"
+  ],
+  "journal": "Catalysis Reviews",
+  "publisher": "Informa UK Limited",
+  "published": "2025-10-10",
+  "year": 2025,
+  "doi": "10.1080/01614940.2025.2564085",
+  "url": "https://doi.org/10.1080/01614940.2025.2564085",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
+  "id": "b6e12d10c0a7ff5f",
+  "title": "Synergistic Band Gap Narrowing and Interfacial Electron Flow in Pd-Embedded NiCo-LDH for High-Efficiency Glycerol Electrooxidation",
+  "authors": [
+   "Fazhan Sun",
+   "Guihao Liu",
+   "Tianqi Nie",
+   "Zhaohui Wu",
+   "Yihang Hu",
+   "Ziheng Song",
+   "Yu-Fei Song"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2025-10-07",
+  "year": 2025,
+  "doi": "10.1021/acscatal.5c04378",
+  "url": "https://doi.org/10.1021/acscatal.5c04378",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Band Gap",
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "c04e9d576a251baf",
   "title": "Local charge density regulation of NiP2 nanosheets via Ru doping for electrocatalytic urea oxidation",
   "authors": [

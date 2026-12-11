@@ -28,6 +28,38 @@
   "added": "2026-08-28"
  },
  {
+  "id": "ef9a9c491243872e",
+  "title": "Synthesis and photocatalytic performance of Mg",
+  "authors": [
+   "Aididar Sailaubek",
+   "Diana Yessenkeldina",
+   "Zhengisbek Kuspanov",
+   "Mikhail Begunov",
+   "Maxim Otstavnov",
+   "Oleg Merezhko",
+   "Chingis Daulbayev"
+  ],
+  "journal": "Journal of Photochemistry and Photobiology",
+  "publisher": "Elsevier",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpap.2026.100334",
+  "url": "https://doi.org/10.1016/j.jpap.2026.100334",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Photocatalysis",
+   "Pollutants"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "eee94db1bfd96377",
   "title": "Interlinked structural, optical and photocatalytic investigation of CoNb2-xMoxO6 (0.0 ≤ x ≤ 0.2) columbite materials for Brilliant Green dye degradation",
   "authors": [

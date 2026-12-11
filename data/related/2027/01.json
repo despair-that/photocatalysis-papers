@@ -316,6 +316,69 @@
   "issn": ""
  },
  {
+  "id": "357aef536b7198f4",
+  "title": "Sulfur Modulation of Atomically Dispersed Cu and Fe Species in N-Doped Carbon Enhances Peroxidase-Like Catalysis for Glutathione Colorimetry",
+  "authors": [
+   "Guizhen Li",
+   "Guanbo Wang",
+   "Yanning Wu",
+   "Jinhua Liang",
+   "Bingjian Lin",
+   "Ziyuan Li",
+   "Zikuan Guo",
+   "Jinfang Nie",
+   "Wenyuan Zhu",
+   "Yun Zhang"
+  ],
+  "journal": "The Analyst",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6an01419d",
+  "url": "https://doi.org/10.1039/d6an01419d",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
+  "id": "2be36ca3c721bef4",
+  "title": "Electronic modulation and hydrogen spillover on Mo single-atom catalysts via adjacent Ir clusters for efficient nitrogen reduction",
+  "authors": [
+   "Xiaoyu Chen",
+   "Jiawei Dong",
+   "Zhenghaoyang Zhu",
+   "Zhigang Liao",
+   "Jingxiang Zhao"
+  ],
+  "journal": "Inorganic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qi02206e",
+  "url": "https://doi.org/10.1039/d6qi02206e",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "2b46b9121eb54a6d",
   "title": "Potential-Dependent Oxygen Evolution on Axially Water-Ligated Single-Atom Fe-N-C Electrocatalysts",
   "authors": [

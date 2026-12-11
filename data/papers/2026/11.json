@@ -2330,6 +2330,45 @@
   "issn": "0269-4042"
  },
  {
+  "id": "6bc431a05ee2c667",
+  "title": "Surface Phenylphosphonic Acid Modification of Nanostructured BiVO4 Photoanode for Selective Photoelectrochemical Glycerol Oxidation",
+  "authors": [
+   "Qing Xiao",
+   "Xinyu Wang",
+   "Liangjun Hong",
+   "Linlin Zhang",
+   "Lipeng Guo",
+   "Dingnan Du",
+   "Yang Jiao",
+   "Zhefei Zhao",
+   "Huajun Zheng"
+  ],
+  "journal": "ACS Applied Nano Materials",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.1021/acsanm.6c04480",
+  "url": "https://doi.org/10.1021/acsanm.6c04480",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "BiVO4",
+   "Hydroxyl Radicals",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 93,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "58692b95ca3e5908",
   "title": "Tuning cocatalyst composition: From Pt to Rux-Pt1-x on TiO2 photoanodes for improved photoelectrocatalytic water splitting",
   "authors": [
@@ -6255,6 +6294,50 @@
   ],
   "added": "2026-11-27",
   "issn": "1932-7447"
+ },
+ {
+  "id": "f44d13497a700e12",
+  "title": "Heterojunction Engineering Modulates Charge Transfer of In2O3/InP/In2S3 Nanostructures for Boosting Photocatalytic CO2-to-Syngas Conversion",
+  "authors": [
+   "Jingmei Che",
+   "Qinhui Guan",
+   "Jiawen Qin",
+   "Yuhao Guo",
+   "Xuan Liu",
+   "Zheyi Sun",
+   "Na Li",
+   "Bao Pan",
+   "Jiani Qin",
+   "Tingjiang Yan"
+  ],
+  "journal": "ACS Applied Nano Materials",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-11-25",
+  "year": 2026,
+  "doi": "10.1021/acsanm.6c05274",
+  "url": "https://doi.org/10.1021/acsanm.6c05274",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Z-Scheme & Heterojunctions",
+   "CO2 Reduction",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Charge Separation",
+   "Charge Transfer",
+   "Heterojunctions",
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "S-Scheme",
+   "Semiconductors"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
  },
  {
   "id": "ecaad3fccd7b97fa",
@@ -11951,6 +12034,42 @@
   ],
   "added": "2026-11-24",
   "issn": "1528-7483"
+ },
+ {
+  "id": "beabedf7b2cddc22",
+  "title": "Spatially proximal Pt single atoms and clusters as dual reaction centers for efficient solar H2O2 synthesis and tandem carbon-retentive transformation.",
+  "authors": [
+   "Dongdong Chu",
+   "Chuen He",
+   "Chao Xing",
+   "Dayu Sun",
+   "Qi Cheng",
+   "Lan Ling"
+  ],
+  "journal": "Science bulletin",
+  "publisher": "",
+  "published": "2026-11-22",
+  "year": 2026,
+  "doi": "10.1016/j.scib.2026.11.034",
+  "url": "https://doi.org/10.1016/j.scib.2026.11.034",
+  "source": "pubmed",
+  "categories": [
+   "Solar Fuels",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "H2O2 Production",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Pollutants",
+   "Quantum Efficiency",
+   "Quantum Yield"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
  },
  {
   "id": "9f6cff65e756a493",

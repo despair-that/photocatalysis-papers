@@ -1,5 +1,30 @@
 [
  {
+  "id": "3e5df295759f5b7d",
+  "title": "Vectorial Proton Delivery via CO2–H2O Preorganization on Ni‐K Single‐Atom Pairs for Diluted CO2 Electroreduction",
+  "authors": [
+   "Yilan Li, Chengjin Li, Zhengyang Zhang, Weijie Yang, Zhenbin Wang, Long Jiao, Hai-Long Jiang"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-09",
+  "year": 2026,
+  "doi": "10.1002/anie.2337713",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2337713?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": "1521-3773"
+ },
+ {
   "id": "e97026a387421556",
   "title": "Interfacial electronic coupling in SrTiO3/Mn0.5Cd0.5S heterojunctions for enhanced visible-light hydrogen evolution",
   "authors": [
@@ -656,6 +681,35 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-11-11",
+  "issn": ""
+ },
+ {
+  "id": "cd0150dfd9dd471e",
+  "title": "An X-ray photoelectron spectroscopy-based analysis of support interactions of MoS2-based hydrodeoxygenation catalysts during reduction and oxidation",
+  "authors": [
+   "Martin Hedevang",
+   "Kerry Hazeldine",
+   "Justin Klimek",
+   "Lars Mohrhusen",
+   "Jeppe V. Lauritsen"
+  ],
+  "journal": "Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.jcat.2026.117331",
+  "url": "https://doi.org/10.1016/j.jcat.2026.117331",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-11",
   "issn": ""
  },
  {

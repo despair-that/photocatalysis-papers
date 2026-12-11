@@ -1,5 +1,37 @@
 [
  {
+  "id": "f1c129f8d20999a1",
+  "title": "Mechanistic insights into S-scheme PCN/Nb2O5 photocatalysts via heterojunction dual-site kinetic modeling of pharmaceutical degradation",
+  "authors": [
+   "Alireza Ranjbari",
+   "Soumya Ranjan Mishra",
+   "Alireza Pourvahabi Anbari",
+   "Jaeha Kim",
+   "Eduardo Kret Brunet Coelho",
+   "André Von-Held Soares",
+   "Philippe M. Heynderickx"
+  ],
+  "journal": "Results in Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.rineng.2026.114555",
+  "url": "https://doi.org/10.1016/j.rineng.2026.114555",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photocatalysis",
+   "S-Scheme"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "f0b29d52aec50086",
   "title": "On the role of SiO",
   "authors": [
@@ -203,6 +235,33 @@
   "affiliations": [],
   "added": "2026-11-27",
   "issn": ""
+ },
+ {
+  "id": "b3fd6ea44eb5aa04",
+  "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+  "authors": [
+   "Dhilleswararao Sanapala",
+   "Ramaswamy Kadari",
+   "Ramakrishna Singuru"
+  ],
+  "journal": "Advanced Journal of Chemistry-Section A",
+  "publisher": "Sami Publishing Company",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.48309/ajca.2027.585991.2172",
+  "url": "https://doi.org/10.48309/ajca.2027.585991.2172",
+  "source": "openalex",
+  "categories": [
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoluminescence"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": "2645-5676"
  },
  {
   "id": "ad9ac67251d8b49d",
@@ -563,6 +622,35 @@
   "relevance_score": 40,
   "affiliations": [],
   "added": "2026-11-01",
+  "issn": ""
+ },
+ {
+  "id": "0ece0243525edd76",
+  "title": "Remediation of 2,4-dichlorophenoxyacetic acid from aqueous solution: review of removal methods, adsorption and mechanism",
+  "authors": [
+   "Swathi Nayak",
+   "Chikmagalur Raju Girish",
+   "Manjunath Singanodi Vallabha",
+   "Gautham Jeppu",
+   "Sowmya R Holla"
+  ],
+  "journal": "Results in Engineering",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.rineng.2026.114644",
+  "url": "https://doi.org/10.1016/j.rineng.2026.114644",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Pollutants"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-11",
   "issn": ""
  }
 ]

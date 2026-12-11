@@ -1216,6 +1216,38 @@
   "issn": ""
  },
  {
+  "id": "a61ab714a4e4d6c5",
+  "title": "MXene based materials for environmental pollution control: Mechanistic insights, performance, emerging applications, and challenges for practical implementation",
+  "authors": [
+   "Anjaneyulu Bendi",
+   "Prabhjot Kaur",
+   "Rashmi Pundeer",
+   "Minakshi",
+   "Neera Raghav",
+   "Rajender S. Varma",
+   "Chandra Mohan"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104252",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104252",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Air Purification",
+   "Photocatalysis",
+   "Wastewater"
+  ],
+  "relevance_score": 57,
+  "affiliations": [],
+  "added": "2026-12-11",
+  "issn": ""
+ },
+ {
   "id": "9ac5f34e6247c66a",
   "title": "Construction of SCF 3 -containing tetrahydropyridazines and dihydropyrazoles via photoredoxcatalytic trifluoromethylthiolation/cyclization of unsaturated aldehyde hydrazones",
   "authors": [
@@ -1819,6 +1851,80 @@
   "issn": ""
  },
  {
+  "id": "78af464f56212258",
+  "title": "Construction of an LCQD-modified Bi-MOF/BiOBr S-scheme heterojunction for photocatalytic H 2 O 2 production and tetracycline degradation",
+  "authors": [
+   "Mengqing Li",
+   "Changzhao Chen",
+   "Wenjing Wang"
+  ],
+  "journal": "CrystEngComm",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ce00794e",
+  "url": "https://doi.org/10.1039/d6ce00794e",
+  "source": "openalex",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Charge Transfer",
+   "Heterojunctions",
+   "Photocatalysis",
+   "S-Scheme"
+  ],
+  "relevance_score": 90,
+  "affiliations": [
+   "Anhui University of Science and Technology"
+  ],
+  "added": "2026-12-11",
+  "issn": "1466-8033"
+ },
+ {
+  "id": "76384d1681753337",
+  "title": "Research progress of aliphatic C(sp 3)–H functionalization via a 1,5-HAT radical process initiated by C–X (halogen) bond homolysis",
+  "authors": [
+   "Yu-Fan Yang",
+   "Nan Xi",
+   "Xiao-Xi Sun",
+   "Shu-Qi Liu",
+   "Ke-Xin Li",
+   "Yukai Liu",
+   "Kai Sun",
+   "Xi Li",
+   "Xingfeng Bai",
+   "Yuan-Yuan Sun",
+   "Yanping Zhu"
+  ],
+  "journal": "Chemical Communications",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cc06194j",
+  "url": "https://doi.org/10.1039/d6cc06194j",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "C-H Functionalization",
+   "Photoredox",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 60,
+  "affiliations": [
+   "Yantai University",
+   "Nanjing Forestry University",
+   "Changsha Medical University"
+  ],
+  "added": "2026-12-11",
+  "issn": "1359-7345"
+ },
+ {
   "id": "75979825af547091",
   "title": "Module-assembled materials for photocatalytic small-molecule conversion",
   "authors": [
@@ -2372,6 +2478,44 @@
   "relevance_score": 94,
   "affiliations": [],
   "added": "2026-11-24",
+  "issn": ""
+ },
+ {
+  "id": "50bbd8f7dff57c02",
+  "title": "Visible-light-driven photocatalytic degradation of rifampicin antibiotic using cobalt-doped V",
+  "authors": [
+   "Sangita Brahma",
+   "Sujata Brahma",
+   "Yogesh Kumar",
+   "Deba Raj Basumatary",
+   "Bipul Das",
+   "Sanjay Basumatary"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104232",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104232",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Hydroxyl Radicals",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Photodegradation",
+   "Pollutants",
+   "Radical Chemistry",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-11",
   "issn": ""
  },
  {
