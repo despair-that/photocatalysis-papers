@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11 15:20 UTC",
- "total": 215536,
+ "generated": "2026-12-12 14:53 UTC",
+ "total": 215592,
  "years": [
   {
    "year": 2027,
-   "count": 147,
+   "count": 156,
    "file": "papers-2027.json"
   },
   {
    "year": 2026,
-   "count": 18162,
+   "count": 18208,
    "file": "papers-2026.json"
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "year": 2014,
-   "count": 8083,
+   "count": 8084,
    "file": "papers-2014.json"
   },
   {

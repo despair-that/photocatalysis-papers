@@ -11287,6 +11287,34 @@
   "issn": "1099-0682"
  },
  {
+  "id": "c24824b5266616f3",
+  "title": "Assessing Reactive Oxygen Species Generation in Heterogeneous Photocatalysis: Methods, Metrics, and Methodological Pitfalls",
+  "authors": [
+   "Joanna Kisała"
+  ],
+  "journal": "Catalysts",
+  "publisher": "MDPI AG",
+  "published": "2026-10-24",
+  "year": 2026,
+  "doi": "10.3390/catal16110945",
+  "url": "https://doi.org/10.3390/catal16110945",
+  "source": "crossref",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "ROS",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "c142541fe8d6b507",
   "title": "SrV2O6 nanoparticles for supercapacitor and photocatalytic applications toward sustainable energy and environmental remediation",
   "authors": [

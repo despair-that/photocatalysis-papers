@@ -2471,6 +2471,42 @@
   "issn": "2574-0962"
  },
  {
+  "id": "4c7156d4bbe5f288",
+  "title": "N-Heterocyclic Carbene-Functionalized COFs for Heterogeneous Catalysis: From Metal-Free Organocatalysis to Metal-NHC and Nanostructured Systems.",
+  "authors": [
+   "Hamid Azizollahi",
+   "Amir Khojastehnezhad",
+   "Faezeh Bazrafshan",
+   "Mohamed Siaj"
+  ],
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-28",
+  "year": 2026,
+  "doi": "10.3390/nano16231559",
+  "url": "https://doi.org/10.3390/nano16231559",
+  "source": "pubmed",
+  "categories": [
+   "Solar Fuels",
+   "CO2 Reduction",
+   "MOFs & COFs",
+   "Photoredox & Organic Synthesis",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "COFs",
+   "Cross-Coupling",
+   "H2O2 Production",
+   "Photocatalysis",
+   "Recyclability"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "16fcff6f62fb7a80",
   "title": "Long- and Near-Range Electronic Modulation of Operando-Formed Pd-*OH Ensemble for Photocatalytic CH 4 Carbonylation to CH 3 COOH.",
   "authors": [
@@ -5715,6 +5751,36 @@
   "issn": ""
  },
  {
+  "id": "630e6948e6002894",
+  "title": "Nanomaterial-Based Sensors for the Detection of Hazardous Contaminants: Recognition, Signal Amplification, and Real-Sample Analysis.",
+  "authors": [
+   "Gang Chen",
+   "Yuanfang Wang",
+   "Naiyu Wang",
+   "Nuohan Sun",
+   "Sihan Wang"
+  ],
+  "journal": "Molecules (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-26",
+  "year": 2026,
+  "doi": "10.3390/molecules31234330",
+  "url": "https://doi.org/10.3390/molecules31234330",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photoelectrochemistry",
+   "Pollutants"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "61fb4cd71fb60281",
   "title": "Doping- and phase-mediated inversion of facet-selective charge separation in BaTa2O6 for efficient Z-scheme overall water splitting",
   "authors": [
@@ -6060,6 +6126,36 @@
   "issn": "2046-0147"
  },
  {
+  "id": "37f6e58db1e89ef8",
+  "title": "Characterizing Paramagnetic, Chemical and Morphological Changes During the Early-Stage Photodegradation of an Alkyd Coating.",
+  "authors": [
+   "Wojciech Żyłka",
+   "Barbara Pilch-Pitera",
+   "Ireneusz Stefaniuk",
+   "Bogumił Cieniek",
+   "Patrycja Jakubowska",
+   "Robert Wielgat"
+  ],
+  "journal": "Materials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-26",
+  "year": 2026,
+  "doi": "10.3390/ma19235015",
+  "url": "https://doi.org/10.3390/ma19235015",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photodegradation",
+   "Visible Light"
+  ],
+  "relevance_score": 52,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "34bbfbdc1c262c1f",
   "title": "Fabrication of Au@Cu nanoclusters anchored Cu-MOF nanozyme for dual-mode fluorescent-photoelectrochemical trace hydrogen peroxide detection toward peroxide explosive screening.",
   "authors": [
@@ -6086,6 +6182,45 @@
   "relevance_score": 40,
   "affiliations": [],
   "added": "2026-12-01",
+  "issn": ""
+ },
+ {
+  "id": "3352f81904dad491",
+  "title": "Zr4+-Doped TiO2 Nanotube Arrays for Enhanced Photocathodic Protection Performance of 304 Stainless Steel: Experimental Evaluation and Density Functional Theory Analysis.",
+  "authors": [
+   "Miaojun Sun",
+   "Qianwen Zhang",
+   "Na Zhang",
+   "Xin Sun",
+   "Zuguo Zhang",
+   "Zhiying Liao",
+   "Wencheng Wang",
+   "Ying Yan"
+  ],
+  "journal": "Materials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-26",
+  "year": 2026,
+  "doi": "10.3390/ma19235019",
+  "url": "https://doi.org/10.3390/ma19235019",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry",
+   "Semiconductor Materials",
+   "Computational & DFT",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "DFT",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "TiO2",
+   "Visible Light"
+  ],
+  "relevance_score": 91,
+  "affiliations": [],
+  "added": "2026-12-12",
   "issn": ""
  },
  {
@@ -7516,6 +7651,38 @@
   "issn": "1616-301X"
  },
  {
+  "id": "5751d6f25f93047b",
+  "title": "From Monometallic MOF to Trimetallic Composites: Deciphering Synergistic Adsorptive-Photocatalytic Removal of Rifampicin from Wastewater.",
+  "authors": [
+   "Abha Al-Kuwari",
+   "Ahmed S El-Shafie",
+   "Kishor Kumar Sadasivuni",
+   "Khalid Al-Saad",
+   "Khaled Youssef",
+   "Marwa El-Azazy"
+  ],
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-25",
+  "year": 2026,
+  "doi": "10.3390/nano16231537",
+  "url": "https://doi.org/10.3390/nano16231537",
+  "source": "pubmed",
+  "categories": [
+   "MOFs & COFs",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "MOFs",
+   "Photocatalysis",
+   "Wastewater"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "5054a48b35bc789c",
   "title": "Preparation, Structure, and Properties of Photocatalytic Antibacterial Composite Coatings on Medical Titanium Surface.",
   "authors": [
@@ -7793,6 +7960,43 @@
   ],
   "added": "2026-11-27",
   "issn": "1099-0690"
+ },
+ {
+  "id": "22a96e4307fd0444",
+  "title": "Covalently Interconnected Conjugated Polymer-Polymer Heterojunctions: A Practical Approach for Photocatalyst Fabrication.",
+  "authors": [
+   "Zheng-Tao Bao",
+   "Yu-Jie Zhang",
+   "Pachaiyappan Murugan",
+   "Kun-Ming Liu",
+   "Li-Qing Li",
+   "Fang Yang",
+   "Shi-Yong Liu"
+  ],
+  "journal": "Molecules (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-11-25",
+  "year": 2026,
+  "doi": "10.3390/molecules31234286",
+  "url": "https://doi.org/10.3390/molecules31234286",
+  "source": "pubmed",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Heterojunctions",
+   "Heterostructures",
+   "Photocatalysis",
+   "Photoexcitation",
+   "Visible Light"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
  },
  {
   "id": "1f60d337397c5570",
@@ -10851,6 +11055,49 @@
   "relevance_score": 48,
   "affiliations": [],
   "added": "2026-11-24",
+  "issn": ""
+ },
+ {
+  "id": "82aebc409a8967b3",
+  "title": "Photodegradation of Rhodamine B Dye on TiO2 Nanocrystals Anchored Inside the KIT‑5 Molecular Sieve Mesopores.",
+  "authors": [
+   "Larissa Gonçalves Ribeiro",
+   "Ariel Julie Teixeira da Silva",
+   "Adriana Paula Batista Dos Santos",
+   "João Ferreira Cruz Filho",
+   "Aline Estefany Brandão Lima",
+   "Geraldo Eduardo Luz Júnior",
+   "Vinícius Patrício da Silva Caldeira",
+   "Anne Gabriella Dias Santos"
+  ],
+  "journal": "ACS omega",
+  "publisher": "",
+  "published": "2026-11-23",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c07332",
+  "url": "https://doi.org/10.1021/acsomega.6c07332",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Charge Carriers",
+   "Dye Degradation",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "Photodegradation",
+   "Photoluminescence",
+   "Pollutants",
+   "Radical Chemistry",
+   "TiO2",
+   "Wastewater"
+  ],
+  "relevance_score": 92,
+  "affiliations": [],
+  "added": "2026-12-12",
   "issn": ""
  },
  {
@@ -18316,6 +18563,36 @@
   ],
   "added": "2026-11-19",
   "issn": "1359-7345"
+ },
+ {
+  "id": "cf848a42c49b9a83",
+  "title": "Correction to \"Controllable Synthesis of PdSe2 Non-continuous Nanomaterial Thin-Film Electrodes and for Photoelectrochemical Application\".",
+  "authors": [
+   "Zhengtian Shi",
+   "Xianze Zhao",
+   "Wenjing Jian",
+   "Dongmei Liu",
+   "Shengnan Guo",
+   "Xuan Zhang",
+   "Zhihong Zhu"
+  ],
+  "journal": "ACS omega",
+  "publisher": "",
+  "published": "2026-11-17",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c12517",
+  "url": "https://doi.org/10.1021/acsomega.6c12517",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry"
+  ],
+  "tags": [
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
  },
  {
   "id": "ccc112cc559bc8c6",

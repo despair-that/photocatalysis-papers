@@ -355,6 +355,37 @@
   "issn": ""
  },
  {
+  "id": "e59af0a6b1a4c1b2",
+  "title": "Janus MNSi 2 XY (M/N = Ga, In; X/Y = S, Se, Te) monolayers: multifunctional properties for photocatalysis, piezoelectricity, and Rashba effect",
+  "authors": [
+   "Qiu Yang",
+   "Hua-zhong GUO",
+   "Chun Zhang",
+   "Zhi-Guo Li",
+   "Xiang-Rong Chen"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta05224j",
+  "url": "https://doi.org/10.1039/d6ta05224j",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Sichuan University",
+   "National University of Singapore"
+  ],
+  "added": "2026-12-12",
+  "issn": "2050-7496"
+ },
+ {
   "id": "df6b5310991f517f",
   "title": "Electronic structure and interface modulation in Bi 2 WO 6 –carbon nitride heterostructures via transition metal doping for photocatalytic nitrate-to-ammonia conversion",
   "authors": [
@@ -676,6 +707,40 @@
   "issn": "2052-1545"
  },
  {
+  "id": "cedb262964042fb7",
+  "title": "Progress in asymmetric catalysis for the synthesis of chiral sulfilimines",
+  "authors": [
+   "Jie Han",
+   "Xiuling Bai",
+   "Yashu Yang",
+   "Jiamei Zhao",
+   "Tingyuan Xu",
+   "Ruihan Yang",
+   "Jiang Nan",
+   "Junliang Zhang"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qo01580h",
+  "url": "https://doi.org/10.1039/d6qo01580h",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Shaanxi University of Technology",
+   "Fudan University"
+  ],
+  "added": "2026-12-12",
+  "issn": "2052-4110"
+ },
+ {
   "id": "ceba0bd0d87a9cd1",
   "title": "Green synthesis of aluminium-based nanostructures using",
   "authors": [
@@ -972,6 +1037,80 @@
   "affiliations": [],
   "added": "2026-12-04",
   "issn": ""
+ },
+ {
+  "id": "b8541eae83696faf",
+  "title": "High-loading Cu single atoms on porous triazine-based carbon nitride for selective photocatalytic oxidation towards value-added chemicals",
+  "authors": [
+   "Hanggara Sudrajat",
+   "Deni Kartika",
+   "Sasfan Arman Wella",
+   "Ari Diana Susanti",
+   "Muharani Asnal",
+   "Jakkapon Phanthuwongpakdee"
+  ],
+  "journal": "RSC Applied Interfaces",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6lf00304d",
+  "url": "https://doi.org/10.1039/d6lf00304d",
+  "source": "openalex",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Photocatalysis",
+   "ROS"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "National Research and Innovation Agency",
+   "Politeknik Negeri Malang",
+   "Mahidol University"
+  ],
+  "added": "2026-12-12",
+  "issn": "2755-3701"
+ },
+ {
+  "id": "b621891f3b1d70ec",
+  "title": "In situ grown FeNi 2 S 4 @ZnIn 2 S 4 heterostructures for efficient degradation of Rhodamine B and phenol under full-spectrum irradiation",
+  "authors": [
+   "Yinjuan Ren",
+   "Meiru Zheng",
+   "Xin Guo",
+   "Yuan Wang",
+   "Weixin Zhao",
+   "Zhang Jiaojing",
+   "Mei Zhang",
+   "Yuanyuan Wang",
+   "Xueqin Wang"
+  ],
+  "journal": "New Journal of Chemistry",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6nj04024a",
+  "url": "https://doi.org/10.1039/d6nj04024a",
+  "source": "openalex",
+  "categories": [
+   "Pollutant Degradation",
+   "Z-Scheme & Heterojunctions",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Heterostructures",
+   "Photocatalysis",
+   "Semiconductors",
+   "Wastewater"
+  ],
+  "relevance_score": 75,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": "0398-9836"
  },
  {
   "id": "b50671b785e2537b",
@@ -1669,6 +1808,45 @@
   "issn": ""
  },
  {
+  "id": "855e36a5d42296f1",
+  "title": "Integration of a radical into a stable metal–dipyrazolate framework for selective photocatalytic CO 2 reduction to C 2 H 4",
+  "authors": [
+   "Yingjie Wang",
+   "Rui Li",
+   "Tao He",
+   "Jinhui Zhou",
+   "Xiang-Jing Kong",
+   "Guang-Rui Si",
+   "Muzi Li",
+   "You- Tuo Zhang",
+   "Yong-Zheng Zhang",
+   "Minjian Zhao",
+   "Jian-Rong Li"
+  ],
+  "journal": "Industrial Chemistry and Materials",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6im00237d",
+  "url": "https://doi.org/10.1039/d6im00237d",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 71,
+  "affiliations": [
+   "Beijing University of Technology",
+   "Dezhou University"
+  ],
+  "added": "2026-12-12",
+  "issn": "2755-2500"
+ },
+ {
   "id": "83e2f04a33fdeea7",
   "title": "Photocatalytic activity of UV-assisted hierarchical CuBi 2 O 4 nanorod clusters synthesized via a facile hydrothermal approach",
   "authors": [
@@ -2194,6 +2372,41 @@
   ],
   "added": "2026-12-09",
   "issn": "2050-7496"
+ },
+ {
+  "id": "6e115f047445129d",
+  "title": "Azobenzene-mediated reversible conformational switching in 9,9′-bifluorenylidene-based molecular machines",
+  "authors": [
+   "Sohail Mahajan",
+   "Reese Rich",
+   "Lin Jiao",
+   "Duhan Zhang",
+   "Wendu Ding",
+   "Jinjia Xu"
+  ],
+  "journal": "Chemical Science",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6sc07394h",
+  "url": "https://doi.org/10.1039/d6sc07394h",
+  "source": "openalex",
+  "categories": [
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "Molecular Dynamics",
+   "Visible Light"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "University of Missouri–St. Louis",
+   "Wake Forest University",
+   "University of Pennsylvania"
+  ],
+  "added": "2026-12-12",
+  "issn": "2041-6520"
  },
  {
   "id": "658c4280589b3990",
@@ -2990,6 +3203,37 @@
   "issn": "2052-4110"
  },
  {
+  "id": "24b33bcb7eea8152",
+  "title": "Silicon carbide-based membranes for water purification: A research review",
+  "authors": [
+   "Sahil Rana",
+   "Pankaj Sharma",
+   "Pooja Dhiman",
+   "Ackmez Mudhoo",
+   "Mashallah Rezakazemi",
+   "Gaurav Sharma"
+  ],
+  "journal": "Results in Chemistry",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.rechem.2026.104096",
+  "url": "https://doi.org/10.1016/j.rechem.2026.104096",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Wastewater",
+   "Water Purification"
+  ],
+  "relevance_score": 60,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
+ },
+ {
   "id": "22df328657950ef0",
   "title": "From student to researcher: how a student-driven CURE shapes later research orientations and identity",
   "authors": [
@@ -3197,6 +3441,43 @@
   "affiliations": [],
   "added": "2026-12-10",
   "issn": ""
+ },
+ {
+  "id": "0ec89837a063e4a1",
+  "title": "Quasi-2D BiVO 4 /g-C 3 N 4 2D/2D Z-scheme heterojunction for visible-light photocatalysis",
+  "authors": [
+   "Bina Chaudhary",
+   "Yuwaraj K. Kshetri",
+   "Regmi Chhabi",
+   "Tae-Ho Kim"
+  ],
+  "journal": "RSC Applied Interfaces",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6lf00186f",
+  "url": "https://doi.org/10.1039/d6lf00186f",
+  "source": "openalex",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Pollutant Degradation",
+   "2D Materials"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Heterojunctions",
+   "Nanosheets",
+   "Photocatalysis",
+   "Visible Light",
+   "Z-Scheme"
+  ],
+  "relevance_score": 87,
+  "affiliations": [
+   "Sun Moon University",
+   "Navajo Technical University"
+  ],
+  "added": "2026-12-12",
+  "issn": "2755-3701"
  },
  {
   "id": "0737ae64e742ea88",

@@ -65,5 +65,43 @@
   "affiliations": [],
   "added": "2026-11-26",
   "issn": ""
+ },
+ {
+  "id": "6256a6869e02661c",
+  "title": "Construction of S-NiCo2O4/NiCoCH heterostructure: Interface water environment and built-in electric field for highly efficient hydrogen evolution reaction",
+  "authors": [
+   "Jin Bai",
+   "Ni Lu",
+   "Man Zheng",
+   "Run Dong",
+   "Siqi Sun",
+   "Yunfei Pang",
+   "Chuanhui Zhang",
+   "Shuangyu Cai",
+   "Lihong Li",
+   "Liwu Jiang",
+   "Deming Zhang",
+   "Yanpeng Xue"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2027-05-01",
+  "year": 2027,
+  "doi": "10.1016/j.apcatb.2026.127767",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127767",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-12",
+  "issn": ""
  }
 ]
