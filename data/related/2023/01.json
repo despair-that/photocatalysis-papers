@@ -70,6 +70,37 @@
   "issn": ""
  },
  {
+  "id": "783d0e23eefca3f0",
+  "title": "Reducing the pH dependence of hydrogen evolution kinetics via surface reactivity diversity in medium-entropy alloys",
+  "authors": [
+   "Bao Zhang",
+   "Jia Yao",
+   "Jia Liu",
+   "Tao Zhang",
+   "Houzhao Wan",
+   "Hao Wang"
+  ],
+  "journal": "EES Catalysis",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2023-01-01",
+  "year": 2023,
+  "doi": "10.1039/d3ey00157a",
+  "url": "https://doi.org/10.1039/d3ey00157a",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Pioneer",
+   "Related"
+  ],
+  "relevance_score": 35,
+  "affiliations": [],
+  "added": "2026-12-13",
+  "issn": ""
+ },
+ {
   "id": "606a3d8af788279c",
   "title": "Modulation of the interfacial charge density on Fe2P–CoP by coupling CeO2 for accelerating alkaline electrocatalytic hydrogen evolution reaction and overall water splitting",
   "authors": [

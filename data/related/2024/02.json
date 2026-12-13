@@ -61,6 +61,38 @@
   "issn": ""
  },
  {
+  "id": "4179c5af4bef3d43",
+  "title": "Strain-Engineered Ru-NiCr LDH Nanosheets Boosting Alkaline Hydrogen Evolution Reaction",
+  "authors": [
+   "Junhao Yang",
+   "Shengxiong Yang",
+   "Lulu An",
+   "Jiang Zhu",
+   "Junwu Xiao",
+   "Xu Zhao",
+   "Deli Wang"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2024-02-19",
+  "year": 2024,
+  "doi": "10.1021/acscatal.3c05550",
+  "url": "https://doi.org/10.1021/acscatal.3c05550",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Nanosheets",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-13",
+  "issn": ""
+ },
+ {
   "id": "3576053df1a7f1eb",
   "title": "Photo-thermal coupled single-atom catalysis boosting dry reforming of methane beyond thermodynamic limits over high equivalent flow",
   "authors": [

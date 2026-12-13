@@ -126,5 +126,35 @@
   "affiliations": [],
   "added": "2026-11-18",
   "issn": ""
+ },
+ {
+  "id": "25b976ec14b685d9",
+  "title": "Synergistic effect of multiple vacancies to induce lattice oxygen redox in NiFe-layered double hydroxide OER catalysts",
+  "authors": [
+   "Yiyue Zhai",
+   "Xiangrong Ren",
+   "Yu Sun",
+   "Deng Li",
+   "Bolun Wang",
+   "Shengzhong (Frank) Liu"
+  ],
+  "journal": "Applied Catalysis B: Environmental",
+  "publisher": "Elsevier BV",
+  "published": "2023-04-01",
+  "year": 2023,
+  "doi": "10.1016/j.apcatb.2022.122091",
+  "url": "https://doi.org/10.1016/j.apcatb.2022.122091",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-13",
+  "issn": ""
  }
 ]

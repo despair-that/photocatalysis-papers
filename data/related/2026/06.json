@@ -121,5 +121,42 @@
   "affiliations": [],
   "added": "2026-11-02",
   "issn": ""
+ },
+ {
+  "id": "328db90c70a15702",
+  "title": "Multiscale engineering of Ni4Mo/MoO2 heterointerfaces on N-doped vertical graphene for efficient AEMWE hydrogen evolution",
+  "authors": [
+   "Kejun Yan",
+   "Baoxin Wu",
+   "Yongbiao Mu",
+   "Jiahui Luo",
+   "Zhiqing Tang",
+   "Qing Zhang",
+   "Yuting Jiang",
+   "Xiongwei Zhong",
+   "Wanwisa Limphirat",
+   "Yuxuan Yang",
+   "Lei Wei",
+   "Lin Zeng"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-06-01",
+  "year": 2026,
+  "doi": "10.1016/j.apcatb.2026.126457",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.126457",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Graphene",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-13",
+  "issn": ""
  }
 ]
