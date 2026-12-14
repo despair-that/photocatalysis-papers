@@ -152,5 +152,44 @@
   "affiliations": [],
   "added": "2026-12-12",
   "issn": ""
+ },
+ {
+  "id": "57f80c48ea905a92",
+  "title": "High-quality assembled and annotated genomes of Nicotiana tabacum and Nicotiana benthamiana reveal chromosome evolution and changes in defense arsenals",
+  "authors": [
+   "Jubin Wang",
+   "Qingling Zhang",
+   "Jeffrey Tung",
+   "Xi Zhang",
+   "Dan Liu",
+   "Yingtian Deng",
+   "Zhendong Tian",
+   "Huilan Chen",
+   "Taotao Wang",
+   "Weixiao Yin",
+   "Bo Li",
+   "Zhibing Lai",
+   "Savithramma P. Dinesh-Kumar",
+   "Barbara Baker",
+   "Feng Li"
+  ],
+  "journal": "Molecular Plant",
+  "publisher": "Elsevier BV",
+  "published": "2024-03-01",
+  "year": 2024,
+  "doi": "10.1016/j.molp.2024.01.008",
+  "url": "https://doi.org/10.1016/j.molp.2024.01.008",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-14",
+  "issn": ""
  }
 ]

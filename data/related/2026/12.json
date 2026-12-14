@@ -1,5 +1,30 @@
 [
  {
+  "id": "8d719f02404f0ac2",
+  "title": "Unveiling the Exceptional Atomic and Electronic Structure of Alkali‐Metal‐Sulfide‐Intercalated 1T’‐Phase‐Pure MoS2 for High‐Capacity and Durable Li–S Batteries",
+  "authors": [
+   "Zongliang Guo, Di Wang, Haifa Qiu, Md. Nahian Al Subri Ivan, Tawsif Ibne Alam, Sumaiya Umme Hani, Kunxuan Liu, Shuvra Saha, Ke Fan, Haitao Huang, Zhipeng Sun, Yuen Hong Tsang"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-12-13",
+  "year": 2026,
+  "doi": "10.1002/advs.79132",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79132?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-14",
+  "issn": "2198-3844"
+ },
+ {
   "id": "7b0b925edab18c1d",
   "title": "Co–P/g-C3N4 for thermocatalytic formic acid dehydrogenation: effects of Co : P ratio and reaction conditions on hydrogen release",
   "authors": [
@@ -60,6 +85,38 @@
   "affiliations": [],
   "added": "2026-12-12",
   "issn": ""
+ },
+ {
+  "id": "0359633f73a29ed7",
+  "title": "Single-atom cobalt anchored on carbon nitride/kaolinite composite for efficient photo-assisted peroxymonosulfate activation",
+  "authors": [
+   "Shaohua Zhang",
+   "Minghui Wang",
+   "Yinmin Zhang",
+   "Yongfeng Zhang",
+   "Qihang Zhao"
+  ],
+  "journal": "Surfaces and Interfaces",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-12",
+  "year": 2026,
+  "doi": "10.1016/j.surfin.2026.111620",
+  "url": "https://doi.org/10.1016/j.surfin.2026.111620",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 26,
+  "affiliations": [
+   "Inner Mongolia University of Technology"
+  ],
+  "added": "2026-12-14",
+  "issn": "2468-0230"
  },
  {
   "id": "ab0aac273df74e7e",

@@ -28858,6 +28858,38 @@
   "added": "2026-07-24"
  },
  {
+  "id": "69e6c53404868503",
+  "title": "Unraveling the Origin of Photocatalytic Deactivation in CeO 2 /Nb 2 O 5 Heterostructure Systems during Methanol Oxidation: Insight into the Role of Cerium Species",
+  "authors": [
+   "Lukasz Wolski",
+   "Oleg I. Lebedev",
+   "Colin P. Harmer",
+   "Kirill Kovnir",
+   "Hanen Abdelli",
+   "Tomasz Grzyb",
+   "Marco Daturi",
+   "Mohamad El-Roz"
+  ],
+  "journal": "The Journal of Physical Chemistry C",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2021-06-02",
+  "year": 2021,
+  "doi": "10.1021/acs.jpcc.1c02812",
+  "url": "https://doi.org/10.1021/acs.jpcc.1c02812",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterostructures",
+   "Photocatalysis"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-14",
+  "issn": ""
+ },
+ {
   "id": "4de85857e5eb5dc6",
   "title": "Dual‐Z‐Scheme Heterojunction for Facilitating Spacial Charge Transport Toward Ultra‐Efficient Photocatalytic H 2 Production",
   "authors": [

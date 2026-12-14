@@ -157,5 +157,35 @@
   "affiliations": [],
   "added": "2026-10-31",
   "issn": ""
+ },
+ {
+  "id": "246cfc6fe4245013",
+  "title": "Integrating ZnO/Ag 2 O@g‐C 3 N 4 ‐Based Nanocomposites Into a Carrageenan Matrix to Efficiently Remove Heavy Metals From Water",
+  "authors": [
+   "Feziwe B. Mamba",
+   "Bhekani S. Mbuli",
+   "James Ramontja"
+  ],
+  "journal": "Advanced Materials Interfaces",
+  "publisher": "Wiley",
+  "published": "2026-04-01",
+  "year": 2026,
+  "doi": "10.1002/admi.202500858",
+  "url": "https://doi.org/10.1002/admi.202500858",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Related",
+   "Wastewater",
+   "ZnO",
+   "g-C3N4"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-14",
+  "issn": ""
  }
 ]
