@@ -29855,6 +29855,37 @@
   "added": "2026-07-24"
  },
  {
+  "id": "e049602d59587b39",
+  "title": "Photothermal catalytic CO2 reduction over nanomaterials",
+  "authors": [
+   "Fan Zhang",
+   "Yue-Hua Li",
+   "Ming-Yu Qi",
+   "Yoichi M.A. Yamada",
+   "Masakazu Anpo",
+   "Zi-Rong Tang",
+   "Yi-Jun Xu"
+  ],
+  "journal": "Chem Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2021-07-01",
+  "year": 2021,
+  "doi": "10.1016/j.checat.2021.01.003",
+  "url": "https://doi.org/10.1016/j.checat.2021.01.003",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Photothermal Catalysis"
+  ],
+  "relevance_score": 57,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "d10bc7db5e904427",
   "title": "Erratum to: Photocatalytic Degradation of Antibiotic Norfloxacin Aqueous Solution by Ce/Bi2WO6: Optimization and Simulation of Process by RSM",
   "authors": [

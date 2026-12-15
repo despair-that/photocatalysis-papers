@@ -33159,6 +33159,47 @@
   "added": "2026-07-24"
  },
  {
+  "id": "4fd5be3c5a4a8239",
+  "title": "Gd 3+ Encapsulation on 2D‐g‐C 3 N 4 Nanostructure for Spintronics and Ultrasound Assisted Photocatalytic Applications: First‐Principles and Experimental Studies",
+  "authors": [
+   "Saikat Kumar Kuila",
+   "Deepak Kumar Gorai",
+   "Sandeep Agarwal",
+   "Ranjini Sarkar",
+   "Chandra Sekhar Tiwary",
+   "Tarun Kumar Kundu"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2024-04-08",
+  "year": 2024,
+  "doi": "10.1002/smll.202401670",
+  "url": "https://doi.org/10.1002/smll.202401670",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation",
+   "Computational & DFT",
+   "2D Materials",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Band Structure",
+   "DFT",
+   "First-Principles",
+   "Nanosheets",
+   "Photocatalysis",
+   "Photodegradation",
+   "Semiconductors",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 96,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "47d15b7fb7c5292c",
   "title": "Peroxymonosulfate enhanced photocatalytic degradation of organic dye by metal-free TpTt-COF under visible light irradiation",
   "authors": [

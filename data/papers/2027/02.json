@@ -715,6 +715,39 @@
   "issn": ""
  },
  {
+  "id": "271397e84e7f5856",
+  "title": "Nonadiabatic excited-state dynamics and unsupervised machine learning reveal how nitrogen-vacancy coordination affects graphitic carbon nitride photocatalysis",
+  "authors": [
+   "Yue-Wen Yang",
+   "Zhi-Hao Luo",
+   "Xin Wang",
+   "Hao-Tian Zhou",
+   "Xin-Dong Jiang",
+   "Gao-Wu Qin"
+  ],
+  "journal": "Diamond and Related Materials",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.diamond.2026.114510",
+  "url": "https://doi.org/10.1016/j.diamond.2026.114510",
+  "source": "crossref",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Machine Learning for Photocatalysis"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Machine Learning",
+   "Photocatalysis",
+   "g-C3N4"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "2472d767d0c1d7ac",
   "title": "Structural, optical and photocatalytic properties of a g-C3N4/ZnFe2O4 heterojunction for tetracycline degradation under visible-light",
   "authors": [

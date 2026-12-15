@@ -50836,6 +50836,33 @@
   "added": "2026-07-24"
  },
  {
+  "id": "eb135cf960c00ef9",
+  "title": "Two-dimensional Janus square-XAu4Y (X, Y = S, Se, and Te, X ≠ Y) monolayers with built-in electric field: Potential candidates for photocatalytic overall water splitting",
+  "authors": [
+   "Dong-Qin Xie",
+   "Lei Liu",
+   "Hua-Zhong Guo"
+  ],
+  "journal": "Solar Energy",
+  "publisher": "Elsevier BV",
+  "published": "2025-01-01",
+  "year": 2025,
+  "doi": "10.1016/j.solener.2024.113149",
+  "url": "https://doi.org/10.1016/j.solener.2024.113149",
+  "source": "crossref",
+  "categories": [
+   "Water Splitting"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Water Splitting"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "eaf0a56b430446d4",
   "title": "Challenges for photoelectrochemical water-splitting technology for the near-future",
   "authors": [

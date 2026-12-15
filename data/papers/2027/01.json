@@ -564,6 +564,81 @@
   "issn": "2398-4902"
  },
  {
+  "id": "dadc2baf00999d30",
+  "title": "Photocatalytic degradation and RSM-based process optimization for polystyrene upcycling into value-added organic compounds",
+  "authors": [
+   "Asma Rehman",
+   "Rizwan Ashraf",
+   "Adnan Majeed",
+   "Muhammad Adnan Iqbal",
+   "Faiza Manzoor",
+   "Sana Ejaz",
+   "Sadia Aziz",
+   "Shamsa Bibi",
+   "Imad A. Abu-Yousef",
+   "Amin F. Majdalawieh",
+   "Mohammad Asad",
+   "Khalid Ahmed Alzahrani"
+  ],
+  "journal": "RSC Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ra10259j",
+  "url": "https://doi.org/10.1039/d6ra10259j",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Light Irradiation",
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "University of Agriculture Faisalabad",
+   "American University of Sharjah",
+   "Université Laval",
+   "King Abdulaziz University"
+  ],
+  "added": "2026-12-15",
+  "issn": "2046-2069"
+ },
+ {
+  "id": "d5ba55c8234343fa",
+  "title": "Sequentially designed ZIF-8-derived Cu-modified ZnO/g-C3N4 composites for enhanced visible light photocatalysis",
+  "authors": [
+   "Muhammad Jawad",
+   "Muhammad Saqib",
+   "S. Shahzad",
+   "A. Khan",
+   "M. Shoaib",
+   "Long Zhao",
+   "Attique Ur Rehman"
+  ],
+  "journal": "Surfaces and Interfaces",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.surfin.2026.111435",
+  "url": "https://doi.org/10.1016/j.surfin.2026.111435",
+  "source": "semanticscholar",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Visible Light",
+   "ZnO",
+   "g-C3N4"
+  ],
+  "relevance_score": 79,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "d4bb31f896eac4c0",
   "title": "Novel hybrid Cu",
   "authors": [
@@ -2441,6 +2516,55 @@
   "issn": "2041-6520"
  },
  {
+  "id": "6ba0dd41f2b97166",
+  "title": "Prediction of atomic H adsorption energies in metalloid-doped MSSe (M = Mo/W) Janus layers: a combined DFT and machine learning study",
+  "authors": [
+   "G. Tejaswini",
+   "Anjana Edathirinji Sudheer",
+   "Amrendra Kumar",
+   "Muthu Vallinayagam",
+   "Pavan Kumar Perepu",
+   "Attila Cangi",
+   "Mani Lokamani",
+   "M. Posselt",
+   "Matthias Zschornak",
+   "Chinnathambi Kamal",
+   "Devulapalli Amaranatha Reddy",
+   "D. Murali"
+  ],
+  "journal": "Physical Chemistry Chemical Physics",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cp02641a",
+  "url": "https://doi.org/10.1039/d6cp02641a",
+  "source": "openalex",
+  "categories": [
+   "Machine Learning for Photocatalysis",
+   "Computational & DFT",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "DFT",
+   "Doping",
+   "Machine Learning",
+   "Photocatalysis"
+  ],
+  "relevance_score": 59,
+  "affiliations": [
+   "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
+   "Raja Ramanna Centre for Advanced Technology",
+   "Homi Bhabha National Institute",
+   "HTW Berlin - University of Applied Sciences",
+   "TU Bergakademie Freiberg",
+   "Indian Institute of Information Technology Sri City",
+   "Helmholtz-Zentrum Dresden-Rossendorf",
+   "Center for Advanced Systems Understanding"
+  ],
+  "added": "2026-12-15",
+  "issn": "1463-9076"
+ },
+ {
   "id": "658c4280589b3990",
   "title": "Rational integration of donor–acceptor skeletons and low-symmetry metal coordination sites in covalent organic frameworks for highly efficient photocatalytic CO 2 reduction to CO",
   "authors": [
@@ -2968,6 +3092,39 @@
   "issn": ""
  },
  {
+  "id": "396a8820eea9c189",
+  "title": "In-operando insight into micro-interface modulation-induced rapid charge transfer kinetics toward high-efficiency photoelectrochemical water splitting",
+  "authors": [
+   "Jinqu Chen",
+   "Wenxuan Li"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta07714e",
+  "url": "https://doi.org/10.1039/d6ta07714e",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 86,
+  "affiliations": [
+   "Chang'an University",
+   "Xi'an University of Technology"
+  ],
+  "added": "2026-12-15",
+  "issn": "2050-7496"
+ },
+ {
   "id": "37b534558ef8ea17",
   "title": "Fe-Modified BiOBr Hollow Microtubes for In Situ H2O2 Generation and Activation in Photocatalytic Self-Fenton Oxidation",
   "authors": [
@@ -2991,6 +3148,36 @@
   "affiliations": [],
   "added": "2026-12-02",
   "issn": "2052-1545"
+ },
+ {
+  "id": "314a6ec08262ba95",
+  "title": "Mechanistic insights into enhanced piezo-photocatalytic hydrogen evolution over alkaline potassium salt-modulated crystalline poly(heptazine imide)",
+  "authors": [
+   "Yutong Wang",
+   "Ruoting Han",
+   "Xin Wang",
+   "Zhiwu Chen"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta07007h",
+  "url": "https://doi.org/10.1039/d6ta07007h",
+  "source": "openalex",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [
+   "South China University of Technology"
+  ],
+  "added": "2026-12-15",
+  "issn": "2050-7496"
  },
  {
   "id": "314390cd23bf9fd3",
@@ -3432,6 +3619,43 @@
   "issn": ""
  },
  {
+  "id": "13bc5d5c77773418",
+  "title": "Activating ‘inert’ Bi 0 sites in Bi 2 O 2 CO 3 via Zn-mediated surface rejuvenation to boost photocatalytic removal of environmental contaminants",
+  "authors": [
+   "Yu Fang",
+   "Yun Bai",
+   "Lingxue Zhang",
+   "Yue Lei",
+   "Yingying Yang",
+   "Yang Dai",
+   "Liu Hong",
+   "Zhen Yao",
+   "Yingnan Duan"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta08984d",
+  "url": "https://doi.org/10.1039/d6ta08984d",
+  "source": "openalex",
+  "categories": [
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "Photocatalysis"
+  ],
+  "relevance_score": 52,
+  "affiliations": [
+   "Guizhou Normal University",
+   "Tianjin University",
+   "Nankai University"
+  ],
+  "added": "2026-12-15",
+  "issn": "2050-7496"
+ },
+ {
   "id": "13020dc0451ed2c7",
   "title": "Insight into the photocatalyst technique in capture of complex sulfuric compounds from crude oil: Synthesis, characterization, and mechanism",
   "authors": [
@@ -3538,6 +3762,45 @@
   ],
   "added": "2026-12-12",
   "issn": "2755-3701"
+ },
+ {
+  "id": "07adbf9e70ccf4d8",
+  "title": "Facet-engineered CoWO 4 /BiVO 4 S-scheme heterojunction for exceptional bifunctional photocatalytic H 2 evolution and tetracycline degradation",
+  "authors": [
+   "Zhenglong Shen",
+   "Meng Wang",
+   "Meiting Song",
+   "Yanxia Zhao",
+   "Yahui Zhang",
+   "Kang Zhang",
+   "Xiaoyu Chai",
+   "Yuhang Wu"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta07429d",
+  "url": "https://doi.org/10.1039/d6ta07429d",
+  "source": "openalex",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Hydrogen Evolution",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Heterojunctions",
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "S-Scheme"
+  ],
+  "relevance_score": 100,
+  "affiliations": [
+   "Inner Mongolia University of Science and Technology"
+  ],
+  "added": "2026-12-15",
+  "issn": "2050-7496"
  },
  {
   "id": "0737ae64e742ea88",

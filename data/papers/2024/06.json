@@ -38821,6 +38821,34 @@
   "added": "2026-07-24"
  },
  {
+  "id": "c51eed3c7170f7a8",
+  "title": "Comparative study of photoinduced wettability and photocatalytic activity in different crystalline Ga2O3 phases",
+  "authors": [
+   "Sunjae Kim",
+   "Ji-Hyeon Park",
+   "Hyoung Woo Kim",
+   "Dae-Woo Jeon",
+   "Wan Sik Hwang"
+  ],
+  "journal": "Materials Science in Semiconductor Processing",
+  "publisher": "Elsevier BV",
+  "published": "2024-06-01",
+  "year": 2024,
+  "doi": "10.1016/j.mssp.2024.108289",
+  "url": "https://doi.org/10.1016/j.mssp.2024.108289",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "c2c1990926aee31b",
   "title": "Surface growth of novel MOFs on AZ31 Mg alloy coated via plasma electrolytic oxidation for enhanced corrosion protection and photocatalytic performance",
   "authors": [

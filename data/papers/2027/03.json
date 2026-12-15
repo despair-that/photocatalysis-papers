@@ -109,6 +109,33 @@
   "added": "2026-09-07"
  },
  {
+  "id": "eb8bf450d7e1e446",
+  "title": "Molecular-junction engineering in vinylene-linked COFs for spatially carrier-dynamics synchronization and coupled photoredox catalysis",
+  "authors": [
+   "Yi-Ru Chen",
+   "Xiu Wang",
+   "Rui-Xiang Wang",
+   "Wei-Rong Cui"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.apsusc.2026.169231",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169231",
+  "source": "semanticscholar",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photoredox"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "dcac1b2a8ce7f69a",
   "title": "Photoelectron migration modulated by energy band alignment of polythiocyanogen in covalent organic framework-based heterojunctions for photocatalysis",
   "authors": [
@@ -166,6 +193,36 @@
   "relevance_score": 52,
   "affiliations": [],
   "added": "2026-11-15",
+  "issn": ""
+ },
+ {
+  "id": "db336e8efb0a79ab",
+  "title": "A two-fold interpenetrated 3D Cu(II)-MOF with accessible channels for nitrobenzene sensing and organic dye photocatalysis",
+  "authors": [
+   "Pei Huang",
+   "Xin-Ying Wang",
+   "Qin Wang",
+   "Sheng-Rui Zhang",
+   "Si-Yu Yue",
+   "Zhi-Feng Sun",
+   "Jiu-Fu Lu"
+  ],
+  "journal": "Journal of Molecular Structure",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.molstruc.2026.148212",
+  "url": "https://doi.org/10.1016/j.molstruc.2026.148212",
+  "source": "semanticscholar",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-15",
   "issn": ""
  },
  {
@@ -523,6 +580,35 @@
   "affiliations": [],
   "added": "2026-12-10",
   "issn": "3116-0050"
+ },
+ {
+  "id": "41c7a93494e6ae27",
+  "title": "Synergistic integration of LSPR and heterojunction in Ag/Fe3O4/BiOI ternary composites for highly efficient and magnetically recyclable photocatalysis",
+  "authors": [
+   "Te Hu",
+   "Ming-Xun Hou",
+   "L. Hao",
+   "Su-Jun Guan",
+   "Yun Lu"
+  ],
+  "journal": "Journal of Solid State Chemistry",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.jssc.2026.126480",
+  "url": "https://doi.org/10.1016/j.jssc.2026.126480",
+  "source": "semanticscholar",
+  "categories": [
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photocatalysis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
  },
  {
   "id": "407d11ae71472ed3",

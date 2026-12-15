@@ -35,6 +35,37 @@
   "issn": "2095-9273"
  },
  {
+  "id": "7dc6ede9da400e13",
+  "title": "Hydrogen-bonded supramolecular networks in hydrated nicotinoyl-hydrazones-based Derivatives with partial covalent character of O–H···N and O–H···O hydrogen bonds: Insights from X-ray and computational studies",
+  "authors": [
+   "Suman Adhikari",
+   "Ravichandran Deepa Roshini",
+   "Ghodrat Mahmoudi",
+   "Asmet N. Azizova",
+   "Olivier Blacque",
+   "M. Judith Percino",
+   "Subbiah Thamotharan"
+  ],
+  "journal": "Journal of Molecular Structure",
+  "publisher": "Elsevier BV",
+  "published": "2026-05-01",
+  "year": 2026,
+  "doi": "10.1016/j.molstruc.2026.145484",
+  "url": "https://doi.org/10.1016/j.molstruc.2026.145484",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "7686e770d10bfd8d",
   "title": "Orbital-coupled dual-atom Ni-Sn in conductive metal-organic framework enables integrated two-electron ORR and WOR for efficient H2O2 electrosynthesis",
   "authors": [

@@ -34254,6 +34254,36 @@
   "added": "2026-07-24"
  },
  {
+  "id": "9866b04378163446",
+  "title": "Enhanced photocatalytic properties of Ge-doped Ga 2 O 3 nanostructures synthesized via hydrothermal method",
+  "authors": [
+   "Sunjae Kim",
+   "Heejoong Ryou",
+   "Hyoung Woo Kim",
+   "Wan Sik Hwang"
+  ],
+  "journal": "Semiconductor Science and Technology",
+  "publisher": "IOP Publishing",
+  "published": "2025-02-06",
+  "year": 2025,
+  "doi": "10.1088/1361-6641/ada9cd",
+  "url": "https://doi.org/10.1088/1361-6641/ada9cd",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Photocatalysis",
+   "Photoluminescence"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
+ },
+ {
   "id": "95cfa0c93b581800",
   "title": "Semiconductor clusters enable high-efficiency extraction of hot electrons from gold nanorods for photocatalytic organic conversions",
   "authors": [

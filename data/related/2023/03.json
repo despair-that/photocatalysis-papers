@@ -60,5 +60,39 @@
   "affiliations": [],
   "added": "2026-10-20",
   "issn": ""
+ },
+ {
+  "id": "b994af271bc5ba89",
+  "title": "Surface-enriched ultrafine Pt nanoparticles coupled with defective CoP as efficient trifunctional electrocatalyst for overall water splitting and flexible Zn-air battery",
+  "authors": [
+   "Zexing Wu",
+   "Yuxiao Gao",
+   "Zixuan Wang",
+   "Weiping Xiao",
+   "Xinping Wang",
+   "Bin Li",
+   "Zhenjiang Li",
+   "Xiaobin Liu",
+   "Tianyi Ma",
+   "Lei Wang"
+  ],
+  "journal": "Chinese Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2023-03-01",
+  "year": 2023,
+  "doi": "10.1016/s1872-2067(22)64198-6",
+  "url": "https://doi.org/10.1016/s1872-2067(22)64198-6",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Water Splitting"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-15",
+  "issn": ""
  }
 ]

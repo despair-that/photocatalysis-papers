@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14 14:19 UTC",
- "total": 215624,
+ "generated": "2026-12-15 19:38 UTC",
+ "total": 215687,
  "years": [
   {
    "year": 2027,
-   "count": 160,
+   "count": 173,
    "file": "papers-2027.json"
   },
   {
    "year": 2026,
-   "count": 18233,
+   "count": 18278,
    "file": "papers-2026.json"
   },
   {
    "year": 2025,
-   "count": 17071,
+   "count": 17073,
    "file": "papers-2025.json"
   },
   {
    "year": 2024,
-   "count": 16451,
+   "count": 16453,
    "file": "papers-2024.json"
   },
   {
@@ -34,7 +34,7 @@
   },
   {
    "year": 2021,
-   "count": 13354,
+   "count": 13355,
    "file": "papers-2021.json"
   },
   {
