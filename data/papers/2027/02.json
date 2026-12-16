@@ -551,6 +551,33 @@
   "issn": ""
  },
  {
+  "id": "5fa362d28b3f6960",
+  "title": "Indoor environment VOC removal through integrated adsorption-photocatalysis using a TiO2-WO3-Bi2O3/UiO-66 composite coated on nickel foam",
+  "authors": [
+   "Parham Haghighi",
+   "Fariborz Haghighat"
+  ],
+  "journal": "Building and Environment",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.buildenv.2026.115703",
+  "url": "https://doi.org/10.1016/j.buildenv.2026.115703",
+  "source": "crossref",
+  "categories": [
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "TiO2",
+   "WO3"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-16",
+  "issn": ""
+ },
+ {
   "id": "4bda0402fcc20370",
   "title": "TiO2/RGO thin films for efficient UV photocatalytic degradation of methylene blue: Insights into charge transfer and reactive species",
   "authors": [

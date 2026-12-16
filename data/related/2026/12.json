@@ -1,5 +1,73 @@
 [
  {
+  "id": "cec1436ffcfd42d1",
+  "title": "Synergistic Metal-Center Interactions in a Trimetallic FeCoNi-THQ Metal−Organic Framework for Efficient Overall Water Splitting",
+  "authors": [
+   "Ajay Ugale",
+   "Geeta Pandurang Kharabe",
+   "Mukul Sharma",
+   "Aradhana Acharya",
+   "Sauvik Saha",
+   "Augastus Camellus R B",
+   "Sreekumar Kurungot",
+   "Nirmalya Ballav"
+  ],
+  "journal": "Energy & Fuels",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acs.energyfuels.6c04539",
+  "url": "https://doi.org/10.1021/acs.energyfuels.6c04539",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "MOFs",
+   "Oxygen Evolution",
+   "Related",
+   "Tafel",
+   "Water Splitting"
+  ],
+  "relevance_score": 31,
+  "affiliations": [
+   "Indian Institute of Science Education and Research Pune",
+   "National Chemical Laboratory",
+   "Council of Scientific and Industrial Research",
+   "Academy of Scientific and Innovative Research"
+  ],
+  "added": "2026-12-16",
+  "issn": "0887-0624"
+ },
+ {
+  "id": "28b3352ea5c3eac6",
+  "title": "Calcination‐Engineered High‐Entropy Perovskites With Ag Cocatalysts for Piezocatalytic CO2 Reduction",
+  "authors": [
+   "Jing Cao, Yoshifumi Kondo, Yeongjun Seo, Tomoyo Goto, Shintaro Yasui, Tatsuya Masuda, Kohsuke Mori, Hiromi Yamashita, Tohru Sekino"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1002/anie.6322798",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6322798?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Co-catalysts",
+   "Perovskites",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-16",
+  "issn": "1521-3773"
+ },
+ {
   "id": "b7103514eacf7f28",
   "title": "Covalent–Metallic Dual Bonding Enables Adaptive CO2 Electroreduction on Graphene–Metal Single‐Atom Interfaces",
   "authors": [

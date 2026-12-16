@@ -65,6 +65,39 @@
   "issn": ""
  },
  {
+  "id": "e1ed4686ce78fc95",
+  "title": "Spin-state engineering via coordination-tuning in porphyrin-framed Fe–N–C single-atom catalysts for efficient oxygen evolution",
+  "authors": [
+   "Yimeng Zhu",
+   "Wenjing Jiang",
+   "Baozeng Zhou",
+   "X. C. Wang"
+  ],
+  "journal": "Physical Chemistry Chemical Physics",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cp03850f",
+  "url": "https://doi.org/10.1039/d6cp03850f",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "First-Principles",
+   "Oxygen Evolution",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [
+   "Tianjin University of Technology"
+  ],
+  "added": "2026-12-16",
+  "issn": "1463-9076"
+ },
+ {
   "id": "d19d9f4428f16aed",
   "title": "Machine-learning-guided first-principles investigation of hydrogen evolution on transition-metal-intercalated graphene/WSSiN2",
   "authors": [

@@ -1,5 +1,41 @@
 [
  {
+  "id": "b4d453d769e5b91c",
+  "title": "Rare Earth Single Atoms Steering Hydrogen Spillover Over Pd/WO 3 Toward High‐Efficiency H 2 Sensor at Near Room Temperature",
+  "authors": [
+   "Zexin Wei",
+   "Min Song",
+   "Huanxin Wang",
+   "Yonghui Zhang",
+   "Guang Zeng",
+   "Min Kong",
+   "Feilong Gong",
+   "Jian Liu",
+   "Shizhong Wei"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2025-04-26",
+  "year": 2025,
+  "doi": "10.1002/aenm.202501365",
+  "url": "https://doi.org/10.1002/aenm.202501365",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Doping",
+   "Oxygen Vacancies",
+   "Related",
+   "Semiconductors"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-16",
+  "issn": ""
+ },
+ {
   "id": "2ca3b68d00fa2cbf",
   "title": "High-entropy alloy enables multi-path electron synergism and lattice oxygen activation for enhanced oxygen evolution activity",
   "authors": [
@@ -69,6 +105,53 @@
   ],
   "added": "2026-10-02",
   "issn": "0013-9351"
+ },
+ {
+  "id": "1b6a268fa3f6a491",
+  "title": "Metal–support frontier orbital interactions in single-atom catalysis",
+  "authors": [
+   "Xianxian Shi",
+   "Zhilin Wen",
+   "Qingqing Gu",
+   "Long Jiao",
+   "Hai-Long Jiang",
+   "Haifeng Lv",
+   "Hengwei Wang",
+   "Jiani Ding",
+   "Mason P. Lyons",
+   "Alvin Chang",
+   "Zhenxing Feng",
+   "Si Chen",
+   "Yue Lin",
+   "Xiaoyan Xu",
+   "Pengfei Du",
+   "Wenlong Xu",
+   "Mei Sun",
+   "Yin Li",
+   "Bing Yang",
+   "Tao Zhang",
+   "Xiaojun Wu",
+   "Junling Lu"
+  ],
+  "journal": "Nature",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2025-04-02",
+  "year": 2025,
+  "doi": "10.1038/s41586-025-08747-z",
+  "url": "https://doi.org/10.1038/s41586-025-08747-z",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Pioneer",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 32,
+  "affiliations": [],
+  "added": "2026-12-16",
+  "issn": ""
  },
  {
   "id": "4b387534e96783a9",

@@ -46446,6 +46446,39 @@
   "added": "2026-07-26"
  },
  {
+  "id": "d9180acd7dc22556",
+  "title": "Metal–support interactions in Pt-embedded porous Fe 2 P nanorods for efficient hydrogen production",
+  "authors": [
+   "Ahmed Mahmoud Idris",
+   "Song Zheng",
+   "Meng Zhang",
+   "Xinyan Jiang",
+   "Guocan Jiang",
+   "Jin Wang",
+   "Sheng Li",
+   "Zhengquan Li"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2023-01-01",
+  "year": 2023,
+  "doi": "10.1039/d3cy01058a",
+  "url": "https://doi.org/10.1039/d3cy01058a",
+  "source": "crossref",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 60,
+  "affiliations": [],
+  "added": "2026-12-16",
+  "issn": ""
+ },
+ {
   "id": "d8cff8401122a156",
   "title": "Full Utilization of Photogenerated Charge Carriers: Construction of Mil-68 Derived Hollow Tubular In2o3/Znin2s4 Heterostructure for Photocatalytic Co2 Reduction Andbenzyl Alcohol Oxidation",
   "authors": [
