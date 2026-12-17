@@ -74,5 +74,39 @@
   ],
   "added": "2026-10-02",
   "issn": "2096-5745"
+ },
+ {
+  "id": "03e1b213eeda90e3",
+  "title": "Nitrogen doped porous carbon polyhedral supported Fe and Ni dual-metal single-atomic catalysts: template-free and metal ligand-free sysnthesis with microwave-assistance and d-band center modulating for boosted ORR catalysis in zinc-air batteries",
+  "authors": [
+   "Biao Wang",
+   "Jie Tang",
+   "Xiaohua Zhang",
+   "Min Hong",
+   "Haokun Yang",
+   "Xi Guo",
+   "Song Xue",
+   "Cuicui Du",
+   "Zhixiao Liu",
+   "Jinhua Chen"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2022-06-01",
+  "year": 2022,
+  "doi": "10.1016/j.cej.2022.135295",
+  "url": "https://doi.org/10.1016/j.cej.2022.135295",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
  }
 ]

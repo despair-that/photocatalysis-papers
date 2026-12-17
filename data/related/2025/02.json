@@ -55,5 +55,40 @@
   "affiliations": [],
   "added": "2026-10-27",
   "issn": ""
+ },
+ {
+  "id": "5689afa0cb116b3f",
+  "title": "High-yield preparation of 1T-MoS2 with excellent piezo-catalytic activity via W6+ doping for antibiotics degradation and Cr(VI) reduction: Mechanistic insights from characterizations to DFT calculations",
+  "authors": [
+   "Xiaxia Chen",
+   "Ruyu Pan",
+   "Hongwei Xu",
+   "Shuang Wu",
+   "Chao Liu",
+   "Zhonghui Zheng",
+   "Yinglong Wang",
+   "Shaowei Chen",
+   "Fanqing Meng"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2025-02-01",
+  "year": 2025,
+  "doi": "10.1016/j.apcatb.2024.124688",
+  "url": "https://doi.org/10.1016/j.apcatb.2024.124688",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Doping",
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
  }
 ]

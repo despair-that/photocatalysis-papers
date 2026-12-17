@@ -25347,6 +25347,47 @@
   "added": "2026-07-24"
  },
  {
+  "id": "9010aa05c93aa64e",
+  "title": "Application of covalent organic frameworks and metal–organic frameworks nanomaterials in organic/inorganic pollutants removal from solutions through sorption-catalysis strategies",
+  "authors": [
+   "Zhongshan Chen",
+   "Yang Li",
+   "Yawen Cai",
+   "Suhua Wang",
+   "Baowei Hu",
+   "Bingfeng Li",
+   "Xiaodong Ding",
+   "Li Zhuang",
+   "Xiangke Wang"
+  ],
+  "journal": "Carbon Research",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2023-02-09",
+  "year": 2023,
+  "doi": "10.1007/s44246-023-00041-9",
+  "url": "https://doi.org/10.1007/s44246-023-00041-9",
+  "source": "crossref",
+  "categories": [
+   "MOFs & COFs",
+   "Pollutant Degradation",
+   "Co-catalysts & Surface",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "COFs",
+   "DFT",
+   "Doping",
+   "MOFs",
+   "Photocatalysis",
+   "Pollutants",
+   "Visible Light"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "81b4e5d8320a0fa8",
   "title": "Synthesis of g-C3N4 Derived from Different Precursors for Photodegradation of Sulfamethazine under Visible Light",
   "authors": [

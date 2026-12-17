@@ -1,5 +1,35 @@
 [
  {
+  "id": "fe89092817649364",
+  "title": "Fabrication of tung oil-lignin composite film under UV photocatalysis: Focusing on the properties and cationic polymerization mechanism",
+  "authors": [
+   "Zicheng Zhao",
+   "Jinshu Li",
+   "Guifu Dong",
+   "Qiaochu Chen",
+   "Rong Cai",
+   "Yanjin Shen",
+   "Xudong Liu"
+  ],
+  "journal": "Industrial Crops and Products",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.indcrop.2026.125006",
+  "url": "https://doi.org/10.1016/j.indcrop.2026.125006",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "fbc870bf9c095c3e",
   "title": "Piezocatalysis and piezo-photocatalysis of metal-organic frameworks: from symmetry- and mechanism-based classification, design to applications",
   "authors": [
@@ -3134,6 +3164,35 @@
   "relevance_score": 82,
   "affiliations": [],
   "added": "2026-11-26",
+  "issn": ""
+ },
+ {
+  "id": "4231863fe5e17723",
+  "title": "A novel Zn-based metal–organic framework with N-heterocyclic linkers for photocatalysis, photoluminescence and paracetamol sensing",
+  "authors": [
+   "Muhaimin Helal Efat",
+   "Motasim Bin Islam",
+   "Md Azharul Arafath"
+  ],
+  "journal": "Heliyon",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.heliyon.2026.e45904",
+  "url": "https://doi.org/10.1016/j.heliyon.2026.e45904",
+  "source": "crossref",
+  "categories": [
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "MOFs",
+   "Photocatalysis",
+   "Photoluminescence"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-17",
   "issn": ""
  },
  {

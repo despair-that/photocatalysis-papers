@@ -6321,6 +6321,46 @@
   "issn": ""
  },
  {
+  "id": "163d1c7b7fbcf26b",
+  "title": "Multimodal self-powered photoelectrochemical sensing platform based on multifunctional label Fe-MIL-101-NH2 for accurate detection of residual acetamiprid in food.",
+  "authors": [
+   "Yanzhe Li",
+   "Fei Liang",
+   "Shuaiming Li",
+   "Na Song",
+   "Jingui Chen",
+   "Xiang Ren",
+   "Tingting Wu",
+   "Qin Wei"
+  ],
+  "journal": "Analytica chimica acta",
+  "publisher": "",
+  "published": "2026-11-26",
+  "year": 2026,
+  "doi": "10.1016/j.aca.2026.346595",
+  "url": "https://doi.org/10.1016/j.aca.2026.346595",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry",
+   "Mechanism & Charge Dynamics",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Band Alignment",
+   "Electron-Hole Pairs",
+   "Heterojunctions",
+   "Heterostructures",
+   "Photoanodes",
+   "Photocathodes",
+   "Photoelectrochemistry",
+   "Photogenerated Carriers"
+  ],
+  "relevance_score": 96,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "0490c7d03af48bb1",
   "title": "Oxygen vacancy-mediated energy-level shallowing in Mo-doped Bi12SiO20 for boosting photocatalytic pollutant degradation, H2 evolution, and CO2 reduction.",
   "authors": [
@@ -7125,6 +7165,37 @@
   "relevance_score": 70,
   "affiliations": [],
   "added": "2026-11-27",
+  "issn": ""
+ },
+ {
+  "id": "88565c17f91ab421",
+  "title": "Near-infrared-driven self-powered photoelectrochemical/colorimetric dual-mode sensing with a bifunctional CuInS2 label.",
+  "authors": [
+   "Jiang Guo",
+   "Muhammad Ashraf",
+   "Shiyu Tang",
+   "Yingxu Chen",
+   "Kai Yan",
+   "Jingdong Zhang"
+  ],
+  "journal": "Analytica chimica acta",
+  "publisher": "",
+  "published": "2026-11-25",
+  "year": 2026,
+  "doi": "10.1016/j.aca.2026.346596",
+  "url": "https://doi.org/10.1016/j.aca.2026.346596",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry"
+  ],
+  "tags": [
+   "Photoanodes",
+   "Photocathodes",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 60,
+  "affiliations": [],
+  "added": "2026-12-17",
   "issn": ""
  },
  {

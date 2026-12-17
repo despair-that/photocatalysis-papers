@@ -611,6 +611,35 @@
   "issn": ""
  },
  {
+  "id": "4b2ae4e1856ecdc5",
+  "title": "Titanium dioxide as a multifunctional material in energetic and combustion applications: A short review",
+  "authors": [
+   "N.S. Belousova",
+   "O.G. Glotov",
+   "I.V. Sorokin"
+  ],
+  "journal": "FirePhysChem",
+  "publisher": "KeAi Communications Co. Ltd.",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.fpc.2026.01.009",
+  "url": "https://doi.org/10.1016/j.fpc.2026.01.009",
+  "source": "doaj",
+  "categories": [
+   "Semiconductor Materials",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Pollutants",
+   "TiO2"
+  ],
+  "relevance_score": 63,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "46170382f2d3c9f2",
   "title": "Engineering porphyrinic MOFs via in-situ N–H chlorination for HOCl generation, detoxification, phototheranostics and antimicrobial activity",
   "authors": [

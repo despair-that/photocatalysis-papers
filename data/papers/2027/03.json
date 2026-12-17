@@ -679,6 +679,45 @@
   "issn": ""
  },
  {
+  "id": "246436e868da8ccd",
+  "title": "Synergistic adsorption-photocatalysis of rGO/TiO",
+  "authors": [
+   "Anna Dotti",
+   "Alberto Blazquez-Moraleja",
+   "Andrea Basso Peressut",
+   "Natalia Elia",
+   "Roberto Matarrese",
+   "Saverio Latorrata",
+   "Francisco Bosca",
+   "M. Luisa Marin"
+  ],
+  "journal": "Chemical Engineering Journal Advances",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.ceja.2026.101615",
+  "url": "https://doi.org/10.1016/j.ceja.2026.101615",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Photoredox & Organic Synthesis",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Hydroxyl Radicals",
+   "Immobilization",
+   "Photocatalysis",
+   "Pollutants",
+   "ROS",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "1188934f237f2566",
   "title": "Facet-defined CoNiO2 homointerfaces promote interfacial charge redistribution for photocatalytic CO2-to-fuel conversion",
   "authors": [

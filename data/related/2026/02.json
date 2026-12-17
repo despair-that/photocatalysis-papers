@@ -258,5 +258,36 @@
   "affiliations": [],
   "added": "2026-10-31",
   "issn": ""
+ },
+ {
+  "id": "03f608e95fd61f3c",
+  "title": "Synergistic B/N coordination engineering in graphene-based single-atom catalysts for efficient ORR/ OER/HER: A DFT study",
+  "authors": [
+   "Zeyu Wang",
+   "Lili Sun",
+   "Wolong Li",
+   "Yongcun Li",
+   "Yong Wang"
+  ],
+  "journal": "Applied Catalysis A: General",
+  "publisher": "Elsevier BV",
+  "published": "2026-02-01",
+  "year": 2026,
+  "doi": "10.1016/j.apcata.2025.120745",
+  "url": "https://doi.org/10.1016/j.apcata.2025.120745",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Graphene",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
  }
 ]

@@ -66,6 +66,67 @@
   "issn": "2645-5676"
  },
  {
+  "id": "c6670aca172b1b36",
+  "title": "Boosted photoreforming of plastic waste on CdS loaded by ZnO-decorated Fe2P with reduced capacitance",
+  "authors": [
+   "Qiongqiong Wang",
+   "Jianguo He",
+   "Hongli Zhang",
+   "Keying Lin",
+   "Dong Feng",
+   "Wei Wang",
+   "Baojun Ma"
+  ],
+  "journal": "Fuel",
+  "publisher": "Elsevier BV",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.fuel.2026.142775",
+  "url": "https://doi.org/10.1016/j.fuel.2026.142775",
+  "source": "crossref",
+  "categories": [
+   "Solar Fuels",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CdS",
+   "Photoreforming",
+   "ZnO"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
+  "id": "6e1700f67a4e88f4",
+  "title": "Annealing-controlled defect crystallinity engineering in a high-entropy spinel oxide for visible-light photocatalysis",
+  "authors": [
+   "Irfan Toqeer",
+   "Kholoud S. Al-Mugren",
+   "Muhammad Afzaal",
+   "Munawar Iqbal"
+  ],
+  "journal": "Journal of Physics and Chemistry of Solids",
+  "publisher": "Elsevier BV",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpcs.2026.114361",
+  "url": "https://doi.org/10.1016/j.jpcs.2026.114361",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 66,
+  "affiliations": [],
+  "added": "2026-12-17",
+  "issn": ""
+ },
+ {
   "id": "5f0fcde2be7925de",
   "title": "Boosting photocatalytic hydrogen evolution via interfacial photothermal evaporation on a CdS/CoFe",
   "authors": [
