@@ -1,5 +1,84 @@
 [
  {
+  "id": "fcb1d5df28760f72",
+  "title": "Single-atom alloys activate methane and hydrogen through metallic nature and dynamic cooperation.",
+  "authors": [
+   "Chen L",
+   "Wang Y",
+   "Lin J",
+   "Lin S."
+  ],
+  "journal": "Communications chemistry",
+  "publisher": "",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1038/s42004-026-02295-x",
+  "url": "https://doi.org/10.1038/s42004-026-02295-x",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
+ },
+ {
+  "id": "df8f33debe1f4001",
+  "title": "Electrochemiluminescence Monitoring of Hierarchical Confinement Effects at Single‐Atom Sites in One‐Dimensional Covalent Organic Frameworks",
+  "authors": [
+   "Haifei Wan, Yuxin Du, Jingyi Zhang, Xiaona Li, Yifei Chen, Ruimin Li, Xiaoqian Wei, Juan He, Liuyong Hu, Han Yu, Wenling Gu, Chengzhou Zhu"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1002/anie.5498356",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5498356?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "COFs",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "26336db46ea8fdf3",
+  "title": "Adaptive d‐p Orbital Coupling for Dissociative Oxygen Reduction at FeCo Dual‐Atom Sites",
+  "authors": [
+   "Wenjun Li, Xiaoqing Lin, Jiao You, Xusheng Zheng, Zhengyu Bai, Wanglei Wang, Xiaogang Fu"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1002/anie-26-24284",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24284?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Dual-Atom Catalysts",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": "1521-3773"
+ },
+ {
   "id": "fb56ed38c4a6d220",
   "title": "Kinetically Favorable Hydrogen Evolution Pathways Mediated by a Hydrogen‐Bonded Organic Framework",
   "authors": [
@@ -64,6 +143,40 @@
   ],
   "added": "2026-12-16",
   "issn": "0887-0624"
+ },
+ {
+  "id": "a32dd3897a4f35d4",
+  "title": "Two isostructural Co(ii) and Ni(ii) photoreactive molecular complexes for efficient electrocatalytic water splitting.",
+  "authors": [
+   "Madhusudhanan AV",
+   "Giri PK",
+   "Dutta R",
+   "Diyali S",
+   "Kannan TS",
+   "Chakrabortty S",
+   "Kole GK."
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1039/d6ra09683b",
+  "url": "https://doi.org/10.1039/d6ra09683b",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Oxygen Evolution",
+   "Related",
+   "Tafel",
+   "Water Splitting"
+  ],
+  "relevance_score": 27,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
  },
  {
   "id": "28b3352ea5c3eac6",

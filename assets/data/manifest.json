@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-17 06:00 UTC",
- "total": 215745,
+ "generated": "2026-12-18 05:31 UTC",
+ "total": 215787,
  "years": [
   {
    "year": 2027,
-   "count": 184,
+   "count": 187,
    "file": "papers-2027.json"
   },
   {
    "year": 2026,
-   "count": 18320,
+   "count": 18354,
    "file": "papers-2026.json"
   },
   {
    "year": 2025,
-   "count": 17073,
+   "count": 17074,
    "file": "papers-2025.json"
   },
   {
@@ -34,12 +34,12 @@
   },
   {
    "year": 2021,
-   "count": 13355,
+   "count": 13356,
    "file": "papers-2021.json"
   },
   {
    "year": 2020,
-   "count": 12725,
+   "count": 12726,
    "file": "papers-2020.json"
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "year": 2018,
-   "count": 11103,
+   "count": 11104,
    "file": "papers-2018.json"
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "year": 2016,
-   "count": 9573,
+   "count": 9574,
    "file": "papers-2016.json"
   },
   {

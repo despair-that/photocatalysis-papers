@@ -1,5 +1,40 @@
 [
  {
+  "id": "712be949b440ff34",
+  "title": "Elucidating the Formation and Structural Evolution of Platinum Single-Site Catalysts for the Hydrogen Evolution Reaction",
+  "authors": [
+   "Peng Tang",
+   "Hyeon Jeong Lee",
+   "Kevin Hurlbutt",
+   "Po-Yuan Huang",
+   "Sudarshan Narayanan",
+   "Chenbo Wang",
+   "Diego Gianolio",
+   "Rosa Arrigo",
+   "Jun Chen",
+   "Jamie H. Warner",
+   "Mauro Pasta"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2022-02-23",
+  "year": 2022,
+  "doi": "10.1021/acscatal.1c05958",
+  "url": "https://doi.org/10.1021/acscatal.1c05958",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
+ },
+ {
   "id": "6e63b1b2be94f249",
   "title": "Co-catalyst-free large ZnO single crystal for high-efficiency piezocatalytic hydrogen evolution from pure water",
   "authors": [

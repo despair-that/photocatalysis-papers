@@ -41466,6 +41466,34 @@
   "issn": ""
  },
  {
+  "id": "dfcd038f3e7cd18b",
+  "title": "Multifunctional self-healing hydrogel based on UiO-66-NH2 and biochar: Adsorption-photocatalysis synergistic mechanism for efficient antibiotic removal and DFT calculations",
+  "authors": [
+   "Jiaxin Li",
+   "Keran Li",
+   "Xiaoyu Yang",
+   "Longhua Xu"
+  ],
+  "journal": "Separation and Purification Technology",
+  "publisher": "Elsevier BV",
+  "published": "2026-11-01",
+  "year": 2026,
+  "doi": "10.1016/j.seppur.2026.139511",
+  "url": "https://doi.org/10.1016/j.seppur.2026.139511",
+  "source": "crossref",
+  "categories": [
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "Photocatalysis"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
+ },
+ {
   "id": "dee9d1416bcefd46",
   "title": "A Review of Tungsten-Doped TiO2: Synthesis, Characterisation, and Photocatalytic Performance",
   "authors": [

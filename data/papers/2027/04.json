@@ -229,5 +229,39 @@
   "affiliations": [],
   "added": "2026-11-21",
   "issn": ""
+ },
+ {
+  "id": "09c9cbb7aa10a2f1",
+  "title": "Celosia argentea assisted sol-gel auto-combustion synthesis of Co doped ZnFe2O4 ferrite catalysts for superior hydrogen evolution photocatalysis and electrocatalysis",
+  "authors": [
+   "Sunita Kumari",
+   "Jyoti Prakash",
+   "Kanika Raj",
+   "Vaseem Raja",
+   "Asha Kumari",
+   "Abhishek Kandwal",
+   "Nasir A. Siddiqui",
+   "Jahangeer Ahmed",
+   "Suman Rajput",
+   "SJ Rohit"
+  ],
+  "journal": "Journal of Physics and Chemistry of Solids",
+  "publisher": "Elsevier BV",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpcs.2026.114359",
+  "url": "https://doi.org/10.1016/j.jpcs.2026.114359",
+  "source": "crossref",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
  }
 ]

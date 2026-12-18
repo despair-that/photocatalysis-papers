@@ -43196,6 +43196,38 @@
   "added": "2026-07-24"
  },
  {
+  "id": "63d30c1e6ba54b12",
+  "title": "ZnO nanorods anchored SnS through successive ionic layer adsorption and reaction (SILAR) approach for enhanced performance photoelectrochemical cell",
+  "authors": [
+   "Huey Jing Tan",
+   "Zulkarnain Zainal",
+   "Zainal Abidin Talib",
+   "Hong Ngee Lim",
+   "Suhaidi Shafie",
+   "Sin Tee Tan",
+   "Noor Nazihah Bahrudin"
+  ],
+  "journal": "Applied Materials Today",
+  "publisher": "Elsevier BV",
+  "published": "2025-02-01",
+  "year": 2025,
+  "doi": "10.1016/j.apmt.2024.102581",
+  "url": "https://doi.org/10.1016/j.apmt.2024.102581",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photoelectrochemistry",
+   "ZnO"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
+ },
+ {
   "id": "63ccb06f64e4c800",
   "title": "CuBi2O4/AgIO3 photocatalyst based on the synergistic effects of oxygen vacancies and S-scheme heterojunctions for enhanced tetracycline degradation",
   "authors": [

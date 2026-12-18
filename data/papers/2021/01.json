@@ -45547,6 +45547,35 @@
   "added": "2026-07-24"
  },
  {
+  "id": "bbc5871d0ccf911d",
+  "title": "Coordination-driven self-assembly of anthraquinone-based metal–organic cages for photocatalytic selective [2 + 2] cycloaddition",
+  "authors": [
+   "Yao Jin",
+   "Hong Jiang",
+   "Xianhui Tang",
+   "Wenqiang Zhang",
+   "Yan Liu",
+   "Yong Cui"
+  ],
+  "journal": "Dalton Transactions",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2021-01-01",
+  "year": 2021,
+  "doi": "10.1039/d1dt00652e",
+  "url": "https://doi.org/10.1039/d1dt00652e",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-18",
+  "issn": ""
+ },
+ {
   "id": "bb3db6ad44fa1193",
   "title": "Synthesis and visible-light photocatalytic degradation of Ag 3 PO 4 /AgBr/hydroxyapatite ternary nanocomposites prepared from oyster shells",
   "authors": [
