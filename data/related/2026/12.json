@@ -1,5 +1,179 @@
 [
  {
+  "id": "61000e9a56c261eb",
+  "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+  "authors": [
+   "Minghao Fan",
+   "Conghui Wang",
+   "Zhuoya Fang",
+   "Junjun Pei",
+   "Shenglian Luo",
+   "Kai Yin",
+   "Jinming Luo"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Nature",
+  "published": "2026-12-19",
+  "year": 2026,
+  "doi": "10.1038/s41467-026-80998-4",
+  "url": "https://www.nature.com/articles/s41467-026-80998-4",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": "2041-1723"
+ },
+ {
+  "id": "ffca46faf8d2ed60",
+  "title": "How single-atom catalysis took shape",
+  "authors": [
+   "Florian Kraushofer",
+   "Gareth S. Parkinson"
+  ],
+  "journal": "Nature Catalysis",
+  "publisher": "Springer Nature",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1038/s41929-026-01649-x",
+  "url": "https://www.nature.com/articles/s41929-026-01649-x",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": "2520-1158"
+ },
+ {
+  "id": "dc03178f2bec4a2b",
+  "title": "Definitions and boundaries of single-atom catalysis",
+  "authors": [
+   "Sharon Mitchell",
+   "Javier Pérez-Ramírez"
+  ],
+  "journal": "Nature Catalysis",
+  "publisher": "Springer Nature",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1038/s41929-026-01644-2",
+  "url": "https://www.nature.com/articles/s41929-026-01644-2",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": "2520-1158"
+ },
+ {
+  "id": "72d4f07a71cc7f14",
+  "title": "Versatile Cu/Ni-modified graphitic carbon nitride nanocomposite for efficient catalytic reduction of organic dyes: practical validation in real water matrices",
+  "authors": [
+   "Soliman S",
+   "Mahmoud A",
+   "Tantawy M",
+   "Soudi A."
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "",
+  "url": "https://europepmc.org/article/PMC/PMC13879661",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": ""
+ },
+ {
+  "id": "3ac63917d3c3ad36",
+  "title": "Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS2 thin films",
+  "authors": [
+   "Boxuan Zhou, Yuancheng Jing, Chun-Chieh Yu, Haoyang Li, Ran Wang, Xingxu Yan, Xiaoqing Pan, Yu Huang, Wei Xiong, Xiangfeng Duan"
+  ],
+  "journal": "Science Advances",
+  "publisher": "American Association for the Advancement of Science",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1126/sciadv.aei0898",
+  "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0898?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": "2375-2548"
+ },
+ {
+  "id": "259c9a0c71cebbbc",
+  "title": "MOF-Derived Co9S8 Quantum Dots Anchored on a Mixed-Ligand Nickel-MOF: An Efficient Heterointerface for Alkaline Overall Water Splitting",
+  "authors": [
+   "Ayushi S. Srivastava",
+   "Harsh P. Dadhania",
+   "Kevin K. Vachhani",
+   "Abhishek N. Dadhania"
+  ],
+  "journal": "Energy & Fuels",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1021/acs.energyfuels.6c05101",
+  "url": "https://doi.org/10.1021/acs.energyfuels.6c05101",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "MOFs",
+   "Oxygen Evolution",
+   "Quantum Dots",
+   "Related",
+   "Water Splitting"
+  ],
+  "relevance_score": 28,
+  "affiliations": [
+   "Charotar University of Science and Technology"
+  ],
+  "added": "2026-12-19",
+  "issn": "0887-0624"
+ },
+ {
   "id": "fcb1d5df28760f72",
   "title": "Single-atom alloys activate methane and hydrogen through metallic nature and dynamic cooperation.",
   "authors": [

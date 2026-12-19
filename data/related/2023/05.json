@@ -129,6 +129,35 @@
   "issn": ""
  },
  {
+  "id": "748209748a051a6c",
+  "title": "Oxygen Reduction Reaction Activity in Non-Precious Single-Atom (M–N/C) Catalysts─Contribution of Metal and Carbon/Nitrogen Framework-Based Sites",
+  "authors": [
+   "Mengjun Gong",
+   "Asad Mehmood",
+   "Basit Ali",
+   "Kyung-Wan Nam",
+   "Anthony Kucernak"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2023-05-01",
+  "year": 2023,
+  "doi": "10.1021/acscatal.3c00356",
+  "url": "https://doi.org/10.1021/acscatal.3c00356",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": ""
+ },
+ {
   "id": "4fbda274439a086d",
   "title": "Atomically Fe-doped MoS2−x with Fe-Mo dual sites for efficient electrocatalytic NO reduction to NH3",
   "authors": [

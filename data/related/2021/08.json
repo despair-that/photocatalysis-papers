@@ -57,5 +57,39 @@
   "affiliations": [],
   "added": "2026-10-01",
   "issn": ""
+ },
+ {
+  "id": "74b9aef9b8e8bcb8",
+  "title": "Non-covalent doping of carbon nitride with biochar: Boosted peroxymonosulfate activation performance and unexpected singlet oxygen evolution mechanism",
+  "authors": [
+   "Huazhe Wang",
+   "Wanqian Guo",
+   "Qishi Si",
+   "Banghai Liu",
+   "Qi Zhao",
+   "Haichao Luo",
+   "Nanqi Ren"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2021-08-01",
+  "year": 2021,
+  "doi": "10.1016/j.cej.2021.129504",
+  "url": "https://doi.org/10.1016/j.cej.2021.129504",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Doping",
+   "Oxygen Evolution",
+   "Related",
+   "Singlet Oxygen"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": ""
  }
 ]

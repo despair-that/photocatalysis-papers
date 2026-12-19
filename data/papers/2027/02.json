@@ -674,6 +674,47 @@
   "added": "2026-08-11"
  },
  {
+  "id": "37be7d9cba778f38",
+  "title": "Next-generation metal sulfide photocatalysts: structure, stability, and a technology roadmap for solar hydrogen and chemical fuels",
+  "authors": [
+   "Mohahmmad Zaid",
+   "Azra Parveen",
+   "Saad Mehmood",
+   "Ameer Azam",
+   "Ujjwal Pal"
+  ],
+  "journal": "Applied Surface Science Advances",
+  "publisher": "Elsevier",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.apsadv.2026.101132",
+  "url": "https://doi.org/10.1016/j.apsadv.2026.101132",
+  "source": "doaj",
+  "categories": [
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Band Gap",
+   "Co-catalysts",
+   "Doping",
+   "Heterojunctions",
+   "Heterostructures",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Semiconductors",
+   "Solar Hydrogen"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-19",
+  "issn": ""
+ },
+ {
   "id": "2db202524fd4e697",
   "title": "Construction of waste oyster shell-derived HAp/TiO2 heterojunction for highly efficient adsorption–photocatalytic degradation of tetracycline hydrochloride",
   "authors": [
