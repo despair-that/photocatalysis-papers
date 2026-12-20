@@ -198,6 +198,39 @@
   "issn": ""
  },
  {
+  "id": "612d87993e1e36e2",
+  "title": "Single-atom and nanocluster catalysts derived from zirconium-based metal-organic frameworks synergistically promote oxidative desulfurization",
+  "authors": [
+   "Linyu You",
+   "Gexian Li",
+   "Zhi Deng",
+   "Linfeng Zhang",
+   "Jia Guo",
+   "Huadong Wu",
+   "Jian Wang",
+   "Jian Liu"
+  ],
+  "journal": "Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jcat.2026.117353",
+  "url": "https://doi.org/10.1016/j.jcat.2026.117353",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MOFs",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "557f2f5f27b41f9a",
   "title": "Ultrafast laser-induced nanoarchitectonics of sub-5 nm Mo2C-Ni catalyst for enhanced hydrogen evolution reaction",
   "authors": [
@@ -224,6 +257,33 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "2e4d476e2c65bc9e",
+  "title": "Engineering nickel-doped 1T-WS2 as an efficient non-noble metal electrocatalyst for hydrogen evolution reaction in acidic media",
+  "authors": [
+   "Keshab Pandey",
+   "Mohammad Saquib",
+   "Hee Jung Park"
+  ],
+  "journal": "Journal of Power Sources",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpowsour.2026.241930",
+  "url": "https://doi.org/10.1016/j.jpowsour.2026.241930",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  }
 ]

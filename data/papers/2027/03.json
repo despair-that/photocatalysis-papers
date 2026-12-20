@@ -226,6 +226,36 @@
   "issn": ""
  },
  {
+  "id": "d50f35edbcb67253",
+  "title": "Regenerable TiO",
+  "authors": [
+   "Nguyen Manh Khang",
+   "Lam Tien Thuan",
+   "Vo Tran Tuyet Nhi",
+   "Vo Tran Minh Khoa",
+   "Ngo Tran Hoang Duong",
+   "Nguyen Quang Long"
+  ],
+  "journal": "Materials Today Sustainability",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mtsust.2026.101524",
+  "url": "https://doi.org/10.1016/j.mtsust.2026.101524",
+  "source": "doaj",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Light Irradiation",
+   "Photocatalysis"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "d4f9659786f8fbb9",
   "title": "Enhanced photocatalytic upcycling of polyethylene terephthalate into hydrogen fuel using S-scheme g-C3N4/WO3 heterojunction",
   "authors": [
@@ -259,6 +289,78 @@
   "relevance_score": 100,
   "affiliations": [],
   "added": "2026-12-07",
+  "issn": ""
+ },
+ {
+  "id": "cfa06a5c32d5fe9d",
+  "title": "Synergistic interface and doping design of S-scheme ZnIn2S4/F-CdS heterojunctions for superior photocatalytic hydrogen production",
+  "authors": [
+   "Jin-Xiao Li",
+   "Qi-Wei Lv",
+   "Quan-Wei Yang",
+   "Jian Jiang",
+   "Sai-Sai Yuan",
+   "Guang-Chun Chen",
+   "Chuan-Xiang Chen"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.apsusc.2026.169195",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169195",
+  "source": "semanticscholar",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Semiconductor Materials",
+   "Hydrogen Evolution",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "CdS",
+   "Doping",
+   "Heterojunctions",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "S-Scheme",
+   "ZnIn2S4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
+  "id": "c9c8c3a82d4f424e",
+  "title": "Tailored amorphous molybdenum sulfides derived from molecular clusters as efficient cocatalysts for photocatalytic hydrogen evolution",
+  "authors": [
+   "Lidón Arroyas",
+   "María Calás",
+   "J. Durantini",
+   "Santiago Martín",
+   "José A. Mata",
+   "S. Giménez",
+   "Iván Sorribes"
+  ],
+  "journal": "Materials Science and Engineering: B",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mseb.2026.120056",
+  "url": "https://doi.org/10.1016/j.mseb.2026.120056",
+  "source": "semanticscholar",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  },
  {
@@ -348,6 +450,39 @@
   "relevance_score": 90,
   "affiliations": [],
   "added": "2026-12-10",
+  "issn": ""
+ },
+ {
+  "id": "a16327db54ee0a06",
+  "title": "Cyano-functionalized triazine-based covalent organic frameworks for boosting photocatalytic hydrogen peroxide production",
+  "authors": [
+   "Yu-Ting Xue",
+   "Xian Zhao",
+   "Zhi-Qiang Yang",
+   "Changmin Hou",
+   "Qing Su",
+   "Qiao-Lin Wu",
+   "Bing Yang"
+  ],
+  "journal": "Molecular Catalysis",
+  "publisher": "",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mcat.2026.116565",
+  "url": "https://doi.org/10.1016/j.mcat.2026.116565",
+  "source": "semanticscholar",
+  "categories": [
+   "Solar Fuels",
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "COFs",
+   "H2O2 Production",
+   "Photocatalysis"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  },
  {

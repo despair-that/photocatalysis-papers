@@ -331,6 +331,42 @@
   "issn": ""
  },
  {
+  "id": "b6ba38afb2dc2c29",
+  "title": "Construction of CuWO4/Mn0.2Cd0.8S S-scheme heterojunction for enhanced photocatalytic hydrogen production",
+  "authors": [
+   "Liang-Shan Gao",
+   "Jun-Ming Zhong",
+   "Yu-Hang Xu",
+   "Xu-Yan Zhang",
+   "Han Hu",
+   "Zhong-Liao Wang",
+   "Yi Liu",
+   "Jia-Wei Zhu",
+   "Qiang Li"
+  ],
+  "journal": "Separation and Purification Technology",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.seppur.2026.141273",
+  "url": "https://doi.org/10.1016/j.seppur.2026.141273",
+  "source": "semanticscholar",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "S-Scheme"
+  ],
+  "relevance_score": 84,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "a546a6697a887b61",
   "title": "Chemically sprayed Zn doped Mn2O3 thin films: From material properties to photocatalytic ampicillin degradation",
   "authors": [

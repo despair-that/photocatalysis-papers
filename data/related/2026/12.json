@@ -1,5 +1,38 @@
 [
  {
+  "id": "5d17103d96f43e2e",
+  "title": "Carbon dots as activity modulators for hydrogen evolution: a dual-engine mechanistic framework",
+  "authors": [
+   "Hai-Qin Fang",
+   "Bing-Chen Liu",
+   "Jian Zhang",
+   "Zong-Lin Liu",
+   "Dong-Ming Liu",
+   "Peng-Fei Wang",
+   "Yue Du",
+   "Ting-Feng Yi"
+  ],
+  "journal": "Green Chemistry",
+  "publisher": "",
+  "published": "2026-12-20",
+  "year": 2026,
+  "doi": "10.1039/d6gc06892h",
+  "url": "https://doi.org/10.1039/d6gc06892h",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Dots",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "61000e9a56c261eb",
   "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
   "authors": [
@@ -55,6 +88,31 @@
   "affiliations": [],
   "added": "2026-12-19",
   "issn": "2520-1158"
+ },
+ {
+  "id": "f260a0414f5fc85b",
+  "title": "Spatially Coupled Dual‐Site MoS2 Cathodes for Ampere‐Level Alkaline Water Electrolysis via Curved Pickering Interfacial Self‐Assembly",
+  "authors": [
+   "Yonghui Zan, Jing Liu, Dongcheng Lin, Maobin Pang, Zhuofan Zheng, Yihan Zhen, Yuling Liu, Jiekai Wang, Tianrui Yang, Baoguo Wang"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1002/aenm.71989",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71989?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": "1614-6832"
  },
  {
   "id": "dc03178f2bec4a2b",
@@ -137,6 +195,87 @@
   "issn": "2375-2548"
  },
  {
+  "id": "24798166aabb54b5",
+  "title": "Mechanical Stress‐Electrocatalytic Space Dual Decoupling: Breaking the Mutual Containment of Bubble Impact and Electrocatalytic Performance in High‐Current Hydrogen Evolution Reaction",
+  "authors": [
+   "Ya Xu, Chunmei He, Xinru Li, Wenjun Zhang, Jinqin Geng, Siyi Song, Rong Li, Yunmei Du, Lei Wang"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1002/aenm.71986",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71986?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": "1614-6832"
+ },
+ {
+  "id": "67f7d3d452230a31",
+  "title": "Axial Ligand‐Coordinated Ruthenium Single‐Atoms for Durable Anion Exchange Membrane Water Electrolysis",
+  "authors": [
+   "Guan-Xiong Liu, Chao-Peng Wang, Yan Zeng, Guang-Jing Jia, Xiao-Ting Liu, Ling-Jun Kong, Jian Zhu"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1002/aenm.71983",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71983?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": "1614-6832"
+ },
+ {
+  "id": "357306b98d961a42",
+  "title": "Tuning the Co/Mo Feed Ratio in S/P-Modified Self-Supported Electrodes for Hydrogen Evolution in Livestock Wastewater",
+  "authors": [
+   "Ying Mei",
+   "Shou-Hang Chi",
+   "Yi Zheng",
+   "Yi-Xiang Shi",
+   "Pei-Long Jia",
+   "Peng-Xia Ji"
+  ],
+  "journal": "Electrocatalysis",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1007/s12678-026-01078-1",
+  "url": "https://doi.org/10.1007/s12678-026-01078-1",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related",
+   "Wastewater"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "259c9a0c71cebbbc",
   "title": "MOF-Derived Co9S8 Quantum Dots Anchored on a Mixed-Ligand Nickel-MOF: An Efficient Heterointerface for Alkaline Overall Water Splitting",
   "authors": [
@@ -172,6 +311,35 @@
   ],
   "added": "2026-12-19",
   "issn": "0887-0624"
+ },
+ {
+  "id": "13b27e1e51f961f1",
+  "title": "Stabilizing Single-Atom-Thick Pt (111) Metallene through Interfacial Coordination to a Unique SiAlO Framework for Efficient Hydrogen Evolution Catalysis.",
+  "authors": [
+   "Wansuyun Shang",
+   "Yi-Han Huang",
+   "Guang-Tao Yu",
+   "Wei Chen"
+  ],
+  "journal": "ACS applied materials & interfaces",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1021/acsami.6c11085",
+  "url": "https://doi.org/10.1021/acsami.6c11085",
+  "source": "semanticscholar",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 28,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
  },
  {
   "id": "fcb1d5df28760f72",

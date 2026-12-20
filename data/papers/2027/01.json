@@ -327,6 +327,80 @@
   "issn": ""
  },
  {
+  "id": "eea201f8c3dc2392",
+  "title": "A Covalently Engineered Metal-Free Donar-Acceptor Photocatalytic Framework: Unlocking Bifunctional Application for CO2 Reduction and Aerobic Sulfide Oxidation Under Visible Light",
+  "authors": [
+   "Jyoti Agrawal",
+   "Rajesh Kumar Yadav",
+   "Vitthal L. Gole",
+   "Kanchan Sharma",
+   "Shaifali Mishra",
+   "Anushka Pandey",
+   "Rahul Maddhesiya",
+   "Pragya Singh",
+   "Anurag Rai",
+   "Jin-Ook Baeg"
+  ],
+  "journal": "Sustainable Energy & Fuels",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6se01381c",
+  "url": "https://doi.org/10.1039/d6se01381c",
+  "source": "openalex",
+  "categories": [
+   "CO2 Reduction",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Photocatalysis",
+   "Semiconductors",
+   "Solar Light",
+   "Visible Light"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": "2398-4902"
+ },
+ {
+  "id": "eb92a545dd908f6c",
+  "title": "Synergistic modulation of exciton dynamics in carbon nitride by defect-oxygen bridge",
+  "authors": [
+   "Zhipeng Ma",
+   "Hefa Cheng"
+  ],
+  "journal": "Cell Reports Physical Science",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.xcrp.2026.103714",
+  "url": "https://doi.org/10.1016/j.xcrp.2026.103714",
+  "source": "doaj",
+  "categories": [
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Hydrogen Evolution",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Quantum Efficiency",
+   "Semiconductors",
+   "Solar Hydrogen",
+   "Visible Light"
+  ],
+  "relevance_score": 88,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "ea22f33ca74b3fbf",
   "title": "Controlling the charge-transfer excited state of heteroleptic copper(I) complex as energy transfer photosensitizer for visible-light-mediated C-N coupling of aryl bromides at room temperature",
   "authors": [
@@ -514,6 +588,45 @@
   ],
   "added": "2026-12-12",
   "issn": "2050-7496"
+ },
+ {
+  "id": "e3a671354fedaa9f",
+  "title": "Interfacial band engineering and oxygen vacancy synergy in NiMoO₄/carbon nitride heterostructures for boosted photocatalytic hydrogen evolution",
+  "authors": [
+   "Jia-Ni Qin",
+   "Peng Xiao",
+   "Jian-Ping Zhang",
+   "Yu-Han Liu",
+   "Ting Li",
+   "Yu-Hao Guo",
+   "Ting-Jiang Yan",
+   "Chuan-Yi Wang",
+   "Bao Pan"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.185362",
+  "url": "https://doi.org/10.1016/j.cej.2026.185362",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution",
+   "Co-catalysts & Surface",
+   "g-C3N4 & Carbon Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Oxygen Vacancies",
+   "Photocatalysis"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
  },
  {
   "id": "df6b5310991f517f",
@@ -733,6 +846,33 @@
   ],
   "added": "2026-12-15",
   "issn": "2046-2069"
+ },
+ {
+  "id": "d7bd66ccdf1b9676",
+  "title": "Cobalt Nanoparticles Modulate the Electronic Structure and Magnetic Response of Carbon-Doped Boron Nitride for Enhanced Photocatalytic Hydrogen Evolution",
+  "authors": [
+   "Lin-Yi Wu",
+   "Qing-Xian Wu",
+   "Gui-Qiang Li"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159192",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159192",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
  },
  {
   "id": "d5ba55c8234343fa",
@@ -1280,6 +1420,38 @@
   "affiliations": [],
   "added": "2026-12-04",
   "issn": ""
+ },
+ {
+  "id": "b91b80f0608abc99",
+  "title": "General Design Rules for Spin-Allowed LMCT Chromophores Derived from Red-Absorbing Ru(III) Complexes",
+  "authors": [
+   "Ignacio Arceo",
+   "Alexia Ripak",
+   "Alejandro Cadranel",
+   "Ludovic Troian-Gautier",
+   "Florencia Di Salvo",
+   "Luis Mario Baraldo",
+   "Pablo Alborés",
+   "German Eduardo Pieslinger",
+   "Pedro O. Abate"
+  ],
+  "journal": "Dalton Transactions",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6dt02565j",
+  "url": "https://doi.org/10.1039/d6dt02565j",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "LMCT"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": "1477-9226"
  },
  {
   "id": "b8541eae83696faf",
@@ -2346,6 +2518,42 @@
   "issn": ""
  },
  {
+  "id": "7bf54f072f6a88fe",
+  "title": "Influence of TiO",
+  "authors": [
+   "C.T. Pringle",
+   "B.A. Witika",
+   "N. Rapulenyane"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.103978",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.103978",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials",
+   "Photoredox & Organic Synthesis",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "Radical Chemistry",
+   "TiO2",
+   "Visible Light",
+   "Wastewater",
+   "ZnO"
+  ],
+  "relevance_score": 94,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "7ad15f224c72783b",
   "title": "Visible-light-induced Difunctionalization of Styrenes with Alkyl Bromide, TBN and DABSO: Rapid and Convenient Synthesis of α-Alkyl sulfonyl Ethenone Oximes",
   "authors": [
@@ -2758,6 +2966,39 @@
   "issn": ""
  },
  {
+  "id": "6fd122e8476aaa88",
+  "title": "Structurally Tuned C3N5 via Air Thermal Exfoliation for Improved Photocatalytic Hydrogen Evolution",
+  "authors": [
+   "Xiang-Yu Meng",
+   "Shu-Mei Song",
+   "An-Ying Cheng",
+   "Bin-Bin Hu",
+   "Bao-Cheng Yang",
+   "Teng-Fei Huang",
+   "Rui-Peng Hou",
+   "Li-Sheng Liu",
+   "Shu-Yan Wang"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159100",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159100",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "6e340e7b2d3ec32f",
   "title": "Pore engineering towards efficient COF photocatalysis",
   "authors": [
@@ -2931,6 +3172,37 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-10-03",
+  "issn": ""
+ },
+ {
+  "id": "603ccc7c413d071d",
+  "title": "Ti3C2 Quantum Dot-Engineered MoP/g-C3N4 for Enhanced Photocatalytic H2 Evolution",
+  "authors": [
+   "Elif Sude Şahin",
+   "E. Demirbaş",
+   "Duygu Akyüz"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159226",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159226",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "Quantum Dots",
+   "g-C3N4"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  },
  {
@@ -3366,6 +3638,47 @@
   "issn": ""
  },
  {
+  "id": "40bfb49e515d9f7b",
+  "title": "Efficient visible-light-driven photocatalytic U(VI) reduction and methylene blue elimination over MoS2-modified ZIF-90@g-C3N4 Z-scheme heterojunction for complex wastewater remediation",
+  "authors": [
+   "Shengxia Duan",
+   "Junyi Kong",
+   "Dandan Han",
+   "Jian Liu",
+   "Feng Lin",
+   "Yiming Tang",
+   "Jinsheng Zhao",
+   "Jiaxing Li"
+  ],
+  "journal": "Journal of Environmental Management",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.jenvman.2026.131673",
+  "url": "https://doi.org/10.1016/j.jenvman.2026.131673",
+  "source": "crossref",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "g-C3N4 & Carbon Materials",
+   "Co-catalysts & Surface",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Heterojunctions",
+   "MoS2",
+   "Photocatalysis",
+   "Visible Light",
+   "Wastewater",
+   "Z-Scheme",
+   "g-C3N4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-20",
+  "issn": ""
+ },
+ {
   "id": "3ee22b57e243277a",
   "title": "Copper Carbene-Metal-Amido complexes for energy transfer photocatalysis: ligand effects and reactivity",
   "authors": [
@@ -3620,6 +3933,43 @@
   "relevance_score": 69,
   "affiliations": [],
   "added": "2026-10-10",
+  "issn": ""
+ },
+ {
+  "id": "2ea3026a7ebd6a43",
+  "title": "Pulsed Laser Deposition of Bandgap-Tunable CdTe Thin Film Photocatalysts.",
+  "authors": [
+   "Ahmet Tuna",
+   "Serap Yiğit Gezgin",
+   "M A Basyooni-M Kabatas",
+   "Hamdi Şükür Kılıç"
+  ],
+  "journal": "ChemistryOpen",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/open.70371",
+  "url": "https://doi.org/10.1002/open.70371",
+  "source": "pubmed",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Photoredox & Organic Synthesis",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Immobilization",
+   "Light Irradiation",
+   "Photocatalysis",
+   "ROS",
+   "Radical Chemistry",
+   "Semiconductors"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  },
  {
@@ -4269,6 +4619,37 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-12-07",
+  "issn": ""
+ },
+ {
+  "id": "001ac48e9b435ceb",
+  "title": "Rapid flow construction of cyano-regulated nano-COFs for efficient seawater photocatalytic hydrogen evolution",
+  "authors": [
+   "Li-Yun Huang",
+   "Zhen-Sui Liu",
+   "Xue Jiang",
+   "Ying Wang",
+   "Mei-Xiang Li",
+   "De-Fei Liu",
+   "Wen-Bing Yuan"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.185213",
+  "url": "https://doi.org/10.1016/j.cej.2026.185213",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-20",
   "issn": ""
  }
 ]
