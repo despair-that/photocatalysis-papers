@@ -27,5 +27,37 @@
   "affiliations": [],
   "added": "2026-12-05",
   "issn": ""
+ },
+ {
+  "id": "4dd3ca9049b36ae6",
+  "title": "Pyro-catalytic hydrogen evolution by Ba 0.7 Sr 0.3 TiO 3 nanoparticles: harvesting cold–hot alternation energy near room-temperature",
+  "authors": [
+   "Xiaoli Xu",
+   "Lingbo Xiao",
+   "Yanmin Jia",
+   "Zheng Wu",
+   "Feifei Wang",
+   "Yaojin Wang",
+   "Neale O. Haugen",
+   "Haitao Huang"
+  ],
+  "journal": "Energy & Environmental Science",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2018-01-01",
+  "year": 2018,
+  "doi": "10.1039/c8ee01016a",
+  "url": "https://doi.org/10.1039/c8ee01016a",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-21",
+  "issn": ""
  }
 ]

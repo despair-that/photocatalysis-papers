@@ -3719,6 +3719,38 @@
   "issn": ""
  },
  {
+  "id": "0684bba8803133c5",
+  "title": "Single-atomic cobalt anchored on hierarchical porous N-doped carbon for selective non-radical degradation of gatifloxacin: Quantitative kinetic modeling, DFT insights, and detoxification pathways",
+  "authors": [
+   "Tong Liu",
+   "Zijie Shi",
+   "Mingzhi Huang",
+   "Huanxuan Li",
+   "Shaodan Xu",
+   "Jingang Huang"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-10-01",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.180470",
+  "url": "https://doi.org/10.1016/j.cej.2026.180470",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Radical Chemistry",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-21",
+  "issn": ""
+ },
+ {
   "id": "0321729d762ef355",
   "title": "Data-driven framework with interpretable machine learning of sputter-deposited electrocatalysts for hydrogen evolution reaction in alkaline water electrolysis and anion exchange membrane water electrolysis",
   "authors": [
@@ -3747,6 +3779,36 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-10-13",
+  "issn": ""
+ },
+ {
+  "id": "0060ace20fab80bd",
+  "title": "Highly efficient piezocatalyst for bisphenol A degradation: Regulation of 1T/2H phase boundary regions in MoS2 and enhancement mechanism",
+  "authors": [
+   "Shuang Lu",
+   "Jiayin Guo",
+   "Ming Lei",
+   "Lihua Zhu",
+   "Nan Wang",
+   "Heqing Tang"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-10-01",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.180437",
+  "url": "https://doi.org/10.1016/j.cej.2026.180437",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-21",
   "issn": ""
  }
 ]

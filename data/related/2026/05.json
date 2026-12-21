@@ -1,5 +1,41 @@
 [
  {
+  "id": "b9d112354fd48ec8",
+  "title": "Breaking the catalysis-quenching dilemma in covalent organic frameworks with metal single-atom sites for enhanced electrochemiluminescence",
+  "authors": [
+   "Haifei Wan",
+   "Yuxin Du",
+   "Juan He",
+   "Yifei Chen",
+   "Jingshuai Li",
+   "Ying Qin",
+   "Ruimin Li",
+   "Liuyong Hu",
+   "Wenling Gu",
+   "Han Yu",
+   "Chengzhou Zhu"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2026-05-06",
+  "year": 2026,
+  "doi": "10.1038/s41467-026-72727-8",
+  "url": "https://doi.org/10.1038/s41467-026-72727-8",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "COFs",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-21",
+  "issn": ""
+ },
+ {
   "id": "e9582c3f0b52b40e",
   "title": "Coherent single-atom and vacancy dual-functional sites enable efficient solar-driven co-production of H2 and value-added chemicals with 100% selectivity",
   "authors": [
