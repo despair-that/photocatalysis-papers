@@ -94,6 +94,37 @@
   "issn": ""
  },
  {
+  "id": "71f512c1541a9b18",
+  "title": "Mechanism of the application of single-atom catalyst-activated PMS/PDS to the degradation of organic pollutants in water environment: A review",
+  "authors": [
+   "Donghao Li",
+   "Shixuan Zhang",
+   "Shengnan Li",
+   "Jingchun Tang",
+   "Tao Hua",
+   "Fengxiang Li"
+  ],
+  "journal": "Journal of Cleaner Production",
+  "publisher": "Elsevier BV",
+  "published": "2023-04-01",
+  "year": 2023,
+  "doi": "10.1016/j.jclepro.2023.136468",
+  "url": "https://doi.org/10.1016/j.jclepro.2023.136468",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Pollutants",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-22",
+  "issn": ""
+ },
+ {
   "id": "3db516f09fec584f",
   "title": "Ni-doping-induced oxygen vacancy in Pt-CeO2 catalyst for toluene oxidation: Enhanced catalytic activity, water-resistance, and SO2-tolerance",
   "authors": [

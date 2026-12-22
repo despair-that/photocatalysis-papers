@@ -50163,6 +50163,41 @@
   "added": "2026-07-24"
  },
  {
+  "id": "f3cda0b940921e3a",
+  "title": "Regulating the interaction between ammonium and octahedron to enhance CO2 photoreduction in 2D bismuth-based Perovskites via conjugative-steric strategy",
+  "authors": [
+   "Yali Ji",
+   "Mengyao She",
+   "Zewei Yang",
+   "Lang Liu",
+   "Zhe Zhang",
+   "Qingtao Pang",
+   "Kerou Wan",
+   "Ping Liu",
+   "Shengyong Zhang",
+   "Jian-Li Li"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-02-01",
+  "year": 2026,
+  "doi": "10.1016/j.apcatb.2025.125859",
+  "url": "https://doi.org/10.1016/j.apcatb.2025.125859",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction",
+   "Perovskites"
+  ],
+  "tags": [
+   "Perovskites",
+   "Photoreduction"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-22",
+  "issn": ""
+ },
+ {
   "id": "f2495ec033477a3d",
   "title": "Enhancing Photocatalytic H 2 O 2 Production Over Ag Co‐Catalyst Through Charge Transfer Modulation",
   "authors": [

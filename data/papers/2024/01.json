@@ -47958,6 +47958,35 @@
   "added": "2026-07-24"
  },
  {
+  "id": "df11cb1c04467300",
+  "title": "Amplifying photoreduction efficacy of Bi-Sb bimetallic nanocrystals: Manipulating carrier dynamics to boost CO2-to-CO conversion",
+  "authors": [
+   "Jie Tian",
+   "Zhijian Wang",
+   "Yaqin Hou",
+   "Yatao Yang",
+   "Haijun Chen",
+   "Zhanggen Huang"
+  ],
+  "journal": "Applied Catalysis B: Environmental",
+  "publisher": "Elsevier BV",
+  "published": "2024-01-01",
+  "year": 2024,
+  "doi": "10.1016/j.apcatb.2023.123272",
+  "url": "https://doi.org/10.1016/j.apcatb.2023.123272",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction"
+  ],
+  "tags": [
+   "Photoreduction"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-22",
+  "issn": ""
+ },
+ {
   "id": "df0ed6d9d30cefad",
   "title": "An updated review of few-layer black phosphorus serving as a promising photocatalyst: synthesis, modification and applications",
   "authors": [
