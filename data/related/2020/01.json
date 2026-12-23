@@ -36,6 +36,34 @@
   "issn": ""
  },
  {
+  "id": "8b1578e91b459ce0",
+  "title": "Nanocluster and single-atom catalysts for thermocatalytic conversion of CO and CO 2",
+  "authors": [
+   "Francis Doherty",
+   "Hui Wang",
+   "Ming Yang",
+   "Bryan R. Goldsmith"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "published": "2020-01-01",
+  "year": 2020,
+  "doi": "10.1039/d0cy01316a",
+  "url": "https://doi.org/10.1039/d0cy01316a",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-23",
+  "issn": ""
+ },
+ {
   "id": "26b18e357c53eaed",
   "title": "Boosting hydrogen evolution performance by using a plasma-sputtered porous monolithic W 2 C@WC 1−x /Mo film electrocatalyst",
   "authors": [

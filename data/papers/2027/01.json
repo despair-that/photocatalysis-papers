@@ -1490,6 +1490,39 @@
   "issn": "2755-3701"
  },
  {
+  "id": "b6f7a4e112153116",
+  "title": "Magnetically recyclable Fe",
+  "authors": [
+   "Mohammad Panahimehr",
+   "Mahshad Rahmat",
+   "Hojatollah Hossainian"
+  ],
+  "journal": "Results in Chemistry",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.rechem.2026.104189",
+  "url": "https://doi.org/10.1016/j.rechem.2026.104189",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Band Gap",
+   "Charge Separation",
+   "Electron-Hole Pairs",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "ROS",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-23",
+  "issn": ""
+ },
+ {
   "id": "b621891f3b1d70ec",
   "title": "In situ grown FeNi 2 S 4 @ZnIn 2 S 4 heterostructures for efficient degradation of Rhodamine B and phenol under full-spectrum irradiation",
   "authors": [
@@ -3572,6 +3605,40 @@
   "issn": "2052-4110"
  },
  {
+  "id": "4507c4efc2c4f240",
+  "title": "Ultrafast photocatalytic degradation by g-C3N4 in surface electric field of microdroplets",
+  "authors": [
+   "Yiyan Yin",
+   "Xiaorong Wang",
+   "Xiyang Ge",
+   "Mengxin Zou",
+   "Xiaotong Shen",
+   "Jin Ouyang",
+   "Na Na"
+  ],
+  "journal": "Materials Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qm00831c",
+  "url": "https://doi.org/10.1039/d6qm00831c",
+  "source": "openalex",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Pollutants",
+   "Visible Light",
+   "g-C3N4"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-23",
+  "issn": "2052-1537"
+ },
+ {
   "id": "437224586b926b40",
   "title": "Plasmonic Au-decorated ZnO/g-C3N4 sandwich heterostructure for enhanced photocatalytic hydrogen evolution",
   "authors": [
@@ -4207,6 +4274,42 @@
   "affiliations": [],
   "added": "2026-12-12",
   "issn": ""
+ },
+ {
+  "id": "23b4d87558404f94",
+  "title": "Charge-Compensation-Driven Passivation of Nitrogen Vacancy Induced States in Ta3N5 via Elemental Doping of MoS2 : A Hybrid DFT Study",
+  "authors": [
+   "Oppong Emmanuel Fosu",
+   "Maoqi Zhang",
+   "Jiajia Wang"
+  ],
+  "journal": "Physical Chemistry Chemical Physics",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cp02596j",
+  "url": "https://doi.org/10.1039/d6cp02596j",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Co-catalysts & Surface",
+   "Water Splitting",
+   "Computational & DFT",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "DFT",
+   "Doping",
+   "Electron-Hole Pairs",
+   "MoS2",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 94,
+  "affiliations": [],
+  "added": "2026-12-23",
+  "issn": "1463-9076"
  },
  {
   "id": "22df328657950ef0",

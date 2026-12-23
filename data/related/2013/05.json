@@ -110,6 +110,47 @@
   "issn": "1476-1122"
  },
  {
+  "id": "7602058c70f2aeea",
+  "title": "Single-atom Catalysis Using Pt/Graphene Achieved through Atomic Layer Deposition",
+  "authors": [
+   "Shuhui Sun",
+   "Gaixia Zhang",
+   "Nicolas Gauquelin",
+   "Ning Chen",
+   "Jigang Zhou",
+   "Songlan Yang",
+   "Weifeng Chen",
+   "Xiangbo Meng",
+   "Dongsheng Geng",
+   "Mohammad N. Banis",
+   "Ruying Li",
+   "Siyu Ye",
+   "Shanna Knights",
+   "Gianluigi A. Botton",
+   "Tsun-Kong Sham",
+   "Xueliang Sun"
+  ],
+  "journal": "Scientific Reports",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2013-05-03",
+  "year": 2013,
+  "doi": "10.1038/srep01775",
+  "url": "https://doi.org/10.1038/srep01775",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Graphene",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-23",
+  "issn": ""
+ },
+ {
   "id": "8e3d76e85dbc4ea5",
   "title": "Efficient visible-light-induced hydrogenation over composites of CdS and ruthenium carbonyl complexes",
   "authors": [
