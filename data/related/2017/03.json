@@ -1,5 +1,33 @@
 [
  {
+  "id": "bd83f3de8c0000b9",
+  "title": "Reaction-Multi Diffusion Model for Nutrient Release and Autocatalytic Degradation of PLA-Coated Controlled-Release Fertilizer",
+  "authors": [
+   "Sayed Irfan",
+   "Radzuan Razali",
+   "KuZilati KuShaari",
+   "Nurlidia Mansor"
+  ],
+  "journal": "Polymers",
+  "publisher": "MDPI AG",
+  "published": "2017-03-22",
+  "year": 2017,
+  "doi": "10.3390/polym9030111",
+  "url": "https://doi.org/10.3390/polym9030111",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "1853ce9e71506f7b",
   "title": "Light assisted CO2 reduction with methane over group VIII metals: Universality of metal localized surface plasmon resonance in reactant activation",
   "authors": [

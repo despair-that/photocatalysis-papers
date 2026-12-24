@@ -8437,6 +8437,35 @@
   "added": "2026-07-24"
  },
  {
+  "id": "4f29c5ae37ca3cc7",
+  "title": "Photocatalytic Decyanative Radical Addition Based on Cyano Group Transfer Mediated by Amine-Ligated Boryl Radicals",
+  "authors": [
+   "Yuto Yoshida",
+   "Waka Okada",
+   "Kazutake Takada",
+   "Shuichi Nakamura",
+   "Naoki Yasukawa"
+  ],
+  "journal": "Organic Letters",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2025-06-24",
+  "year": 2025,
+  "doi": "10.1021/acs.orglett.5c02217",
+  "url": "https://doi.org/10.1021/acs.orglett.5c02217",
+  "source": "crossref",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "48f407d0b5ae94fc",
   "title": "Carbon quantum dot efficacy on photocatalytic hydrogen production and organic dye degradation in Z-scheme g-C3N4/Co3O4 nanocomposite",
   "authors": [

@@ -30309,6 +30309,49 @@
   "added": "2026-07-24"
  },
  {
+  "id": "59f8e2c6e9149034",
+  "title": "Effects of Metal-Cation Doping on Photocatalytic H 2 Evolution Activity of Layered Perovskite Oxynitride K 2 LaTa 2 O 6 N",
+  "authors": [
+   "Hideya Tsuchikado",
+   "Shuji Anabuki",
+   "Ovidiu Cretu",
+   "Yuki Kinoshita",
+   "Masashi Hattori",
+   "Yuta Shiroma",
+   "Dongxiao Fan",
+   "Megumi Okazaki",
+   "Takuto Soma",
+   "Fumitaka Ishiwari",
+   "Shunsuke Nozawa",
+   "Toshiyuki Yokoi",
+   "Michikazu Hara",
+   "Koji Kimoto",
+   "Akira Yamakata",
+   "Akinori Saeki",
+   "Kazuhiko Maeda"
+  ],
+  "journal": "ACS Applied Energy Materials",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2025-03-11",
+  "year": 2025,
+  "doi": "10.1021/acsaem.4c03131",
+  "url": "https://doi.org/10.1021/acsaem.4c03131",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Perovskites"
+  ],
+  "tags": [
+   "Doping",
+   "Perovskites",
+   "Photocatalysis"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "53f464cbc6754c0e",
   "title": "Hierarchical confinement effect of Co-Co Prussian blue analogues for photothermal-assisted photocatalytic H2 production",
   "authors": [

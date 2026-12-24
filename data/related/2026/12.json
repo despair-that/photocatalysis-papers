@@ -1,5 +1,94 @@
 [
  {
+  "id": "9be477fb6d0f91eb",
+  "title": "Facile synthesis of trimetallic La–Ni–Cu layered double hydroxide for efficient aniline blue dye removal: kinetic, isotherm, thermodynamic and mechanistic insights",
+  "authors": [
+   "Islam M",
+   "Ahmed K",
+   "Alam M."
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "",
+  "url": "https://europepmc.org/article/PMC/PMC13894297",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
+  "id": "aa87970cbb978cd4",
+  "title": "A Coulomb‐Like Interaction Descriptor Unifies Activity Trends in Supported Single‐Atom Catalysis",
+  "authors": [
+   "Xinyi Liu, Hao Sun, Usman Ali, Yihan Zhao, Chenyu Xia, Jiawei Wan, Shuyan Song, Wei Liu"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1002/anie.2238991",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2238991?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "78b10ad4b124a47c",
+  "title": "Optimization of Rose Bengal-based Visible Light Cross-Linking for High-Efficiency GelMA Bioinks in 3D Bioprinting",
+  "authors": [
+   "Sara Mirabet",
+   "Andrea Sanchez",
+   "A. Martínez",
+   "Susana González-Granero",
+   "Andrés Sanz-García",
+   "Carmen Escobedo-Lucea"
+  ],
+  "journal": "ACS Omega",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c08743",
+  "url": "https://doi.org/10.1021/acsomega.6c08743",
+  "source": "openalex",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Organic Photocatalysts",
+   "Related",
+   "TEOA",
+   "Visible Light"
+  ],
+  "relevance_score": 23,
+  "affiliations": [
+   "Hospital General Universitario De Valencia",
+   "Fundación General",
+   "Harvard University",
+   "Universidad de Salamanca"
+  ],
+  "added": "2026-12-24",
+  "issn": "2470-1343"
+ },
+ {
   "id": "42d87ecf44d0744a",
   "title": "Electrocatalytic C–C Coupled Oligomerization From Biomass Molecules Through Pd Single‐Atom Interfacial Regulation",
   "authors": [

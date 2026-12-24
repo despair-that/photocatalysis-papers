@@ -1868,6 +1868,35 @@
   "added": "2026-07-24"
  },
  {
+  "id": "b9b0a266e400704b",
+  "title": "Enhancement of Photoelectrochemical Hydrogen Production from Hematite Thin Films by the Introduction of Ti and Si",
+  "authors": [
+   "Julie A. Glasscock",
+   "Piers R. F. Barnes",
+   "Ian C. Plumb",
+   "Nick Savvides"
+  ],
+  "journal": "The Journal of Physical Chemistry C",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2007-10-10",
+  "year": 2007,
+  "doi": "10.1021/jp074556l",
+  "url": "https://doi.org/10.1021/jp074556l",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "1b3066d4606a4232",
   "title": "Double-side illuminated titania nanotubes for high volume hydrogen generation by water splitting",
   "authors": [

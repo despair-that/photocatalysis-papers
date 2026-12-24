@@ -37071,6 +37071,37 @@
   "added": "2026-07-24"
  },
  {
+  "id": "b9bc7e84f0871f1c",
+  "title": "Observation of inherited plasmonic properties of TiN in titanium oxynitride (TiOxNy) for solar-drive photocatalytic applications",
+  "authors": [
+   "Mithun Prakash Ravikumar",
+   "Toan-Anh Quach",
+   "Bharagav Urupalli",
+   "Mamatha Kumari Murikinati",
+   "Shankar Muthukonda Venkatakrishnan",
+   "Trong-On Do",
+   "Sakar Mohan"
+  ],
+  "journal": "Environmental Research",
+  "publisher": "Elsevier BV",
+  "published": "2023-07-01",
+  "year": 2023,
+  "doi": "10.1016/j.envres.2023.115961",
+  "url": "https://doi.org/10.1016/j.envres.2023.115961",
+  "source": "crossref",
+  "categories": [
+   "Plasmonic Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Plasmonics"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "b8a028905b8daf1f",
   "title": "Facile Fabrication of Bi 2 MoO 6 /g-C 3 N 4 Heterojunction Nanosheets: Facile Synthesis and Enhanced Visible Light Photocatalytic Property",
   "authors": [

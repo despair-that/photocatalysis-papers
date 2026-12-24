@@ -869,6 +869,47 @@
   "issn": ""
  },
  {
+  "id": "66967a43ee68a64e",
+  "title": "Graphitic carbon nitride photocatalysts for pharmaceutical wastewater: Structural dynamics, analytical innovation, and strategic design pathways",
+  "authors": [
+   "Abayomi D. Folawewo",
+   "Sreekantha B. Jonnalagadda",
+   "Olatunji S. Olatunde"
+  ],
+  "journal": "Scientific African",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.sciaf.2026.e03865",
+  "url": "https://doi.org/10.1016/j.sciaf.2026.e03865",
+  "source": "doaj",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Antibiotic Degradation",
+   "Carbon Nitride",
+   "Charge Separation",
+   "Defect Engineering",
+   "Doping",
+   "Heterojunctions",
+   "Photocatalysis",
+   "Pollutants",
+   "ROS",
+   "Wastewater",
+   "Water Purification",
+   "g-C3N4"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "6623474975faf149",
   "title": "Tailoring interfacial charge separation through a direct Z-scheme NiAl-LDH/MoSe2 heterojunction for sustainable solar-driven photocatalysis",
   "authors": [
@@ -895,6 +936,41 @@
   "relevance_score": 90,
   "affiliations": [],
   "added": "2026-12-21",
+  "issn": ""
+ },
+ {
+  "id": "5b730a00e5bf6db5",
+  "title": "Laser induced synthesis and photocatalytic properties of carbon coated magnesium oxynitride / reduced graphene oxide nanocomposites",
+  "authors": [
+   "R. Ivan",
+   "I. Urzica",
+   "A. Pérez del Pino",
+   "C. Negrila",
+   "E. György"
+  ],
+  "journal": "Materials Today Sustainability",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mtsust.2026.101533",
+  "url": "https://doi.org/10.1016/j.mtsust.2026.101533",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "g-C3N4 & Carbon Materials",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Band Structure",
+   "Graphene",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "ROS",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-24",
   "issn": ""
  },
  {

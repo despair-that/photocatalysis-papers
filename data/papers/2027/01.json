@@ -179,6 +179,42 @@
   "issn": "2052-1545"
  },
  {
+  "id": "f41e3baa0febbda7",
+  "title": "Activating Shallow Traps via Dual-Metal Doping and Sulfur Vacancy Engineering in ZnS for Enhanced Photoelectrocatalytic Water Splitting",
+  "authors": [
+   "Hao Yan",
+   "Zhou Li",
+   "Wang Chengyi",
+   "Ruan Mengnan",
+   "Zhong Tingting",
+   "Liu Zhifeng"
+  ],
+  "journal": "Photocatalysis: Research and Potential",
+  "publisher": "SciE Publishing Limited",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.70322/prp.2026.10011",
+  "url": "https://doi.org/10.70322/prp.2026.10011",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Doping",
+   "Photoelectrochemistry",
+   "Sulfur Vacancies",
+   "Water Splitting",
+   "ZnS"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "f29baedace3d5040",
   "title": "Tri-facet engineering of NH 2 -MIL-125(Ti) for efficient photocatalytic H 2 O 2 production via oxygen reduction",
   "authors": [
@@ -288,6 +324,43 @@
   ],
   "added": "2026-12-10",
   "issn": "1477-9226"
+ },
+ {
+  "id": "efbbdad12c16b6fb",
+  "title": "Preparation and characterization of bioresource carbon-doped TiO₂-modified nanocomposite for solar-driven photocatalytic degradation of malachite green",
+  "authors": [
+   "Blessing E. Olagunju",
+   "Lee D. Wilson",
+   "Adewumi Oluwasogo Dada",
+   "Adejumoke A Inyinbor",
+   "Ujjwal Pal",
+   "Peter T. Amos",
+   "Sarah Bader Alotaibi",
+   "Sook K. Chang",
+   "Ling S. Wong"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104279",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104279",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Band Gap",
+   "Photocatalysis",
+   "Pollutants",
+   "Semiconductors"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
  },
  {
   "id": "ef1a966d9fd5c2c0",
@@ -1144,6 +1217,40 @@
   "issn": ""
  },
  {
+  "id": "c85c19c10ff49488",
+  "title": "Synthesis strategies, properties, and advances in catalytic applications of zinc tin oxide nanostructures",
+  "authors": [
+   "Lokanath Mohapatra",
+   "Aniket Samanta",
+   "Ajay Kushwaha"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cy01570k",
+  "url": "https://doi.org/10.1039/d6cy01570k",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Pollutant Degradation",
+   "Water Splitting"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 82,
+  "affiliations": [
+   "Indian Institute of Science Bangalore",
+   "Indian Institute of Technology Indore"
+  ],
+  "added": "2026-12-24",
+  "issn": "2044-4753"
+ },
+ {
   "id": "c66157fbd707a807",
   "title": "Packable polyurethane foam embedded with self-assembled g-C",
   "authors": [
@@ -1947,6 +2054,44 @@
   ],
   "added": "2026-12-16",
   "issn": "2058-9883"
+ },
+ {
+  "id": "9d6b63a623c1a50e",
+  "title": "Unlocking nitrogen-centered radical 1,2-hydrogen atom transfer for 1,2-carbonyl migration: a photocatalytic approach to functionalized indanones",
+  "authors": [
+   "Hang Wang",
+   "Sinuo Shi",
+   "Wen Wei",
+   "Jintong Liu",
+   "Guanghui Lv",
+   "Li Hai",
+   "Zhongzhen Yang",
+   "Yong Wu"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qo01602b",
+  "url": "https://doi.org/10.1039/d6qo01602b",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 71,
+  "affiliations": [
+   "Sichuan University",
+   "West China Hospital of Sichuan University",
+   "Hubei University of Medicine",
+   "Taihe Hospital"
+  ],
+  "added": "2026-12-24",
+  "issn": "2052-4110"
  },
  {
   "id": "9ac5f34e6247c66a",
@@ -2834,6 +2979,40 @@
   "affiliations": [],
   "added": "2026-11-27",
   "issn": ""
+ },
+ {
+  "id": "74a10a64beb4e0d0",
+  "title": "Construction of Pt-loaded/Ni-doped MnCdS with dual active sites for synergistic photocatalytic polylactic acid reforming and hydrogen production",
+  "authors": [
+   "Li Chen",
+   "Fangrui Zhao",
+   "Yani Dong",
+   "Jiaxin Liu",
+   "Guangmin Ren",
+   "Qingjie Guo"
+  ],
+  "journal": "Inorganic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qi02029a",
+  "url": "https://doi.org/10.1039/d6qi02029a",
+  "source": "openalex",
+  "categories": [
+   "Solar Fuels",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Photoreforming"
+  ],
+  "relevance_score": 74,
+  "affiliations": [
+   "Qingdao University of Science and Technology"
+  ],
+  "added": "2026-12-24",
+  "issn": "2052-1545"
  },
  {
   "id": "743d7fcae6c05d24",
@@ -4478,6 +4657,42 @@
   "issn": ""
  },
  {
+  "id": "197026d274ba8653",
+  "title": "Effect of reaction temperature on the photocatalytic degradation of methylene blue over sulfur-doped copper selenide (CuSe",
+  "authors": [
+   "Ribka Habteyesus Tereda",
+   "Shimelis Lemma Beshahwured",
+   "Olu Emmanuel Femi",
+   "Dinsefa Mensur Andoshe"
+  ],
+  "journal": "Results in Surfaces and Interfaces",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.rsurfi.2026.101117",
+  "url": "https://doi.org/10.1016/j.rsurfi.2026.101117",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Z-Scheme & Heterojunctions",
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Doping",
+   "Dye Degradation",
+   "Heterojunctions",
+   "Photocatalysis",
+   "Photoluminescence",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "13bc5d5c77773418",
   "title": "Activating ‘inert’ Bi 0 sites in Bi 2 O 2 CO 3 via Zn-mediated surface rejuvenation to boost photocatalytic removal of environmental contaminants",
   "authors": [
@@ -4755,6 +4970,40 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-12-07",
+  "issn": ""
+ },
+ {
+  "id": "028f55dfc881eb22",
+  "title": "A Re(I) complex-pendant polynorbornene for CO",
+  "authors": [
+   "Yen-Chih Chen",
+   "Kuo-Feng Chung",
+   "Min-Kai Lee",
+   "Tsung-Yi Chen",
+   "Chih-Wen Pao",
+   "Yu-Ying Lai"
+  ],
+  "journal": "Journal of CO2 Utilization",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.jcou.2026.103670",
+  "url": "https://doi.org/10.1016/j.jcou.2026.103670",
+  "source": "doaj",
+  "categories": [
+   "CO2 Reduction",
+   "Mechanism & Charge Dynamics",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "Photocatalysis",
+   "Photoreduction",
+   "Transient Absorption"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-24",
   "issn": ""
  },
  {

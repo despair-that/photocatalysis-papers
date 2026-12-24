@@ -37748,6 +37748,42 @@
   "added": "2026-07-24"
  },
  {
+  "id": "a72df4ad0e5b5c01",
+  "title": "Synergistic Light‐Thermal‐Mass Engineering of Metal‐Coordinated Covalent Organic Framework Membranes for Water Purification",
+  "authors": [
+   "Kai Sheng",
+   "Zijie Xiao",
+   "Jiakun Meng",
+   "Miaomiao Tian",
+   "Xueli Cao",
+   "Jingwei Hou",
+   "Shi-Peng Sun",
+   "Yatao Zhang",
+   "Junyong Zhu",
+   "Bart Van der Bruggen"
+  ],
+  "journal": "Advanced Functional Materials",
+  "publisher": "Wiley",
+  "published": "2026-01-10",
+  "year": 2026,
+  "doi": "10.1002/adfm.202529163",
+  "url": "https://doi.org/10.1002/adfm.202529163",
+  "source": "crossref",
+  "categories": [
+   "MOFs & COFs",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "COFs",
+   "Photocatalysis",
+   "Water Purification"
+  ],
+  "relevance_score": 66,
+  "affiliations": [],
+  "added": "2026-12-24",
+  "issn": ""
+ },
+ {
   "id": "98557a41a9816377",
   "title": "Efficient charge separation in Co@ZrO₂ Schottky heterojunction for enhanced photocatalytic CO₂ cycloaddition",
   "authors": [
