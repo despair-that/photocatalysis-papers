@@ -27,6 +27,41 @@
   "issn": ""
  },
  {
+  "id": "331cef3262cdedea",
+  "title": "Cooperation between holey graphene and NiMo alloy for hydrogen evolution in an acidic electrolyte",
+  "authors": [
+   "Yoshikazu Ito",
+   "Tatsuhiko Ohto",
+   "Daisuke Hojo",
+   "Mitsuru Wakisaka",
+   "Yuki Nagata",
+   "Linghan Chen",
+   "Kailong Hu",
+   "Masahiko Izumi",
+   "Jun-ichi Fujita",
+   "Tadafumi Adschiri"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2018-03-16",
+  "year": 2018,
+  "doi": "10.1021/acscatal.7b04091",
+  "url": "https://doi.org/10.1021/acscatal.7b04091",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Graphene",
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "315bc802422948a9",
   "title": "Selective glycerol conversion to lactic acid on Co3O4/CeO2 catalysts",
   "authors": [

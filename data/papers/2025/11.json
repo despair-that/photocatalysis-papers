@@ -41033,6 +41033,37 @@
   "added": "2026-07-24"
  },
  {
+  "id": "981b4ad1062e7a2c",
+  "title": "Two-in-one redox photocatalysis: Cooperative hydrogen evolution and benzaldehyde production via 2D MoS2 cocatalyst-loaded hydrangea-like Zn3In2S6",
+  "authors": [
+   "Xin-Quan Tan",
+   "Jian Yiing Loh",
+   "Abdul Rahman Mohamed",
+   "Wee-Jun Ong"
+  ],
+  "journal": "Materials Reports: Energy",
+  "publisher": "Elsevier BV",
+  "published": "2025-11-01",
+  "year": 2025,
+  "doi": "10.1016/j.matre.2025.100374",
+  "url": "https://doi.org/10.1016/j.matre.2025.100374",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "MoS2",
+   "Photocatalysis"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "8ed9b2fa7a49fd0a",
   "title": "Construction of a Z-scheme CdS/BiPO4 heterojunction for enhanced photocatalytic degradation of trinitrotoluene wastewater",
   "authors": [

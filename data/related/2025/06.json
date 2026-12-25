@@ -1,5 +1,37 @@
 [
  {
+  "id": "aac1c67a3aa9ab9b",
+  "title": "Evolution of Pore Volume During Stripping of Lithium Metal in Solid‐State Batteries Observed with Operando Dilatometry",
+  "authors": [
+   "Thomas A. Schall",
+   "Till Fuchs",
+   "Janis K. Eckhardt",
+   "Tim Klunz",
+   "Boris Mogwitz",
+   "Joachim Sann",
+   "Klaus Peppler",
+   "Jürgen Janek"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2025-06-25",
+  "year": 2025,
+  "doi": "10.1002/smll.202505053",
+  "url": "https://doi.org/10.1002/smll.202505053",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "EIS",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "654c426c78bfe80e",
   "title": "Dynamic trapping of Co0.1Ce0.1Ni0.8 by Ti3C2 MXene/g-C3N4 composite for efficient and ordered energy conversion in solar-driven methane dry reforming",
   "authors": [

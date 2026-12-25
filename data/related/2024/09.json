@@ -64,5 +64,39 @@
   "affiliations": [],
   "added": "2026-12-08",
   "issn": ""
+ },
+ {
+  "id": "016e11259286d3f5",
+  "title": "Chalcogen heteroatoms doped nickel-nitrogen-carbon single-atom catalysts with asymmetric coordination for efficient electrochemical CO2 reduction",
+  "authors": [
+   "Jialin Wang",
+   "Kaini Zhang",
+   "Ta Thi Thuy Nga",
+   "Yiqing Wang",
+   "Yuchuan Shi",
+   "Daixing Wei",
+   "Chung-Li Dong",
+   "Shaohua Shen"
+  ],
+  "journal": "Chinese Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2024-09-01",
+  "year": 2024,
+  "doi": "10.1016/s1872-2067(24)60103-8",
+  "url": "https://doi.org/10.1016/s1872-2067(24)60103-8",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Pioneer",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 47,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
  }
 ]

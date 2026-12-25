@@ -27,6 +27,56 @@
   "issn": ""
  },
  {
+  "id": "9141c154707ffbec",
+  "title": "Proton‐Coupled Electron Transfer Encodes Electrochemical Memory in Fe2+/Fe3+ Layered Double Hydroxide “Green Rust”",
+  "authors": [
+   "Orion Farr, Simon Duval, Shuhei Ono"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1002/anie.2424345",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2424345?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": "1521-3773"
+ },
+ {
+  "id": "6cc3e8b5aa034492",
+  "title": "Lactate Signal: Modulator of Cellular Energy Production and Anabolism",
+  "authors": [
+   "Han Wang, Si-Yuan Yang, Wei Xu"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1002/advs.78115",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78115?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": "2198-3844"
+ },
+ {
   "id": "aa87970cbb978cd4",
   "title": "A Coulomb‐Like Interaction Descriptor Unifies Activity Trends in Supported Single‐Atom Catalysis",
   "authors": [

@@ -29,6 +29,34 @@
   "issn": ""
  },
  {
+  "id": "c1fba4504e119fc0",
+  "title": "In Vivo Degradation Behavior of AZ91 Magnesium Alloy: Comprehensive Microstructural and Crystallographic Characterization by TEM and NBED",
+  "authors": [
+   "Zhichao Liu",
+   "Honglei Yue",
+   "Jianhua Zhu",
+   "Jianmin Han"
+  ],
+  "journal": "Materials",
+  "publisher": "MDPI AG",
+  "published": "2025-03-27",
+  "year": 2025,
+  "doi": "10.3390/ma18071500",
+  "url": "https://doi.org/10.3390/ma18071500",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "fa8ccf8769f5d167",
   "title": "Role of Interfacial Water in Improving the Activity and Stability of Lattice‐Oxygen‐Mediated Acidic Oxygen Evolution on RuO 2",
   "authors": [

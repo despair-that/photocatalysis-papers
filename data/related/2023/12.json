@@ -1,5 +1,41 @@
 [
  {
+  "id": "4fc9ac56ff594d29",
+  "title": "Efficient Benzylic C–H Bond Activation over Single-Atom Yttrium Supported on TiO 2 via Facilitated Molecular Oxygen and Surface Lattice Oxygen Activation",
+  "authors": [
+   "Zhen Xue",
+   "Jiangrong Yang",
+   "Lina Ma",
+   "Hongchu Li",
+   "Lan Luo",
+   "Kaiyue Ji",
+   "Zhenhua Li",
+   "Xianggui Kong",
+   "Mingfei Shao",
+   "Lirong Zheng",
+   "Ming Xu",
+   "Haohong Duan"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2023-12-14",
+  "year": 2023,
+  "doi": "10.1021/acscatal.3c04484",
+  "url": "https://doi.org/10.1021/acscatal.3c04484",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "acfe1776214d23f3",
   "title": "Single-atoms Ru/NiFe layered double hydroxide electrocatalyst: Efficient for oxidation of selective oxidation of 5-hydroxymethylfurfural and oxygen evolution reaction",
   "authors": [

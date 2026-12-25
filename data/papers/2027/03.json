@@ -1171,6 +1171,46 @@
   "issn": ""
  },
  {
+  "id": "10ae49cde2de5a9e",
+  "title": "Morphology control, active site engineering, and catalytic enhancement in ZIF-8-based photocatalytic systems for selective CO",
+  "authors": [
+   "Sonali Sonali",
+   "Vatika Soni",
+   "Pardeep Singh",
+   "Van-Huy Nguyen",
+   "Chaudhery Mustansar Hussain",
+   "Thi Hong Chuong Nguyen",
+   "Soo Young Kim",
+   "Quyet Van Le",
+   "Pankaj Raizada"
+  ],
+  "journal": "Materials Today Sustainability",
+  "publisher": "Elsevier",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mtsust.2026.101535",
+  "url": "https://doi.org/10.1016/j.mtsust.2026.101535",
+  "source": "doaj",
+  "categories": [
+   "CO2 Reduction",
+   "Z-Scheme & Heterojunctions",
+   "Machine Learning for Photocatalysis",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Carriers",
+   "Heterojunctions",
+   "Machine Learning",
+   "Photocatalysis",
+   "Photoreduction",
+   "Z-Scheme"
+  ],
+  "relevance_score": 93,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "0ece0243525edd76",
   "title": "Remediation of 2,4-dichlorophenoxyacetic acid from aqueous solution: review of removal methods, adsorption and mechanism",
   "authors": [

@@ -1,5 +1,34 @@
 [
  {
+  "id": "e6cb3d29e81499b2",
+  "title": "Comparative analysis for commercial li-ion batteries degradation using the distribution of relaxation time method based on electrochemical impedance spectroscopy",
+  "authors": [
+   "Rong He",
+   "Yongling He",
+   "Wenlong Xie",
+   "Bin Guo",
+   "Shichun Yang"
+  ],
+  "journal": "Energy",
+  "publisher": "Elsevier BV",
+  "published": "2023-01-01",
+  "year": 2023,
+  "doi": "10.1016/j.energy.2022.125972",
+  "url": "https://doi.org/10.1016/j.energy.2022.125972",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "EIS",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-25",
+  "issn": ""
+ },
+ {
   "id": "96a7fbda5377ea59",
   "title": "Boron-doping on the surface mediated low-valence Co centers in cobalt phosphide for improved electrocatalytic hydrogen evolution",
   "authors": [
