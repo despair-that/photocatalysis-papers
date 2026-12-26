@@ -63,6 +63,43 @@
   "issn": "1385-8947"
  },
  {
+  "id": "f4e53837a376bdde",
+  "title": "Active site recovery and N-N bond breakage during hydrazine oxidation boosting the electrochemical hydrogen production",
+  "authors": [
+   "Libo Zhu",
+   "Jian Huang",
+   "Ge Meng",
+   "Tiantian Wu",
+   "Chang Chen",
+   "Han Tian",
+   "Yafeng Chen",
+   "Fantao Kong",
+   "Ziwei Chang",
+   "Xiangzhi Cui",
+   "Jianlin Shi"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Springer Science and Business Media LLC",
+  "published": "2023-04-10",
+  "year": 2023,
+  "doi": "10.1038/s41467-023-37618-2",
+  "url": "https://doi.org/10.1038/s41467-023-37618-2",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Oxygen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-26",
+  "issn": ""
+ },
+ {
   "id": "e6e71f63ba4b77de",
   "title": "Nitrogen-rich carbon nitride inducing electron delocalization of Co-N4 site to enhance electrocatalytic carbon dioxide reduction",
   "authors": [

@@ -1,5 +1,31 @@
 [
  {
+  "id": "a9ab9e58f592afce",
+  "title": "Radical-mediated C-C and C-N Bond Construction via Photocatalysis and Electrosynthesis",
+  "authors": [
+   "Xueying Bai"
+  ],
+  "journal": "Lirias (KU Leuven)",
+  "publisher": "KU Leuven",
+  "published": "2027-01-06",
+  "year": 2027,
+  "doi": "",
+  "url": "https://lirias.kuleuven.be/handle/20.500.12942/799734",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-26",
+  "issn": ""
+ },
+ {
   "id": "fe89092817649364",
   "title": "Fabrication of tung oil-lignin composite film under UV photocatalysis: Focusing on the properties and cationic polymerization mechanism",
   "authors": [
@@ -2440,6 +2466,44 @@
   "issn": ""
  },
  {
+  "id": "9011edadb3b3ac50",
+  "title": "Photocatalytic hydrogen evolution over Co 9 S 8 /Cd 0.5 Zn 0.5 S quantum dots in NaOH-treated polylactic acid solution",
+  "authors": [
+   "Huimin Fang",
+   "Pengli Bai",
+   "Jinghzuo Tian",
+   "Haipeng Teng",
+   "Enzhou Liu"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cy01284a",
+  "url": "https://doi.org/10.1039/d6cy01284a",
+  "source": "openalex",
+  "categories": [
+   "Hydrogen Evolution",
+   "Sacrificial Reagents",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "Quantum Dots",
+   "Sacrificial Reagents"
+  ],
+  "relevance_score": 82,
+  "affiliations": [
+   "Northwest University",
+   "Xi'an Shiyou University"
+  ],
+  "added": "2026-12-26",
+  "issn": "2044-4753"
+ },
+ {
   "id": "8fe23b0f7b9d0525",
   "title": "FACILE SYNTHESIS OF SnO2 QUANTUMDOT-DECORATEDCU NANOWIRE HETEROSTRUCTURES FORENHANCEDPHOTOCATALYTIC PERFORMANCE",
   "authors": [
@@ -4541,6 +4605,41 @@
   ],
   "added": "2026-11-22",
   "issn": "2052-4110"
+ },
+ {
+  "id": "25bbe235f72f2ccc",
+  "title": "Single crystal Bi4Ti3O12 nanosheets: Nitrogen-doping induced facet engineering and electronic structure for enhanced photocatalysis",
+  "authors": [
+   "Jiduo Xu",
+   "Mingxuan Sun",
+   "Muhammad Humayun",
+   "Jiangbei Chen",
+   "Jingjing Lu",
+   "Xiaoya Wang",
+   "Jiaxin Li",
+   "Abdul Hanif Mahadi",
+   "Habib Ullah"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.184992",
+  "url": "https://doi.org/10.1016/j.cej.2026.184992",
+  "source": "crossref",
+  "categories": [
+   "2D Materials",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Doping",
+   "Nanosheets",
+   "Photocatalysis"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-26",
+  "issn": ""
  },
  {
   "id": "24b33bcb7eea8152",

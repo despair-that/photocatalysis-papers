@@ -285,5 +285,36 @@
   "affiliations": [],
   "added": "2026-12-20",
   "issn": ""
+ },
+ {
+  "id": "196c52a58c616595",
+  "title": "Coal-derived porous carbon supports with Fe-associated interface enable efficient Pt utilization for high-performance alkaline hydrogen evolution",
+  "authors": [
+   "Yunpei Cui",
+   "Jiankang Nie",
+   "Hangyu Shi",
+   "Changwu Wan",
+   "Qianqian Nie",
+   "Lei Yang",
+   "Hesheng Yu"
+  ],
+  "journal": "Carbon",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.carbon.2026.122461",
+  "url": "https://doi.org/10.1016/j.carbon.2026.122461",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-26",
+  "issn": ""
  }
 ]
