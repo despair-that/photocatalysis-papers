@@ -72,6 +72,46 @@
   "issn": ""
  },
  {
+  "id": "dd2c1736a30f35f0",
+  "title": "Negatively Charged Single-Atom Pt Catalyst Shows Superior SO 2 Tolerance in NO x Reduction by CO",
+  "authors": [
+   "Yongjun Ji",
+   "Shaomian Liu",
+   "Shaojia Song",
+   "Wenqing Xu",
+   "Liang Li",
+   "Yu Zhang",
+   "Wenxing Chen",
+   "Huifang Li",
+   "Jingang Jiang",
+   "Tingyu Zhu",
+   "Zhenxing Li",
+   "Ziyi Zhong",
+   "Dingsheng Wang",
+   "Guangwen Xu",
+   "Fabing Su"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2022-12-14",
+  "year": 2022,
+  "doi": "10.1021/acscatal.2c04918",
+  "url": "https://doi.org/10.1021/acscatal.2c04918",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Pioneer",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 32,
+  "affiliations": [],
+  "added": "2026-12-27",
+  "issn": ""
+ },
+ {
   "id": "7621b959e73e8fff",
   "title": "Operando Identification of Dynamic Photoexcited Oxygen Vacancies as True Catalytic Active Sites",
   "authors": [

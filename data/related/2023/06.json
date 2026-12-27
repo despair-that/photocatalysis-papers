@@ -1,5 +1,32 @@
 [
  {
+  "id": "1be31c8bacade6a1",
+  "title": "Influence of Weathering on the Degradation of Cellulose Acetate Microplastics Obtained from Used Cigarette Butts",
+  "authors": [
+   "Branka Mušič",
+   "Anita Jemec Kokalj",
+   "Andrijana Sever Škapin"
+  ],
+  "journal": "Polymers",
+  "publisher": "MDPI AG",
+  "published": "2023-06-20",
+  "year": 2023,
+  "doi": "10.3390/polym15122751",
+  "url": "https://doi.org/10.3390/polym15122751",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-27",
+  "issn": ""
+ },
+ {
   "id": "eff25665c9e2ba67",
   "title": "Recent Advances in the Regulation of Oxygen Vacancies in MnO2 Nanocatalysts",
   "authors": [
@@ -28,6 +55,40 @@
   "relevance_score": 23,
   "affiliations": [],
   "added": "2026-11-25",
+  "issn": ""
+ },
+ {
+  "id": "7f9cd5591f0b5cd3",
+  "title": "Hydrothermal synthesis of CuCoFe layered double hydroxide and its performance in the degradation of antibiotics: Influencing factors, degradation pathways, and reaction mechanism",
+  "authors": [
+   "Nguyen Quang Tung",
+   "Do Thi Cam Van",
+   "Dam Xuan Thang",
+   "Nguyen Thi Kim An",
+   "Tran Thi Trang",
+   "Bui Dinh Nhi",
+   "Nguyen Phuong Thao",
+   "Le The Son",
+   "Nguyen Nhat Huy",
+   "Nguyen Trung Dung"
+  ],
+  "journal": "Journal of Environmental Chemical Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2023-06-01",
+  "year": 2023,
+  "doi": "10.1016/j.jece.2023.110127",
+  "url": "https://doi.org/10.1016/j.jece.2023.110127",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "LDH",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-27",
   "issn": ""
  },
  {

@@ -1,5 +1,39 @@
 [
  {
+  "id": "ba53cefa66bef958",
+  "title": "Selective Upcycling of PET Plastics to Formate via Cu2+-Mediated Photoelectrocatalysis.",
+  "authors": [
+   "Longfei Hong",
+   "Tong Xu",
+   "Tao Shan",
+   "Qingyu Liu",
+   "Zhuzhu Zhang",
+   "Lianhua Xu",
+   "Jiajun Yu",
+   "Liangdong Hu",
+   "Sheng Chu",
+   "Huiyan Zhang"
+  ],
+  "journal": "ChemSusChem",
+  "publisher": "",
+  "published": "2027-01-14",
+  "year": 2027,
+  "doi": "10.1002/cssc.71356",
+  "url": "https://doi.org/10.1002/cssc.71356",
+  "source": "pubmed",
+  "categories": [
+   "Photoelectrochemistry"
+  ],
+  "tags": [
+   "Photoanodes",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 62,
+  "affiliations": [],
+  "added": "2026-12-27",
+  "issn": ""
+ },
+ {
   "id": "a9ab9e58f592afce",
   "title": "Radical-mediated C-C and C-N Bond Construction via Photocatalysis and Electrosynthesis",
   "authors": [
@@ -974,6 +1008,37 @@
   ],
   "added": "2026-12-15",
   "issn": "2046-2069"
+ },
+ {
+  "id": "d89e638aaea43454",
+  "title": "Visible-light photocatalytic demulsification of crude oil-in-water emulsions over Cu-modified rutile TiO₂: Optimal Cu loading, kinetics, mechanism, and reusability",
+  "authors": [
+   "Khairyah Mutar Issa",
+   "Mohammad Ghorbanpour",
+   "Mehdi Parvini"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104216",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104216",
+  "source": "doaj",
+  "categories": [
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Photocatalysis",
+   "ROS",
+   "TiO2",
+   "Visible Light"
+  ],
+  "relevance_score": 93,
+  "affiliations": [],
+  "added": "2026-12-27",
+  "issn": ""
  },
  {
   "id": "d7bd66ccdf1b9676",
