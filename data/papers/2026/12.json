@@ -334,6 +334,76 @@
   "issn": ""
  },
  {
+  "id": "3d1ae3ecbe9119bc",
+  "title": "Triple Electric Fields Cascading Synergistic Drive of Schottky/S-Scheme Heterojunctions for Precise Production of C2H6 via CO2 Photoreduction",
+  "authors": [
+   "Junbin Xie",
+   "Jiajun Qi",
+   "Yongsheng Hou",
+   "Guixiang Teng",
+   "Chun Zhang"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-12-27",
+  "year": 2026,
+  "doi": "10.1021/acscatal.6c08669",
+  "url": "https://doi.org/10.1021/acscatal.6c08669",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "Charge Separation",
+   "DFT",
+   "Heterojunctions",
+   "Photocatalysis",
+   "Photoreduction",
+   "Quantum Efficiency",
+   "S-Scheme",
+   "Transient Absorption"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
+  "id": "e22bafd7eb213a7f",
+  "title": "Interfacially Coupled Homogeneous–Heterogeneous Photoredox Cascade Catalysis: A Dual Productive Strategy for Solar Hydrogen and Chemical Synthesis",
+  "authors": [
+   "Atsushi Kobayashi"
+  ],
+  "journal": "Chemistry Letters",
+  "publisher": "Oxford University Press",
+  "published": "2026-12-26",
+  "year": 2026,
+  "doi": "10.1093/chemle/upag256",
+  "url": "https://doi.org/10.1093/chemle/upag256",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photoredox",
+   "Semiconductors",
+   "Solar Hydrogen"
+  ],
+  "relevance_score": 84,
+  "affiliations": [
+   "Tokyo University of Marine Science and Technology"
+  ],
+  "added": "2026-12-28",
+  "issn": "0366-7022"
+ },
+ {
   "id": "c1f1be295d08bede",
   "title": "AI-Assisted ZnS/CuS Nanostructured Biosensors for Early Lung Cancer Biomarker Detection: Material Design, Multimodal Sensing and Translational Perspectives.",
   "authors": [
@@ -366,6 +436,45 @@
   "relevance_score": 69,
   "affiliations": [],
   "added": "2026-12-27",
+  "issn": ""
+ },
+ {
+  "id": "ba921937eacc673f",
+  "title": "Long-Lived Charge-Transfer States in a Bicarbonate-Exfoliated Hydrogen-Bonded Organic Framework for Aqueous CO 2 Photoreduction.",
+  "authors": [
+   "Li WJ",
+   "Wang JW",
+   "Zhao JS",
+   "Hao Y",
+   "Zhao F",
+   "Kupfer S",
+   "Yang J",
+   "Ouyang G."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-26",
+  "year": 2026,
+  "doi": "10.1002/anie-26-24675",
+  "url": "https://doi.org/10.1002/anie-26-24675",
+  "source": "europepmc",
+  "categories": [
+   "CO2 Reduction",
+   "Mechanism & Charge Dynamics",
+   "Machine Learning for Photocatalysis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Data-Driven",
+   "Photocatalysis",
+   "Photoreduction",
+   "Semiconductors",
+   "Simulated Sunlight"
+  ],
+  "relevance_score": 89,
+  "affiliations": [],
+  "added": "2026-12-28",
   "issn": ""
  },
  {
@@ -525,6 +634,38 @@
   "issn": ""
  },
  {
+  "id": "04eee985a837a2a4",
+  "title": "Targeted Photodegradation of Misfolded Proteins via Self-Photosensitization With Molecularly Produced Light.",
+  "authors": [
+   "Wang H",
+   "Gu S",
+   "Yu J",
+   "Yan J",
+   "Zhang J",
+   "Jiang Z",
+   "Shen C",
+   "Yang J",
+   "Ran C."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-26",
+  "year": 2026,
+  "doi": "10.1002/anie-26-23734",
+  "url": "https://doi.org/10.1002/anie-26-23734",
+  "source": "europepmc",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photodegradation"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "fadeeb0b2bd19cfd",
   "title": "Spatially Confined Piezo-Photocatalytic Nanoarchitectures Enabling Integrated Charge Separation-Extraction and Boosted C─C Coupling Toward High-Efficiency Selective Polyethylene Upcycling to Acetic Acid.",
   "authors": [
@@ -679,6 +820,54 @@
   "affiliations": [],
   "added": "2026-12-26",
   "issn": ""
+ },
+ {
+  "id": "90565be1014fad16",
+  "title": "Molecular‐unit‐dependent charge routing in COF –bipyridyl metal complex hybrids for photocatalytic CO 2 reduction",
+  "authors": [
+   "Feifan Zhao",
+   "Weiyuan Luo",
+   "Kaiqiang Xu",
+   "Jianjun Zhang",
+   "Xusheng Zheng",
+   "Feiyan Xu",
+   "Hermenegildo García",
+   "Jiaguo Yu"
+  ],
+  "journal": "InfoMat",
+  "publisher": "Wiley",
+  "published": "2026-12-25",
+  "year": 2026,
+  "doi": "10.1002/inf2.70217",
+  "url": "https://doi.org/10.1002/inf2.70217",
+  "source": "openalex",
+  "categories": [
+   "CO2 Reduction",
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "COFs",
+   "Charge Transfer",
+   "Metal Photocatalysts",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Photoreduction",
+   "ZnO"
+  ],
+  "relevance_score": 92,
+  "affiliations": [
+   "China University of Geosciences",
+   "Shanghai Institute of Technology",
+   "University of Science and Technology of China",
+   "National Synchrotron Radiation Laboratory",
+   "Instituto de Tecnología Química",
+   "Universitat Politècnica de València"
+  ],
+  "added": "2026-12-28",
+  "issn": "2567-3165"
  },
  {
   "id": "7b0353997f3c43b5",
@@ -3038,6 +3227,45 @@
   "relevance_score": 96,
   "affiliations": [],
   "added": "2026-12-24",
+  "issn": ""
+ },
+ {
+  "id": "11d812d282cb3d3f",
+  "title": "Visible-light-driven photodegradation of metronidazole over ZnxNi1-xFe2O4 nanoparticles: Insights into the Z-scheme charge transfer mechanism, kinetics, thermodynamics, and co-photodegradation of metronidazole with diclofenac and carbamazepine.",
+  "authors": [
+   "Safoura Sharafzadeh",
+   "Alireza Nezamzadeh-Ejhieh",
+   "Javad Zolgharnein"
+  ],
+  "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1016/j.saa.2026.129388",
+  "url": "https://doi.org/10.1016/j.saa.2026.129388",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Hydroxyl Radicals",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Photodegradation",
+   "Photogenerated Carriers",
+   "Pollutants",
+   "Radical Chemistry",
+   "Visible Light",
+   "Wastewater",
+   "Z-Scheme"
+  ],
+  "relevance_score": 96,
+  "affiliations": [],
+  "added": "2026-12-28",
   "issn": ""
  },
  {
@@ -9326,6 +9554,50 @@
   ],
   "added": "2026-12-15",
   "issn": "2077-0375"
+ },
+ {
+  "id": "d5a1533ccbdf06b5",
+  "title": "Shining Light on Photocatalysis: Scale-Up and Prospective Life Cycle Assessment of Bio-Based Solar-Driven Acetaldehyde and Hydrogen Production",
+  "authors": [
+   "Inga-Marie Lahrsen",
+   "Paloma Ortiz-Albo",
+   "Marcel Boerrigter",
+   "Maria Mourkou",
+   "Asterios Gavriilidis",
+   "Sadaqat Ali",
+   "Giada Dammacco",
+   "Hiroshi Nishiyama",
+   "Taro Yamada",
+   "Takashi Hisatomi",
+   "Kazunari Domen",
+   "André Bardow",
+   "Eleonora Bargiacchi"
+  ],
+  "journal": "ACS Sustainable Chemistry & Engineering",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.1021/acssuschemeng.6c09065",
+  "url": "https://doi.org/10.1021/acssuschemeng.6c09065",
+  "source": "crossref",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution",
+   "Reactor Engineering & Scale-up",
+   "g-C3N4 & Carbon Materials"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Co-catalysts",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Scale-up",
+   "g-C3N4"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  },
  {
   "id": "d51a9bc6c510d75c",
@@ -25634,6 +25906,39 @@
   "added": "2026-09-18"
  },
  {
+  "id": "8bac5ca44ab69d50",
+  "title": "Interfacial electron coupling in BiOBr/CoFe2O4 drives dual-mode PMS activation and alleviates the light dependence of photocatalysis",
+  "authors": [
+   "Aiwen Wang",
+   "Xiongying Liang",
+   "Tao Wang",
+   "Xi Chen",
+   "Azihar Adil",
+   "Yuhang Qin",
+   "Min Zhang",
+   "Dongmei Liu",
+   "Jun Ma",
+   "Wei Wang"
+  ],
+  "journal": "Chinese Chemical Letters",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.cclet.2026.113852",
+  "url": "https://doi.org/10.1016/j.cclet.2026.113852",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "8b51db84f7de7b0f",
   "title": "Visible-light photocatalytic removal and LC-MS elucidation of pharmaceutical contaminants in wastewater using UiO-66(Zr/Ce)/pCNNT composites",
   "authors": [
@@ -28084,6 +28389,34 @@
   "issn": ""
  },
  {
+  "id": "3d8f26e078abd3d9",
+  "title": "Round-the-clock uranium separation and extraction by synergistic photocatalysis, memory-catalysis, and piezocatalysis on an energy-adaptive catalyst",
+  "authors": [
+   "Tao Cai",
+   "Ruiyan Zhu",
+   "Zhenzhen Teng",
+   "Wen Su",
+   "Qingyi Zeng"
+  ],
+  "journal": "Separation and Purification Technology",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.seppur.2026.141440",
+  "url": "https://doi.org/10.1016/j.seppur.2026.141440",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "3d2104ffeb943116",
   "title": "Microstructure–defect–polarization coupling in dye-selective piezo–photocatalysis of an entropy-engineered tungsten bronze high-entropy oxide",
   "authors": [
@@ -28288,6 +28621,36 @@
   "relevance_score": 76,
   "affiliations": [],
   "added": "2026-09-23"
+ },
+ {
+  "id": "3a9086750ee2da9f",
+  "title": "Nb-Doped Bi4Ti3O12 Nanosheets for Enhanced Piezo-Photocatalysis: Performance and Mechanism",
+  "authors": [
+   "Wang Puhui",
+   "Zhang Huiying",
+   "Hu Zhiwen",
+   "Li Ping",
+   "Bao Qifu",
+   "Dong Weixia"
+  ],
+  "journal": "Journal of Alloys and Compounds",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.jallcom.2026.193246",
+  "url": "https://doi.org/10.1016/j.jallcom.2026.193246",
+  "source": "crossref",
+  "categories": [
+   "2D Materials"
+  ],
+  "tags": [
+   "Nanosheets",
+   "Photocatalysis"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  },
  {
   "id": "3a1541fe292fc6f9",

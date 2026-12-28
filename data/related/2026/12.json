@@ -1,5 +1,30 @@
 [
  {
+  "id": "8186636c1e84cd11",
+  "title": "Toughening and Sustainability Enhancement of Poly(lactic acid) via Melt Blending–Induced In Situ Polymerization of α‐Lipoic Acid",
+  "authors": [
+   "Yeojin Jeon, Jin Seong Kim, Min-Seo Kim, Dieu Minh Ngo, Hyun Min Jung, Beom-Gon Cho, Giyoung Shin, Chungryong Choi"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-26",
+  "year": 2026,
+  "doi": "10.1002/smll.77423",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77423?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": "1613-6810"
+ },
+ {
   "id": "d18fd2a295f8ed17",
   "title": "Plasma Treatment on 1D Tungsten Disulfide Carbon Core–Shell Composites for Improved Performance in the Hydrogen Evolution Reaction",
   "authors": [
@@ -2190,6 +2215,38 @@
   "issn": ""
  },
  {
+  "id": "75b4ba6e913c622f",
+  "title": "Coordination-Engineered Mn-O3 Single-Atom Sites on CeO2 Enable Ultralow-Overpotential and Durable Chlorine Evolution",
+  "authors": [
+   "Kai Ma",
+   "Chang Zhang",
+   "Shiteng Tan",
+   "Mengni Zhang",
+   "Ruikun Wang",
+   "Zhengyang Gao",
+   "Chenliang Ye",
+   "Weijie Yang"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.apcatb.2026.127973",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127973",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "6fedaa54f69bb4e5",
   "title": "Temperature-regulated defect engineering of Ni-incorporated WOx nanowires for efficient alkaline hydrogen evolution",
   "authors": [
@@ -2475,5 +2532,34 @@
   ],
   "added": "2026-12-02",
   "issn": "0169-4332"
+ },
+ {
+  "id": "091ee32b532f2c8a",
+  "title": "Structural Curvature Enhances Nanoconfinement-Mediated Electron-Transfer-Dominated Peroxydisulfate Activation at Zn Single-Atom Sites",
+  "authors": [
+   "Yalei Zhou",
+   "Tianhui Zhao",
+   "Zhi Tang",
+   "Xiaoli Zhao",
+   "Fengchang Wu"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.apcatb.2026.127955",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127955",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  }
 ]

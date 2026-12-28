@@ -88,5 +88,38 @@
   "affiliations": [],
   "added": "2026-10-27",
   "issn": ""
+ },
+ {
+  "id": "a3b865055f895328",
+  "title": "Carbon nitride with grafted molecular as electron acceptor and active site to achieve efficient photo-activated peroxymonosulfate for organic pollutants removal",
+  "authors": [
+   "Ling Li",
+   "Hao Zeng",
+   "Rongdi Tang",
+   "Zhanpeng Zhou",
+   "Sheng Xiong",
+   "Wenbo Li",
+   "Ying Huang",
+   "Yaocheng Deng"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2024-05-01",
+  "year": 2024,
+  "doi": "10.1016/j.apcatb.2024.123693",
+  "url": "https://doi.org/10.1016/j.apcatb.2024.123693",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Pollutants",
+   "Related"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  }
 ]

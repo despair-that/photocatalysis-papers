@@ -25,5 +25,37 @@
   "affiliations": [],
   "added": "2026-12-15",
   "issn": ""
+ },
+ {
+  "id": "9aa2eab1dbafadca",
+  "title": "Interlayer hydrogen migration between Mo- and S-edges: an overlooked pathway enabling cooperative m-Cresol hydrodeoxygenation on 2H-MoS2",
+  "authors": [
+   "Yun-Jie Li",
+   "Lin-Xin Wang",
+   "Xue Su",
+   "Ting-Sheng Chen",
+   "Wen-Ying Li",
+   "Zheng-Qing Huang",
+   "Chun-Ran Chang",
+   "Zhen-Yi Du"
+  ],
+  "journal": "Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.jcat.2026.117378",
+  "url": "https://doi.org/10.1016/j.jcat.2026.117378",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "MoS2",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  }
 ]

@@ -918,6 +918,45 @@
   "issn": ""
  },
  {
+  "id": "200f662549b6f831",
+  "title": "Schottky-barrier-free plasmonic TiN-engineered MoS2/PCN-224 heterostructures for efficient photoelectrochemical water splitting",
+  "authors": [
+   "Asad Ali",
+   "Farhana Akbar Mangrio",
+   "Ammar Bin Yousaf",
+   "Sawera Akbar Mangrio",
+   "Ikram Ullah",
+   "Lixin Zhu",
+   "Xiaoliang Xu",
+   "Yongbo Song"
+  ],
+  "journal": "Journal of Environmental Chemical Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jece.2026.126363",
+  "url": "https://doi.org/10.1016/j.jece.2026.126363",
+  "source": "crossref",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Plasmonic Photocatalysis",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterostructures",
+   "MoS2",
+   "Photoelectrochemistry",
+   "Plasmonics",
+   "Water Splitting"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "1beda9fef6026bd5",
   "title": "Explainable machine learning-based prediction of photocatalytic degradation kinetics of organic dyes using semiconductor photocatalysts: uncertainty quantification and external generalizability assessment",
   "authors": [
@@ -979,6 +1018,36 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-11-29",
+  "issn": ""
+ },
+ {
+  "id": "1882489721af107d",
+  "title": "Hyperbranched hollow PdCu nanoarchitectures: Green one-step aqueous fabrication and plasmon-enhanced selective photocatalytic oxidation of 4-hydroxybenzyl alcohol",
+  "authors": [
+   "Haili Zhao",
+   "Tianyu Gao",
+   "Mingzhu Zhang",
+   "Nan Wang",
+   "Chenchen Zhao",
+   "Weiwei Lu",
+   "Kaisheng Yao"
+  ],
+  "journal": "Surfaces and Interfaces",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.surfin.2026.111723",
+  "url": "https://doi.org/10.1016/j.surfin.2026.111723",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-28",
   "issn": ""
  },
  {

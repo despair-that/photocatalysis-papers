@@ -287,6 +287,40 @@
   "issn": ""
  },
  {
+  "id": "2868456a98827e05",
+  "title": "Unraveling the adsorption and degradation pathways of reactive blue 19 over ZSM-5@g-C3N4 hybrid nanomaterials",
+  "authors": [
+   "Sandrale Grace Mokue Mafo",
+   "Dave Sanchez Mouafo Dongmo",
+   "Thierry Verlaine Enopa Ngame",
+   "Frank Dorinel Solefack Feudjio",
+   "Aurelien Bopda",
+   "Donald Raoul Tchuifon Tchuifon",
+   "Zaher Mundher Yaseen",
+   "Ahmad Hosseini-Bandegharaei",
+   "Suliphuldevara Matada Basavarajaiah",
+   "Cyrille Ghislain Fotsop"
+  ],
+  "journal": "Journal of Hazardous Materials Advances",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.hazadv.2026.101888",
+  "url": "https://doi.org/10.1016/j.hazadv.2026.101888",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "196c52a58c616595",
   "title": "Coal-derived porous carbon supports with Fe-associated interface enable efficient Pt utilization for high-performance alkaline hydrogen evolution",
   "authors": [

@@ -690,6 +690,41 @@
   "issn": "0974-1496"
  },
  {
+  "id": "e60bf1c964807c92",
+  "title": "Ni-induced electronic structure engineering in spinel Cu1−xNixCo2O4: Experimental and DFT insights for enhanced visible-light photocatalysis",
+  "authors": [
+   "Saleha Akbar",
+   "Ismat Bibi",
+   "Ghulam Mustafa",
+   "Kainat Ajmal",
+   "Amir Ghafoor",
+   "Qasim Raza",
+   "Sooman Lim",
+   "Maymounah N. Alharthi",
+   "Arif Nazir",
+   "Munawar Iqbal"
+  ],
+  "journal": "Inorganic Chemistry Communications",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.inoche.2026.117984",
+  "url": "https://doi.org/10.1016/j.inoche.2026.117984",
+  "source": "crossref",
+  "categories": [
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 75,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "e5fa75282efdf335",
   "title": "Enhanced UV-photocatalytic removal of low concentration malachite green oxalate utilizing zinc oxide/ clinoptilolite zeolite nanocomposite in acidic solution: mechanism and kinetic study",
   "authors": [
@@ -2764,6 +2799,41 @@
   "issn": ""
  },
  {
+  "id": "8643a210ca882329",
+  "title": "Structural, optical, dielectric, and interfacial charge-transfer characteristics of hierarchical BiFeO3 perovskite for visible-light photocatalysis",
+  "authors": [
+   "Khaled Derkaoui",
+   "Khaled O. Sebakhy",
+   "Amal Elfiad",
+   "Khadidja Boukhouidem",
+   "Afaf Brik",
+   "Yamina Mebdoua",
+   "Mustapha El Hariri El Nokab",
+   "Ahmed Abd El-Fattah",
+   "Toufik Hadjersi",
+   "Ismail Bencherifa"
+  ],
+  "journal": "Ceramics International",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ceramint.2026.155977",
+  "url": "https://doi.org/10.1016/j.ceramint.2026.155977",
+  "source": "crossref",
+  "categories": [
+   "Perovskites"
+  ],
+  "tags": [
+   "Perovskites",
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 69,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "855e36a5d42296f1",
   "title": "Integration of a radical into a stable metal–dipyrazolate framework for selective photocatalytic CO 2 reduction to C 2 H 4",
   "authors": [
@@ -3083,6 +3153,37 @@
   ],
   "added": "2026-12-11",
   "issn": "1466-8033"
+ },
+ {
+  "id": "780688f389597566",
+  "title": "Retraction notice to \"Tailoring the photocatalytic activity of novel magnetically separable ZnFe12O19-chitosan bionanocomposites: A green preparation, structural characterization and comparative study\" [International Journal of Hydrogen Energy 48 (2023) 37286-37301]",
+  "authors": [
+   "Zahra Khalaj Amirhosseini",
+   "Rozita Monsef",
+   "Seyed Amirhossein Ehsanizadeh",
+   "Waleed Khaled Younis Albahadly",
+   "Hasan Sh Majdi",
+   "Ahmed Ali Amir",
+   "Ashour H. Dawood",
+   "Masoud Salavati-Niasari"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159165",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159165",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  },
  {
   "id": "76384d1681753337",
@@ -3545,6 +3646,36 @@
   ],
   "added": "2026-12-15",
   "issn": "1463-9076"
+ },
+ {
+  "id": "69caa2cb9ffc024c",
+  "title": "Ce3+-assisted in situ etching-transformation of MIL-125-NH2 into hierarchically porous CeTiOx with tunable defects for enhanced visible-light photocatalytic oxygen activation",
+  "authors": [
+   "Baolin Yan",
+   "Yi'an Peng",
+   "Huaize Han",
+   "Shiyan An",
+   "Jianxiang Yu",
+   "Yuhua Dai"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.185367",
+  "url": "https://doi.org/10.1016/j.cej.2026.185367",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Visible Light"
+  ],
+  "relevance_score": 66,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
  },
  {
   "id": "658c4280589b3990",

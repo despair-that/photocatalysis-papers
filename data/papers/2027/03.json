@@ -1,5 +1,36 @@
 [
  {
+  "id": "fdea3fd3d45d0fa8",
+  "title": "Piezo-Photocatalysis in perovskite ferroelectrics: Materials classification, performance improvement and catalytic applications",
+  "authors": [
+   "Aoyang Zhu",
+   "Yifan Liu",
+   "Xi Zhang",
+   "Chenyi Ye",
+   "Shiyang Lu",
+   "Hongchang Ma",
+   "Wenchao Liu"
+  ],
+  "journal": "Separation and Purification Technology",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.seppur.2026.141441",
+  "url": "https://doi.org/10.1016/j.seppur.2026.141441",
+  "source": "crossref",
+  "categories": [
+   "Perovskites"
+  ],
+  "tags": [
+   "Perovskites",
+   "Photocatalysis"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "f1c129f8d20999a1",
   "title": "Mechanistic insights into S-scheme PCN/Nb2O5 photocatalysts via heterojunction dual-site kinetic modeling of pharmaceutical degradation",
   "authors": [

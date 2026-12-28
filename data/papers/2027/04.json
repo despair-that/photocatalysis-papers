@@ -99,6 +99,35 @@
   "issn": ""
  },
  {
+  "id": "99a9541e653a15af",
+  "title": "Polyelectrolyte-based artificial light-harvesting system with two-step sequential FRET for aqueous photocatalytic thiol-ene cross-coupling",
+  "authors": [
+   "Shengsheng Yu",
+   "Gang-Qiang Sun",
+   "Jian Zhu",
+   "Yu Fu",
+   "Ling-Bao Xing"
+  ],
+  "journal": "Dyes and Pigments",
+  "publisher": "Elsevier BV",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.dyepig.2026.114468",
+  "url": "https://doi.org/10.1016/j.dyepig.2026.114468",
+  "source": "crossref",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Cross-Coupling",
+   "Photocatalysis"
+  ],
+  "relevance_score": 52,
+  "affiliations": [],
+  "added": "2026-12-28",
+  "issn": ""
+ },
+ {
   "id": "6e1700f67a4e88f4",
   "title": "Annealing-controlled defect crystallinity engineering in a high-entropy spinel oxide for visible-light photocatalysis",
   "authors": [
