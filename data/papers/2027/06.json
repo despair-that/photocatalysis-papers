@@ -144,6 +144,39 @@
   "issn": ""
  },
  {
+  "id": "17545b61c90ba8f3",
+  "title": "Coupling axial dual-channel charge transfer with dual reduction sites for efficient photocatalytic hydrogen evolution",
+  "authors": [
+   "Xuan Miao",
+   "Fan Zhang",
+   "Yongheng Wang",
+   "Songquan Li",
+   "Fan Jiao",
+   "Wanying Xie",
+   "Peng Zhang"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2027-06-01",
+  "year": 2027,
+  "doi": "10.1016/j.apcatb.2026.127978",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127978",
+  "source": "crossref",
+  "categories": [
+   "Hydrogen Evolution",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-29",
+  "issn": ""
+ },
+ {
   "id": "0a7452477de537fe",
   "title": "Enhanced tetracycline removal from aqueous solution with low energy consumption using photocatalytic and adsorptive nanocomposite",
   "authors": [

@@ -57419,6 +57419,34 @@
   "added": "2026-07-24"
  },
  {
+  "id": "ec63be6356492c75",
+  "title": "Performance Evaluation of Photocatalytic Fuel Cells in Pollutant Removal and Electricity Generation: A Review",
+  "authors": [
+   "B. Ayati",
+   "M. Mohsenzadeh"
+  ],
+  "journal": "International Journal of Electrochemistry",
+  "publisher": "Wiley",
+  "published": "2026-01-01",
+  "year": 2026,
+  "doi": "10.1155/ijel/5708323",
+  "url": "https://doi.org/10.1155/ijel/5708323",
+  "source": "crossref",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Photocatalysis",
+   "Pollutants",
+   "Wastewater"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-29",
+  "issn": ""
+ },
+ {
   "id": "ec119b57995784c8",
   "title": "Photoelectrochemical and Photocatalytic Behavior of TiO2 Modified with Salicylic Acid Derivatives: The Role of Ligand Redox Stability in Hydrogen Production",
   "authors": [

@@ -3797,6 +3797,40 @@
   "added": "2026-08-20"
  },
  {
+  "id": "59a53fb1c7bbf417",
+  "title": "The effect of the morphology on optical, photocatalytic and electrocatalytic properties of CuO nanostructures",
+  "authors": [
+   "Muhammad Javed",
+   "Alamgir Khan",
+   "Jamal Shah",
+   "Aseel Smerat",
+   "Abduvali Sottarov",
+   "Dilmurod Turaev"
+  ],
+  "journal": "Next Energy",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxener.2026.101315",
+  "url": "https://doi.org/10.1016/j.nxener.2026.101315",
+  "source": "doaj",
+  "categories": [
+   "Electrochemical Characterization",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Charge Transfer",
+   "Photocatalysis",
+   "Tafel",
+   "Visible Light"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-29",
+  "issn": ""
+ },
+ {
   "id": "586a9fae290e2f87",
   "title": "Built-in electric field-driven charge separation in an MXene@TiO2/PdTCPP-HOF S-scheme heterojunction for photocatalytic hydrogen evolution",
   "authors": [
