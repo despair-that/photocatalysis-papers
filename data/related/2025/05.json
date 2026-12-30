@@ -231,6 +231,36 @@
   "issn": ""
  },
  {
+  "id": "adc6bf94dde576e5",
+  "title": "Tailoring a local acidic microenvironment on amorphous NiMoB catalyst to boost alkaline and neutral hydrogen evolution reactions",
+  "authors": [
+   "Rui Zhao",
+   "Chunyang Zhang",
+   "Liting Wei",
+   "Daixing Wei",
+   "Jinzhan Su",
+   "Liejin Guo"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2025-05-01",
+  "year": 2025,
+  "doi": "10.1016/j.apcatb.2024.124928",
+  "url": "https://doi.org/10.1016/j.apcatb.2024.124928",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "03136d8b354e5742",
   "title": "Asymmetric high-coordination Co-NSP single-atom catalysts with tailored d-p-orbital electron structure for efficient bifunctional catalyst of rechargeable Zn-air battery cathodes",
   "authors": [

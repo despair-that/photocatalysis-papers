@@ -34,6 +34,48 @@
   "issn": ""
  },
  {
+  "id": "09e444fb155a2ab2",
+  "title": "Photothermal-Enhanced Photocatalytic Hydrogen Evolution: A Review of Materials, Design Strategies, and Mechanistic Insights.",
+  "authors": [
+   "Hengqi Zhao",
+   "Jiaming Fan",
+   "Yuxi Xie",
+   "Shitong Wang",
+   "Wenping Li",
+   "Junying Zhang"
+  ],
+  "journal": "ChemSusChem",
+  "publisher": "",
+  "published": "2027-01-14",
+  "year": 2027,
+  "doi": "10.1002/cssc.71330",
+  "url": "https://doi.org/10.1002/cssc.71330",
+  "source": "pubmed",
+  "categories": [
+   "Hydrogen Evolution",
+   "Water Splitting",
+   "Mechanism & Charge Dynamics",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Charge Transfer",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Scale-up",
+   "Semiconductors",
+   "Water Splitting"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "a9ab9e58f592afce",
   "title": "Radical-mediated C-C and C-N Bond Construction via Photocatalysis and Electrosynthesis",
   "authors": [
@@ -146,6 +188,39 @@
   "relevance_score": 58,
   "affiliations": [],
   "added": "2026-10-03",
+  "issn": ""
+ },
+ {
+  "id": "f7dca5feca4ba717",
+  "title": "Synergistic regulation of photocatalytic hydrogen evolution over Cd0.6Zn0.4S by sulfur vacancies and the NiSe cocatalyst",
+  "authors": [
+   "Ya-Zi Wang",
+   "Meng-Jiao Xu",
+   "Zhe-Yuan Fan",
+   "Yi-Qiao Wang",
+   "Yu-Xiu Wang",
+   "Yu-Lei Xie",
+   "Chun-Hua Yang"
+  ],
+  "journal": "Materials Today Chemistry",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.mtchem.2026.104267",
+  "url": "https://doi.org/10.1016/j.mtchem.2026.104267",
+  "source": "semanticscholar",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 76,
+  "affiliations": [],
+  "added": "2026-12-30",
   "issn": ""
  },
  {
@@ -1100,6 +1175,43 @@
   "relevance_score": 61,
   "affiliations": [],
   "added": "2026-12-20",
+  "issn": ""
+ },
+ {
+  "id": "d6823af9e92f6a23",
+  "title": "Phase transition-driven enhancement of photocatalytic and antibacterial performance in Eu, Zr co-doped BiFeO",
+  "authors": [
+   "Amit Kumar",
+   "Ganesh Kumar Maurya",
+   "Ajeet Singh",
+   "Sandeep Kumar Chauhan",
+   "Shiva Kant",
+   "Bani Mahanti",
+   "Sandeep Kumar Singh Patel"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104350",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104350",
+  "source": "doaj",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Doping",
+   "Dye Degradation",
+   "Oxygen Vacancies",
+   "Photocatalysis",
+   "ROS",
+   "Visible Light"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-30",
   "issn": ""
  },
  {
@@ -2238,6 +2350,41 @@
   "issn": "2058-9883"
  },
  {
+  "id": "a03529b7bd65f318",
+  "title": "Fluoride counterion engineering of ionic covalent organic frameworks for efficient photocatalytic hydrogen peroxide production",
+  "authors": [
+   "Yan-Peng Wu",
+   "Wen-Qing Liu",
+   "Ya-Nan Liu",
+   "Yuan Wang",
+   "Jun-Chao Dong",
+   "Yong-Yan Deng",
+   "Yong-Yong Cao",
+   "Xiao-Qin Zou",
+   "Ling-Chang Jiang"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.185528",
+  "url": "https://doi.org/10.1016/j.cej.2026.185528",
+  "source": "semanticscholar",
+  "categories": [
+   "Solar Fuels",
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "COFs",
+   "H2O2 Production",
+   "Photocatalysis"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "9fb4b85c8c90faae",
   "title": "Synthesis of dysprosium-metal organic frameworks and their photocatalytic application for hydrogen production optimized via response surface methodology (Box-Behnken Design)",
   "authors": [
@@ -2337,6 +2484,41 @@
   ],
   "added": "2026-12-04",
   "issn": "2052-4110"
+ },
+ {
+  "id": "963e3807f543c899",
+  "title": "Halogen engineering of heterocluster metal-organic frameworks for efficient overall CO2 photoreduction with water",
+  "authors": [
+   "Tao Ma",
+   "Jian-Peng Dong",
+   "Fan Yang",
+   "Xin-Ran Huang",
+   "Meng-Jiao Liu",
+   "Jia-Yin Zhang",
+   "Lin-Jing Wu",
+   "Qi Liu",
+   "Li-Ya Wang",
+   "Bo Li"
+  ],
+  "journal": "Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.jcat.2026.117305",
+  "url": "https://doi.org/10.1016/j.jcat.2026.117305",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction",
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "MOFs",
+   "Photoreduction"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
  },
  {
   "id": "96279bb0d0ff28cf",
@@ -3797,6 +3979,37 @@
   "added": "2026-08-20"
  },
  {
+  "id": "5cb2ab7669b62b7c",
+  "title": "Visible-light-mediated multicomponent thioesterification of cyclopropenes via tandem ring opening of cyclopropyl radicals",
+  "authors": [
+   "Sourabh Biswas",
+   "Sumit Garai",
+   "Vinjamuri Srinivasu",
+   "Palasetty Chandu",
+   "Manasi Mallick",
+   "Sureshkumar Devarajulu"
+  ],
+  "journal": "Chemical Communications",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cc06953c",
+  "url": "https://doi.org/10.1039/d6cc06953c",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": "1359-7345"
+ },
+ {
   "id": "59a53fb1c7bbf417",
   "title": "The effect of the morphology on optical, photocatalytic and electrocatalytic properties of CuO nanostructures",
   "authors": [
@@ -4169,6 +4382,35 @@
   "issn": ""
  },
  {
+  "id": "4ab52fc6199ebb4d",
+  "title": "A Photocatalytic Pathway for Pollutant Degradation: Mechanistic Insights.",
+  "authors": [
+   "Tran van Khanh",
+   "Nguyen Manh Truong",
+   "Huynh Kim Phung",
+   "Le Phuong Long"
+  ],
+  "journal": "Water environment research : a research publication of the Water Environment Federation",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/wer.70742",
+  "url": "https://doi.org/10.1002/wer.70742",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photodegradation",
+   "Pollutants"
+  ],
+  "relevance_score": 74,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "46454c95cbc1473a",
   "title": "Modular synthesis of δ-keto esters via synergistic photoredox/NHC-catalyzed three-component 1,2-alkylacylation of alkenes",
   "authors": [
@@ -4366,6 +4608,41 @@
   "affiliations": [],
   "added": "2026-12-16",
   "issn": "1477-9226"
+ },
+ {
+  "id": "3e216bd9674d1015",
+  "title": "One-Step In-Situ Construction of a Multifunctional CuIn5S8/SnIn4S8 S-Scheme Heterojunction for Enhanced Photocatalytic Hydrogen Evolution and Wastewater Purification",
+  "authors": [
+   "Run-Zhi Wang",
+   "Zhi-Jun Li",
+   "Wen-Kai Yang",
+   "Yan-Bo Wang",
+   "Ming-Rui Yang",
+   "Li-Li Sui"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159275",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159275",
+  "source": "semanticscholar",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Hydrogen Evolution",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "S-Scheme",
+   "Wastewater"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
  },
  {
   "id": "3d253a75ab6a535e",
@@ -4967,6 +5244,35 @@
   "issn": "1109-4028"
  },
  {
+  "id": "20397e58917c8b50",
+  "title": "Synergistic plasmonic and semiconductor effects in Ag-ZnO nanocomposites for visible-light photocatalysis",
+  "authors": [
+   "Ali Alsalme"
+  ],
+  "journal": "Journal of the Indian Chemical Society",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.jics.2026.103334",
+  "url": "https://doi.org/10.1016/j.jics.2026.103334",
+  "source": "crossref",
+  "categories": [
+   "Plasmonic Photocatalysis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Plasmonics",
+   "Semiconductors",
+   "Visible Light",
+   "ZnO"
+  ],
+  "relevance_score": 93,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "2000da8b668d9bdc",
   "title": "Enhanced BiVO₄ photocatalysis by g-C₃N₄ for sustainable microalgal control: ROS photoproduction and inactivation of",
   "authors": [
@@ -5139,6 +5445,34 @@
   "affiliations": [],
   "added": "2026-12-24",
   "issn": ""
+ },
+ {
+  "id": "145863bc9b6efdd0",
+  "title": "Defluorination, Detection, and Quantification of PFAS using Photocatalyst-loaded Cellulose Paper Strip",
+  "authors": [
+   "Jordan Chong",
+   "Muhammad Shamim Al Mamun",
+   "Mohammad Rashed Khan"
+  ],
+  "journal": "The Analyst",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6an01094f",
+  "url": "https://doi.org/10.1039/d6an01094f",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "University of Nevada, Reno"
+  ],
+  "added": "2026-12-30",
+  "issn": "0003-2654"
  },
  {
   "id": "13bc5d5c77773418",

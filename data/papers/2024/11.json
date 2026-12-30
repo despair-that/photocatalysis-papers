@@ -47057,6 +47057,43 @@
   "added": "2026-07-26"
  },
  {
+  "id": "3ec12ff0b242d369",
+  "title": "Au-Cu dual-single-atom sites on Bi2WO6 with oxygen vacancy for CO2 photoreduction towards multicarbon products",
+  "authors": [
+   "Bo Liu",
+   "Miao Cheng",
+   "Chunyang Zhang",
+   "Yitao Si",
+   "Jiancheng Zhou",
+   "Yuqi Ren",
+   "Jie Guan",
+   "Lunbo Duan",
+   "Maochang Liu",
+   "Dengwei Jing",
+   "Naixu Li"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2024-11-01",
+  "year": 2024,
+  "doi": "10.1016/j.apcatb.2024.124263",
+  "url": "https://doi.org/10.1016/j.apcatb.2024.124263",
+  "source": "crossref",
+  "categories": [
+   "CO2 Reduction",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Photoreduction",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "3d2d3df3e7e092f0",
   "title": "Recent developments in carbon nitride for enhanced photocatalytic carbon dioxide reduction: A review",
   "authors": [

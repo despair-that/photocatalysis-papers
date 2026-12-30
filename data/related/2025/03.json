@@ -125,6 +125,47 @@
   "issn": ""
  },
  {
+  "id": "6f9b40f11cb3765a",
+  "title": "Enhanced solar-driven CO2 conversion: The role of Yb-doped CuInS2 quantum dots on g-C3N4 nanosheets",
+  "authors": [
+   "Fanghe Zhou",
+   "Wenhao Li",
+   "Jiang Wu",
+   "Wu Yang",
+   "Yijing Sun",
+   "Hao Zhou",
+   "Tao Jia",
+   "Yang Ling",
+   "Ping He",
+   "Weiguo Pan",
+   "Qunzhi Zhu",
+   "Daolei Wang",
+   "Jia Lin",
+   "Qizhen Liu"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2025-03-01",
+  "year": 2025,
+  "doi": "10.1016/j.apcatb.2024.124716",
+  "url": "https://doi.org/10.1016/j.apcatb.2024.124716",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Nanosheets",
+   "Quantum Dots",
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "31cf0597b088129d",
   "title": "Oxygen vacancy-mediated high-entropy oxide electrocatalysts for efficient oxygen evolution reaction",
   "authors": [

@@ -1,5 +1,84 @@
 [
  {
+  "id": "a5c22e6720b92519",
+  "title": "Bimetallic NiCo Nanoparticle‐Decorated Polyimide Covalent Organic Frameworks for Efficient Oxygen Evolution: DFT Insights and Machine Learning Validation",
+  "authors": [
+   "Chandrasekaran Pitchai, Ting-Yu Lo, Manik Chandra Sil, Utkarsh Kumar, Heng-Jui Liu, Hung-Chung Li, Chih-Ming Chen"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1002/smll.77448",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77448?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "COFs",
+   "DFT",
+   "Machine Learning",
+   "NiCo",
+   "Oxygen Evolution",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": "1613-6810"
+ },
+ {
+  "id": "94919ef7c6875220",
+  "title": "Chrysanthemum Morifolium–Derived Nanovesicles Reduce Lactate‐Associated Histone Lactylation and Modulate Microglia‐Mediated Neuroinflammation in Sepsis‐Associated Encephalopathy",
+  "authors": [
+   "Kaiqiang Li, Xuling Luo, Xiaoting Zhang, Chengwen He, Wei Xu, Aibo Xu, Shushan Hua, Liping Wang, Liang Ma, Ke Hao, Youmin Ying, Zhen Wang"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1002/advs.78330",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78330?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Lactic Acid",
+   "Related"
+  ],
+  "relevance_score": 22,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": "2198-3844"
+ },
+ {
+  "id": "6333f9dba0892a6d",
+  "title": "Chloride Ion‐Mediated Oxygen Vacancies in Molten Salt‐Derived MnCo2O4 for Boosted Performance in Supercapacitors",
+  "authors": [
+   "Zhe Zhang, Yi-Jie Gu, Wei Wen, Zhizhen Ye, Jin-Ming Wu"
+  ],
+  "journal": "Small",
+  "publisher": "Wiley",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1002/smll.77434",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77434?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Oxygen Vacancies",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": "1613-6810"
+ },
+ {
   "id": "8186636c1e84cd11",
   "title": "Toughening and Sustainability Enhancement of Poly(lactic acid) via Melt Blending–Induced In Situ Polymerization of α‐Lipoic Acid",
   "authors": [

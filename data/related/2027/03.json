@@ -27,6 +27,38 @@
   "issn": ""
  },
  {
+  "id": "be60f582170fad2b",
+  "title": "Transition metal-decorated graphene quantum dots for single-atom catalysis: A combined theoretical study",
+  "authors": [
+   "Lara Goncebat",
+   "Rodrigo Echeveste",
+   "Matías Gerard",
+   "Frederik Tielens",
+   "Gustavo Belletti",
+   "Paola Quaino"
+  ],
+  "journal": "Journal of Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.jcat.2026.117368",
+  "url": "https://doi.org/10.1016/j.jcat.2026.117368",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Graphene",
+   "Quantum Dots",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-30",
+  "issn": ""
+ },
+ {
   "id": "9aa2eab1dbafadca",
   "title": "Interlayer hydrogen migration between Mo- and S-edges: an overlooked pathway enabling cooperative m-Cresol hydrodeoxygenation on 2H-MoS2",
   "authors": [
