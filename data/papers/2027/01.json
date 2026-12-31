@@ -191,6 +191,40 @@
   "issn": ""
  },
  {
+  "id": "f80c144eea0f2658",
+  "title": "Enhanced HMF Photoelectro-oxidation Mediated Green Hydrogen Production by CdS Decorated α-Fe2O3 Catalyst",
+  "authors": [
+   "Soumita Sarkar",
+   "Soumalya Banerjee",
+   "Afsar Ali",
+   "Astam K. Patra"
+  ],
+  "journal": "Nanoscale Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6na01029f",
+  "url": "https://doi.org/10.1039/d6na01029f",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Semiconductor Materials",
+   "Hydrogen Evolution",
+   "Water Splitting"
+  ],
+  "tags": [
+   "CdS",
+   "Hydrogen Production",
+   "Oxygen Evolution",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": "2516-0230"
+ },
+ {
   "id": "f7dca5feca4ba717",
   "title": "Synergistic regulation of photocatalytic hydrogen evolution over Cd0.6Zn0.4S by sulfur vacancies and the NiSe cocatalyst",
   "authors": [
@@ -1752,6 +1786,37 @@
   "issn": "2040-3364"
  },
  {
+  "id": "bf47256ebdfc1a29",
+  "title": "The Introduction of a Boron Schiff Base (BOSCHIBA) as a Photocatalyst for the Generation of Oxygen-Centered Radicals and Application to the Synthesis of Cephalosporolides F, H and Muscarine",
+  "authors": [
+   "Leonardo Xochicale-Santana",
+   "Fernando Sartillo-Piscil",
+   "Brayan A Contreras-Jerónimo",
+   "Bernardo A. Frontana-Uribe",
+   "Blanca Margarita Muñoz Flores",
+   "Victor Jimenez"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qo01672c",
+  "url": "https://doi.org/10.1039/d6qo01672c",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoredox",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 71,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": "2052-4110"
+ },
+ {
   "id": "be40695ff1c6cee2",
   "title": "Solvothermal synthesis of Al₂O₃/NiS₂/CuS nanocomposites: Phase structure, visible-light photocatalysis and aqueous electrochemical performance",
   "authors": [
@@ -2584,6 +2649,38 @@
   ],
   "added": "2026-12-10",
   "issn": "2633-5409"
+ },
+ {
+  "id": "9309b5e126f1748b",
+  "title": "Ultrasound-intensified sulfate processing of ilmenite ore for the synthesis of anatase TiO₂ photocatalyst and its application in the photocatalytic degradation of methylene blue and methyl orange",
+  "authors": [
+   "Mohammad Sadegh Moradi",
+   "Amin Alamdari",
+   "Maryam Yaldagard"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104379",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104379",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "Dye Degradation",
+   "Photocatalysis",
+   "TiO2",
+   "Wastewater"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": ""
  },
  {
   "id": "91d520d3a1239d86",
@@ -3885,6 +3982,48 @@
   "affiliations": [],
   "added": "2026-12-09",
   "issn": "2050-7496"
+ },
+ {
+  "id": "635f1cf07a2ddd70",
+  "title": "Enhanced visible-light photocatalytic degradation for minimizing dye pollution using an optimized reusable cobalt phthalocyanine–sensitized titania–geopolymer integrated system",
+  "authors": [
+   "Eiza D. Shimizu",
+   "Renee L. Ordoña",
+   "Brenth John F. Infante",
+   "Aldrin P. Bonto",
+   "Francis M. Dela Rosa",
+   "Christian Gabriel V. Seagan",
+   "Krongthong Kamonsuangkasem",
+   "Chomphunuch Songsiriritthigul",
+   "Phakkhananan Pakawanit",
+   "Derrick Ethelbhert C. Yu"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104382",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104382",
+  "source": "doaj",
+  "categories": [
+   "Semiconductor Materials",
+   "Pollutant Degradation",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Immobilization",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Recyclability",
+   "TiO2",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": ""
  },
  {
   "id": "62dd67eea118b03e",

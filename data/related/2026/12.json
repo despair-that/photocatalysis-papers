@@ -1,5 +1,72 @@
 [
  {
+  "id": "f112f9fca1e62191",
+  "title": "Interfacial Vacancy-Electron Coupling Drives Unidirectional Reactive Oxygen Species Catalysis in CeO 2 /Al 2 O 3 Heterojunctions for Antibacterial Activity.",
+  "authors": [
+   "Wang T",
+   "Wang Y",
+   "Tang W",
+   "Ma J",
+   "Xu Y",
+   "Bian F",
+   "Liu T",
+   "Xie Y",
+   "Tu C",
+   "Lin J",
+   "Fu C",
+   "Gu F",
+   "Chu G",
+   "Zhang J."
+  ],
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "publisher": "",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.1002/advs.79496",
+  "url": "https://doi.org/10.1002/advs.79496",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Hydroxyl Radicals",
+   "Oxygen Vacancies",
+   "ROS",
+   "Radical Chemistry",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": ""
+ },
+ {
+  "id": "dc06924f2e4ab8a6",
+  "title": "Continuous Energy‐Level Coupling Network in Multimetallic Single‐Atom Catalytic Electrode for Ultrastable Water Electrolysis",
+  "authors": [
+   "Zerui Li, Rongxia Zhao, Jianghuai Yuan, Shilin Fan, Yuxiang Liu, Jiyun Chen, Pengfei Wu, Chen Yang, Xiaochun Xu, Lin Li, Zhenbo Wang, Zhu Liu"
+  ],
+  "journal": "Advanced Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.1002/adma.76279",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76279?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2026-12-31",
+  "issn": "1521-4095"
+ },
+ {
   "id": "a5c22e6720b92519",
   "title": "Bimetallic NiCo Nanoparticle‐Decorated Polyimide Covalent Organic Frameworks for Efficient Oxygen Evolution: DFT Insights and Machine Learning Validation",
   "authors": [
