@@ -99,6 +99,35 @@
   "issn": ""
  },
  {
+  "id": "ab8ff27eb4b07008",
+  "title": "Performance of hybrid ultraviolet/TiO2–biofiltration systems used for removing phosphorus flame retardants from municipal wastewater effluents",
+  "authors": [
+   "Md Shahriar Hossain",
+   "Anjali Mohan Payathuparambil",
+   "Ashraf Aly Hassan"
+  ],
+  "journal": "Environmental Advances",
+  "publisher": "Elsevier",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.envadv.2026.100793",
+  "url": "https://doi.org/10.1016/j.envadv.2026.100793",
+  "source": "doaj",
+  "categories": [
+   "Semiconductor Materials",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "TiO2",
+   "Wastewater"
+  ],
+  "relevance_score": 63,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "99a9541e653a15af",
   "title": "Polyelectrolyte-based artificial light-harvesting system with two-step sequential FRET for aqueous photocatalytic thiol-ene cross-coupling",
   "authors": [

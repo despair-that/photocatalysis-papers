@@ -398,6 +398,39 @@
   "issn": ""
  },
  {
+  "id": "a501ed9738f50a26",
+  "title": "Band alignment and electro-optical response of AlO/MoSi",
+  "authors": [
+   "Zainab Abdulraheem"
+  ],
+  "journal": "Physics Open",
+  "publisher": "Elsevier",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.physo.2026.100544",
+  "url": "https://doi.org/10.1016/j.physo.2026.100544",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Band Alignment",
+   "Band Gap",
+   "Charge Carriers",
+   "Heterostructures",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Water Splitting"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "a262c7d026ea76c2",
   "title": "Enhanced photocatalytic hydrogen evolution performance of nitrogen-doped cerium oxide nanosheets",
   "authors": [
@@ -456,6 +489,42 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-07-24"
+ },
+ {
+  "id": "8a403f2ea1dca745",
+  "title": "Hydrothermal synthesis of zinc oxide nanoparticles using",
+  "authors": [
+   "Ekambaram Gayathiri",
+   "Palanisamy Prakash",
+   "Subramanian Deepika Priyadharshini",
+   "Devaraj Ravichandran",
+   "Balakrishnan Govindan",
+   "Nagarajan Sankaranarayanan"
+  ],
+  "journal": "Journal of Photochemistry and Photobiology",
+  "publisher": "Elsevier",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.jpap.2026.100340",
+  "url": "https://doi.org/10.1016/j.jpap.2026.100340",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Band Gap",
+   "Dye Degradation",
+   "Photocatalysis",
+   "Radical Chemistry",
+   "ZnO"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
  },
  {
   "id": "7da834b193554794",

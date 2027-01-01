@@ -134,6 +134,34 @@
   "issn": ""
  },
  {
+  "id": "8f6d6237e6d89774",
+  "title": "Degradation of pymetrozine and its metabolites by Bacillus sp. PYM1 and Aeromonas sp. PYM2",
+  "authors": [
+   "Ha Danh Duc",
+   "Nguyen Thi Oanh",
+   "Merry Krisdawati Sipahutar"
+  ],
+  "journal": "Journal of Degraded and Mining Lands Management",
+  "publisher": "Faculty of Agriculture, Brawijaya University",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.15243/jdmlm.2027.141.11649",
+  "url": "https://doi.org/10.15243/jdmlm.2027.141.11649",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Immobilization",
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "8ea3140097193b5e",
   "title": "Interfacial M–O–P coupling drives active-site reconfiguration in CoMoO4 for high-current-density alkaline hydrogen evolution",
   "authors": [
@@ -251,6 +279,37 @@
   "relevance_score": 24,
   "affiliations": [],
   "added": "2026-12-08",
+  "issn": ""
+ },
+ {
+  "id": "6a98d1576bb1bf7b",
+  "title": "NtWRKY57 activates NtDCD3 expression and is associated with increased hydrogen sulfide biosynthesis and cadmium tolerance in Nicotiana tabacum L.",
+  "authors": [
+   "Shuai Zhang",
+   "Jie Zou",
+   "Hongwei Li",
+   "Fang Yang",
+   "Shunqin Zhu",
+   "Rui Li",
+   "Wanhong Liu"
+  ],
+  "journal": "Plant Science",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.plantsci.2026.113677",
+  "url": "https://doi.org/10.1016/j.plantsci.2026.113677",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "NiCo",
+   "Related"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2027-01-01",
   "issn": ""
  },
  {

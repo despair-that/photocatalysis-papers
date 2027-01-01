@@ -896,6 +896,91 @@
   "issn": "2050-7496"
  },
  {
+  "id": "e3e6f1862e081222",
+  "title": "Benzo[c]cinnoline-Based Protonation Strategy for Enhanced CO 2 Photoreduction in Linear Conjugated Polymers.",
+  "authors": [
+   "Cheng KH",
+   "Lin SH",
+   "Ranganathan P",
+   "Cai CW",
+   "Chang CA",
+   "Chen YL",
+   "Chen W",
+   "Chou HH",
+   "Lin KH",
+   "Wang L",
+   "Chen JC."
+  ],
+  "journal": "ChemSusChem",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/cssc.71358",
+  "url": "https://doi.org/10.1002/cssc.71358",
+  "source": "europepmc",
+  "categories": [
+   "CO2 Reduction",
+   "Co-catalysts & Surface",
+   "Electrochemical Characterization",
+   "Mechanism & Charge Dynamics",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Co-catalysts",
+   "Molecular Dynamics",
+   "Photocatalysis",
+   "Photoluminescence",
+   "Photoreduction",
+   "Transient Photocurrent"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "e3c7667a06bfeff8",
+  "title": "Efficient photodegradation of anionic Eosin Yellow using one-pot synthesized cadmium oxide nanoparticles",
+  "authors": [
+   "A. Nivetha",
+   "Balamurugan Arumugam",
+   "Mir Waqas Alam",
+   "Wei-Xun Wang",
+   "Karthikeyan Chellapandian",
+   "Po-Ling Chang",
+   "Tebogo Mashifana",
+   "Lakshmanan Muthulakshmi"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104381",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104381",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Band Gap",
+   "Light Irradiation",
+   "Organic Photocatalysts",
+   "Photocatalysis",
+   "Photodegradation",
+   "ROS",
+   "Radical Chemistry",
+   "Visible Light",
+   "Wastewater"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "e3a671354fedaa9f",
   "title": "Interfacial band engineering and oxygen vacancy synergy in NiMoO₄/carbon nitride heterostructures for boosted photocatalytic hydrogen evolution",
   "authors": [
@@ -2551,6 +2636,37 @@
   "issn": "2052-4110"
  },
  {
+  "id": "96ec8cb52e841816",
+  "title": "Surfactant-assisted growth and Ce modification of (Cu–S)nMOF/ZnIn2S4 photocatalysts for H2 evolution and benzyl alcohol oxidation",
+  "authors": [
+   "Chi-Jung Chang",
+   "Wei-Hao Chang",
+   "Yuan-Hsiang Yu",
+   "Jian-Hua Mai",
+   "Li-Yao Huang"
+  ],
+  "journal": "Surfaces and Interfaces",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.surfin.2026.111795",
+  "url": "https://doi.org/10.1016/j.surfin.2026.111795",
+  "source": "crossref",
+  "categories": [
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "ZnIn2S4"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "963e3807f543c899",
   "title": "Halogen engineering of heterocluster metal-organic frameworks for efficient overall CO2 photoreduction with water",
   "authors": [
@@ -3954,6 +4070,40 @@
   "relevance_score": 66,
   "affiliations": [],
   "added": "2026-12-28",
+  "issn": ""
+ },
+ {
+  "id": "672c0a1c131e0abf",
+  "title": "Molecular control of lead halide perovskite quantum-dot photocatalysis: Interfacial binding and excited-state pathways",
+  "authors": [
+   "Rashed Abu Hammour",
+   "Abdalkareem Jasim",
+   "Chirag G. Makvana",
+   "Ahmed Aldulaimi",
+   "Sara Abdalkahar Sleeman",
+   "Khushnud Azizjanov",
+   "Odilbek Kosimov",
+   "Harvinder Singh Sohal",
+   "Ali Esmaeilpoor"
+  ],
+  "journal": "Materials Today Communications",
+  "publisher": "Elsevier BV",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.mtcomm.2026.116789",
+  "url": "https://doi.org/10.1016/j.mtcomm.2026.116789",
+  "source": "crossref",
+  "categories": [
+   "Perovskites"
+  ],
+  "tags": [
+   "Halide Perovskites",
+   "Perovskites",
+   "Photocatalysis"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2027-01-01",
   "issn": ""
  },
  {
@@ -5383,6 +5533,42 @@
   "issn": "1109-4028"
  },
  {
+  "id": "210947445daacc8d",
+  "title": "Shaking Out Charges: Piezophotocatalysis Using Cobalt Doped Bismuth Ferrite Ferroelectric Nanoparticles",
+  "authors": [
+   "Astita Dubey",
+   "Ahmed Saleh",
+   "Sidharth Thulaseedharen Nair Sailaja",
+   "Jens Voskuhl",
+   "Doru C. Lupascu"
+  ],
+  "journal": "Advanced Energy & Sustainability Research",
+  "publisher": "Wiley-VCH",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/aesr.70318",
+  "url": "https://doi.org/10.1002/aesr.70318",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Co-catalysts & Surface",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Doping",
+   "Dye Degradation",
+   "Photocatalysis",
+   "Photoluminescence",
+   "Semiconductors"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "20397e58917c8b50",
   "title": "Synergistic plasmonic and semiconductor effects in Ag-ZnO nanocomposites for visible-light photocatalysis",
   "authors": [
@@ -5757,6 +5943,35 @@
   ],
   "added": "2026-12-12",
   "issn": "2755-3701"
+ },
+ {
+  "id": "0b614388c25c896e",
+  "title": "Synergistic Photoredox/Nickel Catalysis for Free Thiol-Enabled Acceptorless Dehydrogenative Cyclization",
+  "authors": [
+   "Keyong Zhu",
+   "Ya Wang",
+   "Shijun Liu",
+   "Luqing Lin"
+  ],
+  "journal": "Chemical Communications",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cc07701c",
+  "url": "https://doi.org/10.1039/d6cc07701c",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoredox",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 68,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": "1359-7345"
  },
  {
   "id": "07adbf9e70ccf4d8",

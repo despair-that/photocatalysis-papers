@@ -1,5 +1,264 @@
 [
  {
+  "id": "fdeeca06e59a8fbc",
+  "title": "Ni-Assisted Polycondensation Engineering of Carbon Nitride Toward Efficient Hydrogen Generation and Utilization.",
+  "authors": [
+   "Guo R",
+   "Gunawan D",
+   "Arkhurst B",
+   "Lin H",
+   "Wen H",
+   "Oppong-Antwi L",
+   "Jiang Y",
+   "Rokh GB",
+   "Wang Y",
+   "Patterson RJ",
+   "Wu CM",
+   "Avdeev M",
+   "Chang SLY",
+   "Chan SLI."
+  ],
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/advs.79526",
+  "url": "https://doi.org/10.1002/advs.79526",
+  "source": "europepmc",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Charge Transfer",
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "Quantum Efficiency"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "c20b3f62a8232216",
+  "title": "Resolving Consecutive Two-Photon Photocatalysis of Irsppy with Double-Pump X-ray Transient Absorption Spectroscopy.",
+  "authors": [
+   "Zhu J",
+   "Maurer AB",
+   "Chu M",
+   "Haddock TN",
+   "Jennings G",
+   "Huang J",
+   "Schaller RD",
+   "Doumy G",
+   "March AM",
+   "Liu C",
+   "Zhang X."
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c20470",
+  "url": "https://doi.org/10.1021/jacs.6c20470",
+  "source": "europepmc",
+  "categories": [
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Transient Absorption"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "a69ba72f926ef48d",
+  "title": "Modification Strategies for Enhancing TiO2-based Photocatalysts in Formaldehyde Purification: Band Reconstruction, Charge Separation, Interfacial Modulation.",
+  "authors": [
+   "Mohan Wang",
+   "Xuemin Wang",
+   "Guancheng Zhu",
+   "Xiaolong Tang",
+   "Honghong Yi",
+   "Fengyu Gao"
+  ],
+  "journal": "Environmental research",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1016/j.envres.2026.126585",
+  "url": "https://doi.org/10.1016/j.envres.2026.126585",
+  "source": "pubmed",
+  "categories": [
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Heterojunctions",
+   "Photocatalysis",
+   "S-Scheme",
+   "TiO2"
+  ],
+  "relevance_score": 95,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "a284d326dcd6bb04",
+  "title": "Dual-Pathway Hot-Electron Relaxation in Earth-Abundant Plasmonic CuFeS2 Nanocrystals Approaching Pd-Level Alkyne Hydrogenation.",
+  "authors": [
+   "Wang T",
+   "Liu C",
+   "Zhang M",
+   "Wang X",
+   "Du X",
+   "Xie W."
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c16803",
+  "url": "https://doi.org/10.1021/jacs.6c16803",
+  "source": "europepmc",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "Plasmonic Photocatalysis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "LSPR",
+   "Organic Synthesis",
+   "Photocatalysis",
+   "Plasmonics",
+   "Semiconductors"
+  ],
+  "relevance_score": 75,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "9b306e62350adde0",
+  "title": "Linkage Transformation Enhances Light-Driven C-S and C-P Cross-Coupling in a COF-Ni Metallaphotocatalyst.",
+  "authors": [
+   "Wang J",
+   "Li L",
+   "Zhu T",
+   "Guo J",
+   "Zheng H",
+   "Lin W."
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/smll.77436",
+  "url": "https://doi.org/10.1002/smll.77436",
+  "source": "europepmc",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Band Gap",
+   "COFs",
+   "Charge Separation",
+   "Cross-Coupling",
+   "Photoluminescence",
+   "Photoredox",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 88,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "9098171a4a58b1f4",
+  "title": "XAT Catalysis for Photoredox 1,3-Alkenyl-carboxylation of o-Iodo-aryl Alkanes with Alkynes and CO2: Entry to (E)-Hex-5-enoates.",
+  "authors": [
+   "Zhang Y",
+   "Sui JL",
+   "Liu YS",
+   "Zeng L",
+   "Hu M",
+   "Li YT",
+   "Li JH."
+  ],
+  "journal": "Organic letters",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/acs.orglett.6c04771",
+  "url": "https://doi.org/10.1021/acs.orglett.6c04771",
+  "source": "europepmc",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Light Irradiation",
+   "Photoredox",
+   "Radical Chemistry",
+   "Visible Light"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "8e7c2885f4d19e4a",
+  "title": "Hetero-Motif Molecular Junction: An Insight into Heterogeneous Molecular Photocatalysts.",
+  "authors": [
+   "Zhang L",
+   "Lan YQ."
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c20561",
+  "url": "https://doi.org/10.1021/jacs.6c20561",
+  "source": "europepmc",
+  "categories": [
+   "Solar Fuels",
+   "Water Splitting",
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics",
+   "Z-Scheme & Heterojunctions",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Artificial Photosynthesis",
+   "COFs",
+   "Charge Transfer",
+   "Heterojunctions",
+   "MOFs",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Semiconductors",
+   "Water Splitting"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "7aa330523452e4ee",
   "title": "Application of GO-based Composites in Antibiotic removal for Water Treatment",
   "authors": [
@@ -24,6 +283,188 @@
   "affiliations": [],
   "added": "2026-12-15",
   "issn": "3106-4876"
+ },
+ {
+  "id": "722576f57f5e7a70",
+  "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes.",
+  "authors": [
+   "Su J",
+   "Liu N",
+   "Zhang J",
+   "Lin Y",
+   "Anpo M",
+   "Fang Y."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/anie.5380223",
+  "url": "https://doi.org/10.1002/anie.5380223",
+  "source": "europepmc",
+  "categories": [
+   "Photoelectrochemistry",
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Hydrogen Evolution",
+   "Hydroxyl Radicals",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "ROS",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "6dc25daecdbbced1",
+  "title": "Synergistic Photocatalysis by BiVO 4 and Dual-Acid-Sites H 2 Ti 3 O 7 for C(sp 3 )-H Cyanation and Oxidative C-C Cleavage.",
+  "authors": [
+   "Feng Y",
+   "Zhang X",
+   "Xie F",
+   "Hussain K",
+   "Dai W."
+  ],
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/advs.78691",
+  "url": "https://doi.org/10.1002/advs.78691",
+  "source": "europepmc",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Electron-Hole Pairs",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Radical Chemistry",
+   "Semiconductors"
+  ],
+  "relevance_score": 70,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "38b8f1894cf92dc9",
+  "title": "Buckybowl-Embedded Two-Dimensional Covalent Organic Frameworks for Visible-Light-Driven Friedel-Crafts Alkylation.",
+  "authors": [
+   "Gao M",
+   "Qian X",
+   "Jin Y",
+   "Yuan P",
+   "Lan W",
+   "Ma R",
+   "Wang A",
+   "Duan J",
+   "Mohsin AH",
+   "Zhao X",
+   "Siraj",
+   "Shahin M",
+   "Yu Y."
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/smll.77465",
+  "url": "https://doi.org/10.1002/smll.77465",
+  "source": "europepmc",
+  "categories": [
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "COFs",
+   "Photocatalysis",
+   "Photoexcitation",
+   "Visible Light"
+  ],
+  "relevance_score": 74,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "227edaa92394311e",
+  "title": "Photochemical Organohydride-Based Covalent Organic Frameworks for the Metal-Free Reduction of CO2 to Formate.",
+  "authors": [
+   "Dang C",
+   "Sharma A",
+   "Mo X",
+   "Lopez-Torres E",
+   "Ni C",
+   "Ye W",
+   "McGrier PL."
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c20818",
+  "url": "https://doi.org/10.1021/jacs.6c20818",
+  "source": "europepmc",
+  "categories": [
+   "MOFs & COFs"
+  ],
+  "tags": [
+   "COFs",
+   "Photocatalysis"
+  ],
+  "relevance_score": 54,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "173c4db6857f9911",
+  "title": "Kinetic Control of Hole Dynamics and Reaction Kinetics for Robust Photoelectrochemical Glycerol Oxidative Coupling.",
+  "authors": [
+   "Jiao Y",
+   "Nie C",
+   "Song Y",
+   "Zhang L",
+   "Yang B",
+   "Wang C",
+   "Gao Z",
+   "Wang X",
+   "Hou J."
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/smll.77074",
+  "url": "https://doi.org/10.1002/smll.77074",
+  "source": "europepmc",
+  "categories": [
+   "Photoelectrochemistry",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photoelectrochemistry",
+   "Photogenerated Carriers",
+   "Radical Chemistry",
+   "Semiconductors"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
  },
  {
   "id": "f5b2979b130b074a",
@@ -236,6 +677,43 @@
   "issn": ""
  },
  {
+  "id": "b85540d7c64e1657",
+  "title": "Liquid-Phase Deposition of TiO₂ on Porous Silicon for Si/TiO₂ Composite Electrodes for Photoelectrochemical Water Splitting: Effect of Substrate Porosity and Deposition Time",
+  "authors": [
+   "Dibie Chukwuka Precious",
+   "Achu Paschal Aondohemba",
+   "Udie Linus Ugbong",
+   "Tyohule Philip Aondongu",
+   "Uchegha Uchenna Paul"
+  ],
+  "journal": "International Journal of Research and Innovation in Applied Science",
+  "publisher": "",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.51584/ijrias.2026.11120177",
+  "url": "https://doi.org/10.51584/ijrias.2026.11120177",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Band Alignment",
+   "Photoelectrochemistry",
+   "TiO2",
+   "Water Splitting"
+  ],
+  "relevance_score": 73,
+  "affiliations": [
+   "National University of Science and Technology",
+   "Virginia Commonwealth University"
+  ],
+  "added": "2027-01-01",
+  "issn": "2454-6194"
+ },
+ {
   "id": "95b1c7e6e74b9798",
   "title": "Light-Driven Propane Oxidation to C 3 Liquids Over Au-Decorated TiO 2 Aerogel.",
   "authors": [
@@ -343,6 +821,50 @@
   "relevance_score": 82,
   "affiliations": [],
   "added": "2026-12-31",
+  "issn": ""
+ },
+ {
+  "id": "89b71f32ec2250e7",
+  "title": "Semiconductor Materials in Sustainable Energy Technologies",
+  "authors": [
+   "Tuğba Bayazıt"
+  ],
+  "journal": "Özgür Yayınları eBooks",
+  "publisher": "Özgür Yayınları",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.58830/ozgur.pub1927.c8937",
+  "url": "https://doi.org/10.58830/ozgur.pub1927.c8937",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "Mechanism & Charge Dynamics",
+   "Perovskites",
+   "Semiconductor Materials",
+   "Co-catalysts & Surface",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Band Gap",
+   "Band Structure",
+   "BiVO4",
+   "Charge Carriers",
+   "Charge Separation",
+   "Halide Perovskites",
+   "Hydrogen Production",
+   "Photoelectrochemistry",
+   "Semiconductors",
+   "Solar Hydrogen",
+   "TiO2",
+   "Water Splitting"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "Recep Tayyip Erdoğan University"
+  ],
+  "added": "2027-01-01",
   "issn": ""
  },
  {
@@ -488,6 +1010,81 @@
   "affiliations": [],
   "added": "2026-12-31",
   "issn": ""
+ },
+ {
+  "id": "547e5b6cc4aca652",
+  "title": "Dual-Ligand-Engineered π-Stacked Metal−Organic Nanotubes for Visible-Light-Driven Photocatalysis and Chemical Sensing",
+  "authors": [
+   "Afranur Pendar",
+   "Nihal Kuzu",
+   "Elif Özcan",
+   "Yunus Zorlu"
+  ],
+  "journal": "Crystal Growth & Design",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.1021/acs.cgd.6c01774",
+  "url": "https://doi.org/10.1021/acs.cgd.6c01774",
+  "source": "openalex",
+  "categories": [
+   "MOFs & COFs",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Charge Separation",
+   "MOFs",
+   "Photocatalysis",
+   "Pollutants",
+   "ROS",
+   "Visible Light"
+  ],
+  "relevance_score": 96,
+  "affiliations": [
+   "Gebze Technical University"
+  ],
+  "added": "2027-01-01",
+  "issn": "1528-7483"
+ },
+ {
+  "id": "43028b0c1d5b27fc",
+  "title": "Polypyrrole‐Driven Interfacial Proton Management Enables 200‐h Stable Bias‐Free Water Splitting on c‐ Si Photoanode",
+  "authors": [
+   "Wonjoo Jin",
+   "Subhin Yoon",
+   "Dawon Kim",
+   "Hosik Lee",
+   "Nayeon Kim",
+   "Dong-Gyu Lee",
+   "Hyun-Kon Song",
+   "Kwanyong Seo"
+  ],
+  "journal": "Advanced Energy Materials",
+  "publisher": "Wiley",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.1002/aenm.72033",
+  "url": "https://doi.org/10.1002/aenm.72033",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "tags": [
+   "Oxygen Evolution",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "Solar Hydrogen",
+   "Water Splitting"
+  ],
+  "relevance_score": 90,
+  "affiliations": [
+   "Ulsan National Institute of Science and Technology",
+   "Kangwon National University"
+  ],
+  "added": "2027-01-01",
+  "issn": "1614-6832"
  },
  {
   "id": "33d3c0b9d35b2227",
@@ -1340,6 +1937,47 @@
   ],
   "added": "2026-12-31",
   "issn": "0887-0624"
+ },
+ {
+  "id": "34efdb01cb0740fc",
+  "title": "Влияние термического отжига на элементный состав и структурные характеристики соединений системы AgxCu1–xGaSe2",
+  "authors": [
+   "Aliona V. Stanchik",
+   "В. Ф. Гременок",
+   "Olga V. Korolik",
+   "Михаил Сергеевич Тиванов",
+   "P.A. Hryhal",
+   "V. V. Rakitin",
+   "M. V. Gapanovich",
+   "Е. В. Рабенок",
+   "D. S. Lutsenko"
+  ],
+  "journal": "Izvestiya of the National Academy of Sciences of Belarus. Series of physical and mathematical sciences (Belarusian Science)",
+  "publisher": "National Academy of Sciences of Belarus",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.29235/1561-2430-2026-62-4-313-326",
+  "url": "https://doi.org/10.29235/1561-2430-2026-62-4-313-326",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Photocathodes",
+   "Photoelectrochemistry",
+   "Semiconductors",
+   "Water Splitting"
+  ],
+  "relevance_score": 70,
+  "affiliations": [
+   "Belarusian State University",
+   "Moscow Institute of Physics and Technology",
+   "Lomonosov Moscow State University"
+  ],
+  "added": "2027-01-01",
+  "issn": ""
  },
  {
   "id": "289dc1d4f3e2c7c5",
@@ -32260,6 +32898,44 @@
   "issn": ""
  },
  {
+  "id": "290de0fabf75c543",
+  "title": "Atom-defect cooperative engineering of Ce sites and sulfur vacancy in ZnIn2S4 for kinetically synchronized PET photoreforming and solar hydrogen production",
+  "authors": [
+   "Zhiquan Lai",
+   "Jianhong Wu",
+   "Yueyun Huang",
+   "Kangqiang Lu",
+   "Weiya Huang",
+   "Kailian Zhang",
+   "Kai Yang"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.185990",
+  "url": "https://doi.org/10.1016/j.cej.2026.185990",
+  "source": "crossref",
+  "categories": [
+   "Solar Fuels",
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Production",
+   "Photoreforming",
+   "Solar Hydrogen",
+   "Sulfur Vacancies",
+   "ZnIn2S4"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
   "id": "25aadefff37aa566",
   "title": "Surface coating-driven in vitro performance and photostability of TiO 2 -based inorganic UV filters.",
   "authors": [
@@ -33190,6 +33866,39 @@
   "relevance_score": 64,
   "affiliations": [],
   "added": "2026-10-29",
+  "issn": ""
+ },
+ {
+  "id": "038d637cab2a5d8a",
+  "title": "Bi-assisted charge retention enables reactive iodine species-mediated full-spectrum photocatalysis for selective bisphenol A oxidation",
+  "authors": [
+   "Jiarong Wang",
+   "Jing Zheng",
+   "Chaoran Wang",
+   "Yifan Zheng",
+   "Huanyu Cui",
+   "Miao Yuan",
+   "Yang Wu",
+   "Dan Shan",
+   "Yunqi Wang",
+   "Baiqi Wang"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.185809",
+  "url": "https://doi.org/10.1016/j.cej.2026.185809",
+  "source": "crossref",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2027-01-01",
   "issn": ""
  },
  {

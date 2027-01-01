@@ -1,5 +1,94 @@
 [
  {
+  "id": "5a04fc9b4c435a09",
+  "title": "Synergistic Modulation of Fe Atom Electronic Structure by Curved Substrate and Se-Doping for Boosting Oxygen Reduction.",
+  "authors": [
+   "Rong J",
+   "Xu D",
+   "Wu J",
+   "Huang Q",
+   "Huang W",
+   "Ao H",
+   "Ge B",
+   "Zhang Y",
+   "Liu G",
+   "Li Z."
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/smll.77520",
+  "url": "https://doi.org/10.1002/smll.77520",
+  "source": "europepmc",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "DFT",
+   "Doping",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": ""
+ },
+ {
+  "id": "583b391d241b2d48",
+  "title": "Programming selectivity in organic synthesis via heterogeneous single-atom catalysis",
+  "authors": [
+   "Vishakha Goyal, Sudip Bhattacharjee, Sada Venkateswarlu, Matthias Beller, Rajenahally V. Jagadeesh, Radek Zbořil"
+  ],
+  "journal": "Chem",
+  "publisher": "Elsevier",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "",
+  "url": "https://www.cell.com/chem/fulltext/S2451-9294(26)00469-9?rss=yes",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Organic Synthesis",
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": "2451-9294"
+ },
+ {
+  "id": "5249c487a6430183",
+  "title": "Electrochemical Fabrication of Halide Perovskite Thin Films: Mechanistic Insights Into Morphology Control and Hydrogen Evolution",
+  "authors": [
+   "Amogh K. Ravi, Brijesh K. Patel, Tharangattu N. Narayanan, Pabitra K. Nayak"
+  ],
+  "journal": "Advanced Science",
+  "publisher": "Wiley",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/advs.79507",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79507?af=R",
+  "source": "journalrss",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Halide Perovskites",
+   "Hydrogen Evolution",
+   "Perovskites",
+   "Related"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2027-01-01",
+  "issn": "2198-3844"
+ },
+ {
   "id": "f112f9fca1e62191",
   "title": "Interfacial Vacancy-Electron Coupling Drives Unidirectional Reactive Oxygen Species Catalysis in CeO 2 /Al 2 O 3 Heterojunctions for Antibacterial Activity.",
   "authors": [
