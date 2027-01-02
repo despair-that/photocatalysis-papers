@@ -89,5 +89,36 @@
   "affiliations": [],
   "added": "2026-12-28",
   "issn": ""
+ },
+ {
+  "id": "7d7efb93e4f7cf48",
+  "title": "Interfacial promotion of molecular oxygen activation in Cs2AgSbCl6/g-C3N4 composites for visible-light NO removal",
+  "authors": [
+   "Chunzhi Yu",
+   "Guo Zhang",
+   "Yujia Zhu",
+   "Fangfang Song",
+   "Yang Wang",
+   "Ruimei Fang",
+   "Hao Ma"
+  ],
+  "journal": "Molecular Catalysis",
+  "publisher": "Elsevier BV",
+  "published": "2027-03-01",
+  "year": 2027,
+  "doi": "10.1016/j.mcat.2026.116611",
+  "url": "https://doi.org/10.1016/j.mcat.2026.116611",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "g-C3N4"
+  ],
+  "relevance_score": 23,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
  }
 ]

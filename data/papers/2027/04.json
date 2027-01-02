@@ -36,6 +36,36 @@
   "issn": ""
  },
  {
+  "id": "f458b688af313026",
+  "title": "Tuning interfacial charge transfer in NH2-MIL-125(Ti)/UiO-66(Zr) composites toward enhanced photocatalytic reduction of U(VI)",
+  "authors": [
+   "Jinjing Gu",
+   "Nina Wu",
+   "Yuxuan Li",
+   "Tianrun Xie",
+   "Yuan Gao",
+   "Wenting Li"
+  ],
+  "journal": "Separation and Purification Technology",
+  "publisher": "Elsevier BV",
+  "published": "2027-04-01",
+  "year": 2027,
+  "doi": "10.1016/j.seppur.2026.141551",
+  "url": "https://doi.org/10.1016/j.seppur.2026.141551",
+  "source": "crossref",
+  "categories": [
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Transfer",
+   "Photocatalysis"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
   "id": "d78a49f76cdb8fa0",
   "title": "Synergistic Molecular Imprinting and ZnO Photocatalysis: Template-Modified Chitosan Hydrogels for 2,4-D Removal",
   "authors": [

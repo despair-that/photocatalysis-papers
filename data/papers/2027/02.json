@@ -491,6 +491,37 @@
   "added": "2026-07-24"
  },
  {
+  "id": "999c9bcf0abda544",
+  "title": "Multi-electron processes in photocatalysis and photoelectrocatalysis",
+  "authors": [
+   "Jia-Lu Liu",
+   "Xia-Yan Zhang",
+   "Sheng-Wei Kong",
+   "Guo-Qing Zhang",
+   "Ming-Yu Sun",
+   "Jia Wang",
+   "Xin-Jian Shi"
+  ],
+  "journal": "Materials Science and Engineering: R: Reports",
+  "publisher": "",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.mser.2026.101370",
+  "url": "https://doi.org/10.1016/j.mser.2026.101370",
+  "source": "semanticscholar",
+  "categories": [
+   "Photoelectrochemistry"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoelectrochemistry"
+  ],
+  "relevance_score": 66,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
   "id": "8a403f2ea1dca745",
   "title": "Hydrothermal synthesis of zinc oxide nanoparticles using",
   "authors": [

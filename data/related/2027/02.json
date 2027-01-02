@@ -350,5 +350,43 @@
   "affiliations": [],
   "added": "2026-12-26",
   "issn": ""
+ },
+ {
+  "id": "058eea1cb0b5bf00",
+  "title": "Inter-site distance in single-atom catalyst regulating C–N coupling for urea electrosynthesis",
+  "authors": [
+   "Junrong Zou",
+   "Shaohua Cheng",
+   "Fangfang Wu",
+   "Fenglin Xie",
+   "Ruijie Zhou",
+   "Shuang Zhao",
+   "Yameng Fan",
+   "Xiaoqing Lu",
+   "Fangna Dai",
+   "Peng Gao",
+   "Zhongchao Bai",
+   "Nana Wang",
+   "Guoxiu Wang",
+   "Wei Ye"
+  ],
+  "journal": "Applied Catalysis B: Environment and Energy",
+  "publisher": "Elsevier BV",
+  "published": "2027-02-01",
+  "year": 2027,
+  "doi": "10.1016/j.apcatb.2026.127315",
+  "url": "https://doi.org/10.1016/j.apcatb.2026.127315",
+  "source": "crossref",
+  "categories": [
+   "Related"
+  ],
+  "tags": [
+   "Related",
+   "Single-Atom Catalysts"
+  ],
+  "relevance_score": 24,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
  }
 ]

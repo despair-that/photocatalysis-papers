@@ -102,6 +102,103 @@
   "issn": ""
  },
  {
+  "id": "509a1152fc244db6",
+  "title": "Bi2WO6/MOF/ZnIn2S4 heterostructure-mediated tandem photocatalysis for highly efficient and selective CO2 reduction to C2H4",
+  "authors": [
+   "M. Umirov",
+   "Kuldasheva Shakhnoza",
+   "Kenjayev Azamat",
+   "Kubaev Aziz",
+   "Ochilov Komil",
+   "Egamberdiyev Ilhom",
+   "A. Umarov",
+   "Rasulov Marufjon"
+  ],
+  "journal": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+  "publisher": "",
+  "published": "2027-01-02",
+  "year": 2027,
+  "doi": "10.1016/j.colsurfa.2026.142684",
+  "url": "https://doi.org/10.1016/j.colsurfa.2026.142684",
+  "source": "semanticscholar",
+  "categories": [
+   "CO2 Reduction",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Heterostructures",
+   "Photocatalysis",
+   "ZnIn2S4"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
+  "id": "4f065dc928a87f6c",
+  "title": "Coordination-environment engineering of single-atom catalysts anchored on graphitic carbon nitride for enhanced photocatalysis",
+  "authors": [
+   "Jie Zhou",
+   "Bei-Bei Zhu",
+   "G. Guan"
+  ],
+  "journal": "Reaction Chemistry & Engineering",
+  "publisher": "",
+  "published": "2027-01-02",
+  "year": 2027,
+  "doi": "10.1039/d6re00511j",
+  "url": "https://doi.org/10.1039/d6re00511j",
+  "source": "semanticscholar",
+  "categories": [
+   "g-C3N4 & Carbon Materials",
+   "Co-catalysts & Surface"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Photocatalysis",
+   "Single-Atom Catalysts",
+   "Visible Light",
+   "g-C3N4"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
+  "id": "11e488443e03e069",
+  "title": "Bismuth-based halide perovskites in photocatalysis: Structure, synthesis and strategies for activity and stability enhancement",
+  "authors": [
+   "Biao Zhou",
+   "Jia-Yi Li",
+   "Xin-Yu Yang",
+   "Ya-Nan Chong",
+   "Ke-You Yan"
+  ],
+  "journal": "Coordination Chemistry Reviews",
+  "publisher": "",
+  "published": "2027-01-02",
+  "year": 2027,
+  "doi": "10.1016/j.ccr.2026.218963",
+  "url": "https://doi.org/10.1016/j.ccr.2026.218963",
+  "source": "semanticscholar",
+  "categories": [
+   "Perovskites"
+  ],
+  "tags": [
+   "Halide Perovskites",
+   "Perovskites",
+   "Photocatalysis"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
   "id": "fe89092817649364",
   "title": "Fabrication of tung oil-lignin composite film under UV photocatalysis: Focusing on the properties and cationic polymerization mechanism",
   "authors": [
@@ -1599,6 +1696,54 @@
   "issn": "2052-4110"
  },
  {
+  "id": "ca997f5a0582c194",
+  "title": "Enhanced CuO@g-C3N4 Heterostructure for Dual Functional Photocatalysis of Hydrogen Generation and Cibacron Deep Red Dye Degradation",
+  "authors": [
+   "Sandeep N. Patil",
+   "Raju S. Kangutkar",
+   "Guruprasad Bonageri",
+   "Mallikarjun Hanjyanatti",
+   "Tathagata Sardar",
+   "Prashant P. Chikode",
+   "Pallavi D. Bhange"
+  ],
+  "journal": "ACS Applied Engineering Materials",
+  "publisher": "American Chemical Society (ACS)",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1021/acsaenm.6c01568",
+  "url": "https://doi.org/10.1021/acsaenm.6c01568",
+  "source": "crossref",
+  "categories": [
+   "Solar Fuels",
+   "Pollutant Degradation",
+   "g-C3N4 & Carbon Materials",
+   "Water Splitting",
+   "Sacrificial Reagents",
+   "Z-Scheme & Heterojunctions",
+   "Mechanism & Charge Dynamics",
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Heterostructures",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Photoluminescence",
+   "Radical Chemistry",
+   "Sacrificial Reagents",
+   "Solar Fuels",
+   "Solar Light",
+   "TEOA",
+   "Water Splitting",
+   "g-C3N4"
+  ],
+  "relevance_score": 98,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
+ },
+ {
   "id": "c96a462d5d3f707b",
   "title": "A magnetic NiFe",
   "authors": [
@@ -2393,6 +2538,43 @@
   "relevance_score": 51,
   "affiliations": [],
   "added": "2026-12-13",
+  "issn": ""
+ },
+ {
+  "id": "a7fe6cba511ac38e",
+  "title": "Silver-Titania Interfaces on Flexible Nanofibrous Membranes for Surface-Enhanced Raman Sensing and Photocatalytic Remediation.",
+  "authors": [
+   "Kong F",
+   "Li Y",
+   "Han D",
+   "Yang Z",
+   "Deng F",
+   "Song J",
+   "Wang C",
+   "Yang S."
+  ],
+  "journal": "Langmuir : the ACS journal of surfaces and colloids",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1021/acs.langmuir.6c06895",
+  "url": "https://doi.org/10.1021/acs.langmuir.6c06895",
+  "source": "europepmc",
+  "categories": [
+   "Semiconductor Materials",
+   "Plasmonic Photocatalysis",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "LSPR",
+   "Photocatalysis",
+   "Pollutants",
+   "Simulated Sunlight",
+   "TiO2"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2027-01-02",
   "issn": ""
  },
  {
@@ -3886,6 +4068,38 @@
   "relevance_score": 72,
   "affiliations": [],
   "added": "2026-12-04",
+  "issn": ""
+ },
+ {
+  "id": "7097d58dc085ccde",
+  "title": "Substituent Positional Isomerism Engineering of Cyano-Functionalized Conjugated Polymers for Enhanced Photocatalysis",
+  "authors": [
+   "Yu-Zhe Zhao",
+   "X. Chi",
+   "Wei Ren",
+   "Deng-Ke Chen",
+   "Shao-Hong Zang",
+   "Chun Wang",
+   "Cheng-Long Ru",
+   "Zhi-Ming Pan",
+   "Zhi-An Lan"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159508",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159508",
+  "source": "semanticscholar",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2027-01-02",
   "issn": ""
  },
  {
@@ -6041,6 +6255,43 @@
   "affiliations": [],
   "added": "2026-12-02",
   "issn": "2052-4110"
+ },
+ {
+  "id": "0655db7450f4d836",
+  "title": "Piezo-photocatalysis over a Cu–Fe mixed-oxide/C",
+  "authors": [
+   "Hoda Sahraei",
+   "Ezzat Rafiee",
+   "Mohammad Joshaghani",
+   "Alireza Bargahi"
+  ],
+  "journal": "Desalination and Water Treatment",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.dwt.2026.102124",
+  "url": "https://doi.org/10.1016/j.dwt.2026.102124",
+  "source": "doaj",
+  "categories": [
+   "Pollutant Degradation",
+   "Electrochemical Characterization",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Dye Degradation",
+   "Electron-Hole Pairs",
+   "Light Irradiation",
+   "Mott-Schottky",
+   "Photocatalysis",
+   "Photogenerated Carriers",
+   "Pollutants",
+   "Wastewater"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2027-01-02",
+  "issn": ""
  },
  {
   "id": "0595960d70828eaf",
